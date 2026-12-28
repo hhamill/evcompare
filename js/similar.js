@@ -75,9 +75,11 @@ function buildDiff(anchor, car) {
   const lost = [];
   for (const field of FIELDS) {
     if (field.type !== "boolean") continue;
-    const a = !!field.get(anchor);
-    const b = !!field.get(car);
-    if (a === b) continue;
+    const a = field.get(anchor);
+    const b = field.get(car);
+    // Only a known yes against a known no is a difference. Unknown (null, "Pending") and
+    // not-applicable values on either side say nothing.
+    if (typeof a !== "boolean" || typeof b !== "boolean" || a === b) continue;
     if (b) gained.push(field.label);
     else lost.push(field.label);
   }
