@@ -3132,7 +3132,7 @@ of some of these. Rule applied: the US version is no longer made or allocated.
 
 ## Kia batch (2026-12-28)
 
-EV3 added (7 trims) and EV6 rebased to MY2027 (2 trims became 7), all from kiamedia.com's 2027
+EV3 added (7 trims); EV6 and EV9 rebased to MY2027 (2 trims became 7, and 2 became 5). All from kiamedia.com's 2027
 specification, features and pricing pages plus kia.com's trim comparison.
 
 - **Highway Driving Assist is hands-on, so it is no longer marked hands-free.** Hyundai's 2026 US
@@ -3145,6 +3145,11 @@ specification, features and pricing pages plus kia.com's trim comparison.
 - [ ] EV6 frunk volumes (1.8 RWD, 0.7 AWD) are carried over from MY2026; not found in Kia's 2027 pages
 - [ ] EV3 needs EPA links and `epaSizeClass` once fueleconomy.gov is back; EV6 needs 2027 EPA links
 - [ ] EV3 peak DC kW: Kia publishes only charging times
+- **EV9 Light and Wind claimed features they lack.** Light had a heat pump, heated steering wheel and
+  heated rear seats, and Wind had heated rear seats; Kia's 2027 sheets say otherwise. Level 2 is
+  10.9 kW, not 11. Their "Review" link was Kia's own spec sheet; it is now Edmunds.
+- [ ] EV9 needs 2027 EPA links once fueleconomy.gov is back
+- [ ] Lexus ES (2) and RZ (2) also use a maker press release as their "Review" link
 
 ## New model year out: rebase 45 models
 
@@ -3173,7 +3178,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Hyundai Ioniq 5 N** MY2026 → MY2027: unchanged carryover
 - [ ] **Hyundai Ioniq 9** MY2026 → MY2027: new Calligraphy Black Ink; pricing was still pending 2026-11-11
 - [x] **Kia EV6** MY2026 → MY2027: done 2026-12-28, now all 7 trims (see "Kia batch" above)
-- [ ] **Kia EV9** MY2026 → MY2027: $54,990 to $71,990
+- [x] **Kia EV9** MY2026 → MY2027: done 2026-12-28, now all 5 trims (see "Kia batch" above)
 - [ ] **Lexus RZ** MY2026 → MY2027: 350e $47,495 with delivery; dealers early 2027
 - [ ] **Lucid Air** MY2025 → MY2027: prices unchanged
 - [ ] **Lucid Gravity** MY2026 → MY2027: Touring $79,900, Grand Touring $98,900
@@ -3243,6 +3248,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **167** (155 to 166 went to the Kia batch). The audit now flags reuse.
+  have reused it. The next id is **170** (155 to 169 went to the Kia batch). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

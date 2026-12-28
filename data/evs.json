@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:e994578f458d100748081ceb30d81707e037272ec8ac0bfd017a403c6482dd19",
+  "hash": "sha256:ebd23f3dabf4bf2bc06e236dfba40a0bebc2bbc0fc90500eb3eaad9f1bbe9dbc",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 124,
+  "count": 127,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -4956,18 +4956,18 @@
       "notes": "MSRP excludes the $1,545 destination fee. All-wheel drive adds a second motor, a heat pump, a heated steering wheel and heated rear seats. It also swaps the 19-inch wheels for 20-inch ones, and is rated at 270 miles against the Wind AWD's 295. Seats are SynTex synthetic leather; a SynTex suede package is optional. The 2,700 lb tow rating is for a trailer with brakes."
     },
     {
-      "id": "kia-ev9-2026-light-rwd",
-      "url": "https://evcompare.org/2026/ev9/light-rwd/",
+      "id": "kia-ev9-2027-light-rwd",
+      "url": "https://evcompare.org/2027/ev9/light-rwd/",
       "catalogId": 63,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Kia",
       "model": "EV9",
       "trim": "Light RWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 54900,
+      "msrp": 54990,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4976,7 +4976,7 @@
       "maxPassengers": 7,
       "builtInBoosterSeats": false,
       "drivetrain": "RWD",
-      "allWheelDriveAvailable": true,
+      "allWheelDriveAvailable": false,
       "battery": {
         "usableKwh": 76.1,
         "warrantyYears": 10,
@@ -4984,7 +4984,7 @@
       },
       "range": {
         "epaMiles": 230,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49665"
+        "source": "https://www.kia.com/us/en/ev9/specs-compare"
       },
       "performance": {
         "zeroTo60Sec": 7.7,
@@ -4995,9 +4995,9 @@
         "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 235,
-        "level2Kw": 11,
+        "level2Kw": 10.9,
         "vehicleToLoad": true,
-        "heatPump": true
+        "heatPump": false
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -5020,8 +5020,8 @@
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": true,
-        "heatedRearSeats": true
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 20.2,
@@ -5032,24 +5032,104 @@
       "groundClearanceIn": 7,
       "links": {
         "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
-        "review": "https://www.kiamedia.com/us/en/models/ev9/2026/specifications",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49665"
+        "review": "https://www.edmunds.com/kia/ev9/"
       },
-      "notes": "Standard configuration is 7-passenger with a 2nd-row bench (6-passenger captain's-chair layout is available on other RWD/AWD trims). No built-in/integrated booster seat is offered on the EV9 on any trim. 8 cupholders, 6 USB-C ports. Max DC charge rate is 235 kW; max cargo with all seats folded is 81.7 cu ft."
+      "notes": "MSRP excludes the $1,645 destination fee. The entry EV9, and the only one with the smaller 76.1 kWh battery. Seats seven, with a second-row bench. A heat pump and heated steering wheel start with the Wind AWD, and heated second-row seats with the Land AWD. The 2,000 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
     },
     {
-      "id": "kia-ev9-2026-wind-awd",
-      "url": "https://evcompare.org/2026/ev9/wind-awd/",
-      "catalogId": 64,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "kia-ev9-2027-light-long-range-rwd",
+      "url": "https://evcompare.org/2027/ev9/light-long-range-rwd/",
+      "catalogId": 167,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Kia",
       "model": "EV9",
-      "trim": "Wind AWD",
-      "modelYear": 2026,
+      "trim": "Light Long Range RWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 63900,
+      "msrp": 57990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 99.8,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 305,
+        "source": "https://www.kia.com/us/en/ev9/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 8.8,
+        "horsepowerHp": 201,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 210,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 20.2,
+        "maxCubicFeet": 81.7,
+        "frunkCubicFeet": 3.2
+      },
+      "towCapacityLbs": 2000,
+      "groundClearanceIn": 7,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
+        "review": "https://www.edmunds.com/kia/ev9/"
+      },
+      "notes": "MSRP excludes the $1,645 destination fee. The longest-range EV9, with the 99.8 kWh battery and rear-wheel drive. Seats seven, with a second-row bench; captain's chairs, for six, are a no-cost option. A heat pump and heated steering wheel start with the Wind AWD, and heated second-row seats with the Land AWD. The 2,000 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+    },
+    {
+      "id": "kia-ev9-2027-wind-awd",
+      "url": "https://evcompare.org/2027/ev9/wind-awd/",
+      "catalogId": 64,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV9",
+      "trim": "Wind AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 64090,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -5066,7 +5146,7 @@
       },
       "range": {
         "epaMiles": 283,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49667"
+        "source": "https://www.kia.com/us/en/ev9/specs-compare"
       },
       "performance": {
         "zeroTo60Sec": 5.7,
@@ -5077,7 +5157,7 @@
         "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 210,
-        "level2Kw": 11,
+        "level2Kw": 10.9,
         "vehicleToLoad": true,
         "heatPump": true
       },
@@ -5103,7 +5183,7 @@
         "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": true
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 20.2,
@@ -5114,10 +5194,171 @@
       "groundClearanceIn": 7.8,
       "links": {
         "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
-        "review": "https://www.kiamedia.com/us/en/models/ev9/2026/specifications",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49667"
+        "review": "https://www.edmunds.com/kia/ev9/"
       },
-      "notes": "Wind AWD's standard seating is 7-passenger with a 2nd-row bench (6-passenger captain's-chair layout is standard on Light Long Range RWD, Land AWD, and GT-Line AWD instead). Dual-motor e-AWD with torque vectoring, 99.8 kWh battery shared with Land and GT-Line trims. 0-60 is 5.7s (Boost mode off) / 5.0s (Boost on). No built-in/integrated booster seat is offered on the EV9 on any trim. Max DC charge rate is 210 kW; frunk volume shrinks to 1.8 cu ft on AWD trims due to the added front motor."
+      "notes": "MSRP excludes the $1,645 destination fee. The entry all-wheel-drive EV9. Seats seven, with a second-row bench. A paid Boost upgrade cuts 0-60 to 5.0 seconds. Heated second-row seats start with the Land AWD. The 3,500 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+    },
+    {
+      "id": "kia-ev9-2027-land-awd",
+      "url": "https://evcompare.org/2027/ev9/land-awd/",
+      "catalogId": 168,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV9",
+      "trim": "Land AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 69990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 99.8,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 283,
+        "source": "https://www.kia.com/us/en/ev9/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.0,
+        "horsepowerHp": 379,
+        "topSpeedMph": 124
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 210,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 20.2,
+        "maxCubicFeet": 81.7,
+        "frunkCubicFeet": 1.8
+      },
+      "towCapacityLbs": 5000,
+      "groundClearanceIn": 7.8,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
+        "review": "https://www.edmunds.com/kia/ev9/"
+      },
+      "notes": "MSRP excludes the $1,645 destination fee. Seats six as standard, with second-row captain's chairs; a seven-seat bench is a no-cost option. Boost is included. The 5,000 lb tow rating needs trailer brakes and a weight-distributing hitch; without that hitch it is 3,500 lb. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+    },
+    {
+      "id": "kia-ev9-2027-gt-line-awd",
+      "url": "https://evcompare.org/2027/ev9/gt-line-awd/",
+      "catalogId": 169,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV9",
+      "trim": "GT-Line AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 71990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 99.8,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 280,
+        "source": "https://www.kia.com/us/en/ev9/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.0,
+        "horsepowerHp": 379,
+        "topSpeedMph": 124
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 210,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 20.2,
+        "maxCubicFeet": 81.7,
+        "frunkCubicFeet": 1.8
+      },
+      "towCapacityLbs": 5000,
+      "groundClearanceIn": 7.8,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
+        "review": "https://www.edmunds.com/kia/ev9/"
+      },
+      "notes": "MSRP excludes the $1,645 destination fee. Seats six, with second-row captain's chairs; reclining lounge seats are a $2,000 option. The 5,000 lb tow rating needs trailer brakes and a weight-distributing hitch; without that hitch it is 3,500 lb. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
     },
     {
       "id": "lexus-es-2027-350e-fwd",
