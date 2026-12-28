@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:d3b10a9ee0c43f992f3b301455654495c18731b45e8bc04b4497cefb94533f1b",
+  "hash": "sha256:a8e24516ccd86c7ce83447fa9b8c12cab74bb7f2089e986c786516fd11a3f7c4",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 171,
+  "count": 178,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -4369,18 +4369,182 @@
       "notes": "GT is standard AWD with the Extended Range 98.8 kWh pack (88 kWh usable): 480 hp / 600 lb-ft. Edmunds' own test track measured 3.7s 0-60; Ford's claim with the optional GT Performance Upgrade (+100 lb-ft to 700 lb-ft) is 3.3s. Native CCS1 charge port; NACS Supercharger access requires Ford's separate ~$200 adapter. Ventilated seats are notably not offered on GT — only on Premium, despite GT being the top trim. Top speed is 124 mph."
     },
     {
-      "id": "gmc-hummer-ev-2025-pickup-3x",
-      "url": "https://evcompare.org/2025/hummer-ev-pickup/3x/",
-      "catalogId": 42,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "gmc-hummer-ev-2027-pickup-2x",
+      "url": "https://evcompare.org/2027/hummer-ev-pickup/2x/",
+      "catalogId": 222,
+      "lastVerifiedDate": "2026-12-28",
       "make": "GMC",
       "model": "Hummer EV Pickup",
-      "trim": "3X",
-      "modelYear": 2025,
+      "trim": "2X",
+      "modelYear": 2027,
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 104700,
+      "msrp": 98300,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 170,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 316,
+        "source": "https://www.gmc.com/electric/hummer-ev/pickup-truck/2x-3x"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 570,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 19.2,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": null,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11.3
+      },
+      "towCapacityLbs": 12100,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.gmc.com/electric/hummer-ev/pickup-truck/2x-3x",
+        "review": "https://www.edmunds.com/gmc/hummer-ev/"
+      },
+      "notes": "MSRP excludes the $2,695 destination fee. The two-motor version, with the highest tow rating. The range is GMC's own estimate without the Off-Road Package, not an EPA rating. No 0-60 time is listed because GMC's 4.4 seconds needs the optional Off-Road Package. Air suspension adjusts ground clearance from about 10 to 16 inches, so no single figure is listed. Super Cruise is standard, with three years of service before the monthly fee. GMC calls the upholstery Luxury Seating and doesn't say whether it is leather. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "gmc-hummer-ev-2027-pickup-3x",
+      "url": "https://evcompare.org/2027/hummer-ev-pickup/3x/",
+      "catalogId": 42,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "GMC",
+      "model": "Hummer EV Pickup",
+      "trim": "3X",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 106500,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 170,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 312,
+        "source": "https://www.gmc.com/shopping/configurator/electric/2027/hummer/hummer/compare?driveType=4WD&trim=3x"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 830,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 19.2,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": null,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11.3
+      },
+      "towCapacityLbs": 10600,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.gmc.com/electric/hummer-ev/pickup-truck/2x-3x",
+        "review": "https://www.edmunds.com/gmc/hummer-ev/"
+      },
+      "notes": "MSRP excludes the $2,695 destination fee. The three-motor version with its standard battery. A bigger 24-module battery is $9,995 and is listed separately. The range is the figure in GMC's online builder. No 0-60 time is listed because GMC publishes one only for the bigger battery. Air suspension adjusts ground clearance from about 10 to 16 inches, so no single figure is listed. Super Cruise is standard, with three years of service before the monthly fee. GMC calls the upholstery Luxury Seating and doesn't say whether it is leather. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "gmc-hummer-ev-2027-pickup-3x-24-module-battery",
+      "url": "https://evcompare.org/2027/hummer-ev-pickup/3x-24-module-battery/",
+      "catalogId": 223,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "GMC",
+      "model": "Hummer EV Pickup",
+      "trim": "3X (24-Module Battery)",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 116495,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4396,13 +4560,13 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 312,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48344"
+        "epaMiles": 363,
+        "source": "https://www.gmc.com/electric/hummer-ev/pickup-truck/2x-3x"
       },
       "performance": {
-        "zeroTo60Sec": null,
-        "horsepowerHp": 1000,
-        "topSpeedMph": 106
+        "zeroTo60Sec": 2.8,
+        "horsepowerHp": 1160,
+        "topSpeedMph": null
       },
       "charging": {
         "portType": "NACS",
@@ -4413,26 +4577,26 @@
         "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
+        18,
         22
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": null,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -4440,30 +4604,29 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 11
+        "frunkCubicFeet": 11.3
       },
-      "towCapacityLbs": 12100,
+      "towCapacityLbs": null,
       "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://www.gmc.com/electric/hummer-ev/pickup-truck",
-        "review": "https://www.edmunds.com/gmc/hummer-ev/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48344"
+        "manufacturerSpec": "https://www.gmc.com/electric/hummer-ev/pickup-truck/2x-3x",
+        "review": "https://www.edmunds.com/gmc/hummer-ev/"
       },
-      "notes": "Pickup truck with no enclosed rear cargo hold — storage is an 11 cu ft frunk plus a 5-foot bed. Tri-motor 3X makes up to 1,000 hp, with a 'Watts to Freedom' launch mode. Ground clearance is adjustable via GM's Adaptive Air Ride suspension (roughly 10.1-15.9 in depending on mode), so no single figure is published. Super Cruise (hands-free highway driver-assist, not full self-driving) is included with a free 3-year trial. Bi-directional vehicle-to-load charging is new for 2026."
+      "notes": "MSRP excludes the $2,695 destination fee. The 3X with the optional $9,995 24-module battery, included in the price. The range is GMC's own estimate without the Off-Road Package, not an EPA rating. The 0-60 time is GMC's, in Watts to Freedom mode. GMC rates the 3X to tow up to 10,600 lb but doesn't say whether that applies with this heavier battery. Air suspension adjusts ground clearance from about 10 to 16 inches, so no single figure is listed. Super Cruise is standard, with three years of service before the monthly fee. GMC calls the upholstery Luxury Seating and doesn't say whether it is leather. No Apple CarPlay or Android Auto."
     },
     {
-      "id": "gmc-sierra-ev-2026-elevation-standard-range",
-      "url": "https://evcompare.org/2026/sierra-ev/elevation-standard-range/",
+      "id": "gmc-sierra-ev-2027-elevation-standard-range",
+      "url": "https://evcompare.org/2027/sierra-ev/elevation-standard-range/",
       "catalogId": 43,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "GMC",
       "model": "Sierra EV",
       "trim": "Elevation (Standard Range)",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 62400,
+      "msrp": 63400,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4479,32 +4642,196 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 283,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49660"
+        "epaMiles": 288,
+        "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
-        "zeroTo60Sec": 4.5,
+        "zeroTo60Sec": null,
         "horsepowerHp": 605,
-        "topSpeedMph": 112
+        "topSpeedMph": null
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 350,
-        "level2Kw": 11,
-        "vehicleToLoad": null,
+        "maxDcKw": 220,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11
+      },
+      "towCapacityLbs": 8500,
+      "groundClearanceIn": 8.1,
+      "links": {
+        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev/elevation",
+        "review": "https://www.edmunds.com/gmc/sierra-ev/"
+      },
+      "notes": "MSRP excludes the $2,595 destination fee. The cheapest Sierra EV. Super Cruise, ventilated front seats and heated rear seats need the Extended Range. It has one 120-volt bed outlet. The range is GMC's own estimate, not an EPA rating. No 0-60 time is listed because GMC doesn't publish one for this version. Seats are synthetic leather. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "gmc-sierra-ev-2027-elevation-extended-range",
+      "url": "https://evcompare.org/2027/sierra-ev/elevation-extended-range/",
+      "catalogId": 218,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "GMC",
+      "model": "Sierra EV",
+      "trim": "Elevation (Extended Range)",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 71700,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 170,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 412,
+        "source": "https://www.gmc.com/electric/sierra-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.4,
+        "horsepowerHp": 645,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11
+      },
+      "towCapacityLbs": 12500,
+      "groundClearanceIn": 8.1,
+      "links": {
+        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev/elevation",
+        "review": "https://www.edmunds.com/gmc/sierra-ev/"
+      },
+      "notes": "MSRP excludes the $2,595 destination fee. A bigger battery, faster charging and the highest tow rating. Super Cruise, ventilated front seats, heated rear seats and a pass-through midgate are options. Super Cruise includes three years of service before the monthly fee. It has one 120-volt bed outlet. An optional system adds more bed outlets and up to 7.2 kW. The range is GMC's own estimate, not an EPA rating. The 0-60 time is Edmunds' test. Horsepower is in Max Power mode. Seats are synthetic leather. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "gmc-sierra-ev-2027-at4-extended-range",
+      "url": "https://evcompare.org/2027/sierra-ev/at4-extended-range/",
+      "catalogId": 219,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "GMC",
+      "model": "Sierra EV",
+      "trim": "AT4 (Extended Range)",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 80100,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 170,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 412,
+        "source": "https://www.gmc.com/electric/sierra-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 625,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -4522,30 +4849,110 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 11
       },
-      "towCapacityLbs": 8500,
-      "groundClearanceIn": 8.1,
+      "towCapacityLbs": 12300,
+      "groundClearanceIn": 10,
       "links": {
-        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev",
-        "review": "https://www.cars.com/research/gmc-sierra_ev-2026/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49660"
+        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev/at4",
+        "review": "https://www.edmunds.com/gmc/sierra-ev/"
       },
-      "notes": "Pickup truck with no enclosed rear cargo hold. Elevation is the entry trim, offered with Standard, Extended, and Max Range battery packs — the Extended Range option adds up to 645 hp / 765 lb-ft and a 12,500 lb tow rating, well above this Standard Range configuration. Super Cruise (hands-free highway driver-assist, not full self-driving) is available on Elevation. Standard CoreTec synthetic leather (not genuine); ventilated front seats and heated rear seats are available as options."
+      "notes": "MSRP excludes the $2,595 destination fee. The off-road version, with a 2-inch lift, 35-inch all-terrain tires and four-wheel steering. The bed has 120-volt and 240-volt outlets that supply up to 7.2 kW. Super Cruise is standard, with three years of service before the monthly fee. The range is GMC's own estimate, not an EPA rating. No 0-60 time is listed because GMC doesn't publish one for this version. Horsepower is in Max Power mode. Seats are synthetic leather. No Apple CarPlay or Android Auto."
     },
     {
-      "id": "gmc-sierra-ev-2026-denali-extended-range",
-      "url": "https://evcompare.org/2026/sierra-ev/denali-extended-range/",
-      "catalogId": 44,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "gmc-sierra-ev-2027-at4-max-range",
+      "url": "https://evcompare.org/2027/sierra-ev/at4-max-range/",
+      "catalogId": 220,
+      "lastVerifiedDate": "2026-12-28",
       "make": "GMC",
       "model": "Sierra EV",
-      "trim": "Denali (Extended Range)",
-      "modelYear": 2026,
+      "trim": "AT4 (Max Range)",
+      "modelYear": 2027,
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 77900,
+      "msrp": 90800,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 205,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 478,
+        "source": "https://www.gmc.com/electric/sierra-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 750,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 19.2,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11
+      },
+      "towCapacityLbs": 10200,
+      "groundClearanceIn": 10,
+      "links": {
+        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev/at4",
+        "review": "https://www.edmunds.com/gmc/sierra-ev/"
+      },
+      "notes": "MSRP excludes the $2,595 destination fee. The AT4 with the biggest battery and a pass-through midgate. It tows less than the Extended Range. It can supply up to 10.2 kW to tools and appliances, using an accessory power bar. Super Cruise is standard, with three years of service before the monthly fee. The range is GMC's own estimate, not an EPA rating. GMC says only that 0-60 takes \"less than 4.5\" seconds, so no time is listed. Horsepower is in Max Power mode. Seats are synthetic leather. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "gmc-sierra-ev-2027-denali-extended-range",
+      "url": "https://evcompare.org/2027/sierra-ev/denali-extended-range/",
+      "catalogId": 44,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "GMC",
+      "model": "Sierra EV",
+      "trim": "Denali (Extended Range)",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 78700,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4561,40 +4968,43 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 410,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49658"
+        "epaMiles": 412,
+        "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
-        "zeroTo60Sec": 4.5,
+        "zeroTo60Sec": null,
         "horsepowerHp": 645,
-        "topSpeedMph": 112
+        "topSpeedMph": null
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 350,
-        "level2Kw": 11,
-        "vehicleToLoad": null,
+        "maxDcKw": 300,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
+        "appleCarPlay": false,
+        "androidAuto": false,
         "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
-      "wheelSizesIn": null,
+      "wheelSizesIn": [
+        22,
+        24
+      ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": null,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -4602,16 +5012,96 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 11
       },
       "towCapacityLbs": 12500,
       "groundClearanceIn": 8.2,
       "links": {
-        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev",
-        "review": "https://www.cars.com/research/gmc-sierra_ev-2026/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49658"
+        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev/denali",
+        "review": "https://www.edmunds.com/gmc/sierra-ev/"
       },
-      "notes": "Pickup truck with no enclosed rear cargo hold. Denali is GMC's top luxury trim, shown here with the Extended Range battery (170 kWh usable). Super Cruise (hands-free highway driver-assist, not full self-driving) is standard on Denali. Adds Adaptive Air Ride suspension and a panoramic glass roof."
+      "notes": "MSRP excludes the $2,595 destination fee. The luxury version. Air suspension, four-wheel steering, a glass roof and a pass-through midgate are options. The 12,500 lb tow rating is with the standard suspension. It has a 120-volt cabin outlet. An optional system adds bed outlets and up to 7.2 kW. Super Cruise is standard, with three years of service before the monthly fee. The range is GMC's own estimate, not an EPA rating. No 0-60 time is listed because GMC doesn't publish one for this version. Horsepower is in Max Power mode. GMC calls the upholstery Luxury Seating and doesn't say whether it is leather. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "gmc-sierra-ev-2027-denali-max-range",
+      "url": "https://evcompare.org/2027/sierra-ev/denali-max-range/",
+      "catalogId": 221,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "GMC",
+      "model": "Sierra EV",
+      "trim": "Denali (Max Range)",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 99800,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 205,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 478,
+        "source": "https://www.gmc.com/electric/sierra-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 760,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 19.2,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        24
+      ],
+      "seats": {
+        "leatherAvailable": null,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11
+      },
+      "towCapacityLbs": 10200,
+      "groundClearanceIn": 9,
+      "links": {
+        "manufacturerSpec": "https://www.gmc.com/electric/sierra-ev/denali",
+        "review": "https://www.edmunds.com/gmc/sierra-ev/"
+      },
+      "notes": "MSRP excludes the $2,595 destination fee. The top version, with the biggest battery and air suspension, four-wheel steering, a glass roof and a pass-through midgate as standard. It tows less than the Extended Range. It can supply up to 10.2 kW to tools and appliances, using an accessory power bar. Super Cruise is standard, with three years of service before the monthly fee. The range is GMC's own estimate, not an EPA rating. The 0-60 time is Edmunds' test. Horsepower is in Max Power mode. GMC calls the upholstery Luxury Seating and doesn't say whether it is leather. No Apple CarPlay or Android Auto."
     },
     {
       "id": "genesis-electrified-gv70-2027-awd",
@@ -12735,18 +13225,18 @@
       "notes": "First Ford EV commercial van in this dataset. Represents the base Low Roof, standard-wheelbase Cargo Van RWD configuration; Medium/High Roof and Extended-length body options exist with up to 487.3 cu ft cargo, but Low Roof is the highest-volume fleet configuration. Seats only the driver and front passenger (no rear seats in a cargo van). BlueCruise isn't offered on E-Transit. Native CCS1 charge port, with an optional NACS adapter for Supercharger access. Historically RWD-only."
     },
     {
-      "id": "gmc-hummer-ev-suv-2025-3x",
-      "url": "https://evcompare.org/2025/hummer-ev-suv/3x/",
-      "catalogId": 131,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "gmc-hummer-ev-suv-2027-2x",
+      "url": "https://evcompare.org/2027/hummer-ev-suv/2x/",
+      "catalogId": 224,
+      "lastVerifiedDate": "2026-12-28",
       "make": "GMC",
       "model": "Hummer EV SUV",
-      "trim": "3X",
-      "modelYear": 2025,
+      "trim": "2X",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 105300,
+      "msrp": 98300,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -12757,17 +13247,17 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 205,
+        "usableKwh": 170,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 312,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48348"
+        "epaMiles": 319,
+        "source": "https://www.gmc.com/electric/hummer-ev/suv/2x-3x"
       },
       "performance": {
-        "zeroTo60Sec": 3.5,
-        "horsepowerHp": 1000,
+        "zeroTo60Sec": null,
+        "horsepowerHp": 570,
         "topSpeedMph": null
       },
       "charging": {
@@ -12779,15 +13269,15 @@
         "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -12798,24 +13288,105 @@
         22
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": null,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 35.9,
-        "maxCubicFeet": 81.7,
+        "maxCubicFeet": 81.8,
         "frunkCubicFeet": 11.3
       },
-      "towCapacityLbs": 7500,
+      "towCapacityLbs": 10300,
       "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://www.gmc.com/electric/hummer-ev/suv",
-        "review": "https://carbuzz.com/cars/gmc/hummer-ev-suv/2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48348"
+        "manufacturerSpec": "https://www.gmc.com/electric/hummer-ev/suv/2x-3x",
+        "review": "https://www.edmunds.com/gmc/hummer-ev/"
       },
-      "notes": "SUV body style, distinct from the Hummer EV Pickup 3X — shares the same tri-motor 1,000 hp drivetrain and Ultium platform, but has an enclosed rear cargo hold (35.9 cu ft, 81.7 cu ft with seats folded) instead of a bed. Native NACS charge port."
+      "notes": "MSRP excludes the $2,695 destination fee. The two-motor version, with more range and a higher tow rating than the 3X. The range is GMC's own estimate without the Off-Road Package, not an EPA rating. No 0-60 time is listed because GMC's 4.4 seconds needs the optional Off-Road Package. Air suspension adjusts ground clearance from about 10 to 16 inches, so no single figure is listed. Super Cruise is standard, with three years of service before the monthly fee. GMC calls the upholstery Luxury Seating and doesn't say whether it is leather. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "gmc-hummer-ev-suv-2027-3x",
+      "url": "https://evcompare.org/2027/hummer-ev-suv/3x/",
+      "catalogId": 131,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "GMC",
+      "model": "Hummer EV SUV",
+      "trim": "3X",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 106500,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 170,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 310,
+        "source": "https://www.gmc.com/electric/hummer-ev/suv/2x-3x"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.5,
+        "horsepowerHp": 830,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 19.2,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": null,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 35.9,
+        "maxCubicFeet": 81.8,
+        "frunkCubicFeet": 11.3
+      },
+      "towCapacityLbs": 7900,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.gmc.com/electric/hummer-ev/suv/2x-3x",
+        "review": "https://www.edmunds.com/gmc/hummer-ev/"
+      },
+      "notes": "MSRP excludes the $2,695 destination fee. The three-motor version, quicker than the 2X. The range is GMC's own estimate without the Off-Road Package, not an EPA rating. The 0-60 time is GMC's, in Watts to Freedom mode. Air suspension adjusts ground clearance from about 10 to 16 inches, so no single figure is listed. Super Cruise is standard, with three years of service before the monthly fee. GMC calls the upholstery Luxury Seating and doesn't say whether it is leather. No Apple CarPlay or Android Auto."
     },
     {
       "id": "hyundai-ioniq-5-n-2026",

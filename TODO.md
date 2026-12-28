@@ -1188,7 +1188,7 @@ working as designed.
 
 ## Coverage question this opens
 
-- [ ] **MY2026 Hummer: researched 2026-08-28, not added — see the pre-researched facts below.**
+- [x] **MY2026 Hummer: researched 2026-08-28, not added.** Superseded 2026-12-28: the Hummers went straight to MY2027
 - [x] MY2026 F-150 Lightning is **not** a gap: Ford has ended all-electric Lightning production
       and the successor is an EREV, which this dataset excludes by scope.
 
@@ -1232,11 +1232,11 @@ verification that didn't happen.
 
 ## To actually add it
 
-- [ ] Research the ~33 remaining fields against 2026 sources: battery kWh for the 20-module
+- [x] (superseded by the MY2027 rebase, 2026-12-28) Research the ~33 remaining fields against 2026 sources: battery kWh for the 20-module
       pack, cargo volumes, seating, doors, tow rating, wheel sizes, and the comfort/tech/driver-
       assist booleans. `gmc.com` and `edmunds.com` both return 403 to our fetcher, so this needs
       a different route than the other batches used.
-- [ ] Then add Pickup 3X and SUV 3X for MY2026, with `range.epaMiles: "Pending"`, keeping the
+- [x] (superseded) Then add Pickup 3X and SUV 3X for MY2026, with `range.epaMiles: "Pending"`, keeping the
       MY2025 records — both years genuinely exist and the 2025 ones are correctly sourced.
 
 # TODO: Ground clearance research batch — 49 nulls (2026-08-28, in progress)
@@ -3180,6 +3180,30 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## GMC batch (2026-12-28)
+
+Sierra EV (2 trims to 6), Hummer EV Pickup (1 to 3) and Hummer EV SUV (1 to 2) rebased to MY2027 from
+gmc.com's model pages and builder. The pickup's 24-module battery gets its own entry because it changes
+power, range, 0-60 and price; it is a $9,995 option on the 3X.
+
+- **Old errors fixed**: CarPlay and Android Auto were "yes" on all four (Edmunds: none), Sierra DC charging was
+  350 kW on both (220 Standard, 300 Extended, 350 only on Max), and Super Cruise and heated rear seats were
+  "yes" on the Elevation Standard Range (the builder: not available).
+- **Sierra towing** is from the 2027 order guide as reported by Pickup Truck + SUV Talk (8,500 / 12,500 / 12,300 /
+  10,200 lb). GMC's page confirms 12,500 and 12,300 for the Extended Range. GMC's dealer listings show 12,500 even
+  on a Standard Range truck, so they look like model maximums and weren't used.
+- **Sierra horsepower by trim** is from GM Authority's table; GMC's page confirms the 645, 750 and 760 maximums.
+- **Range** is GMC's 2027 estimate. The builder still shows 2026 figures (283 and 410 for the Sierra).
+- **Hummer 3X DC charging**: GMC says up to 350 kW on the 3X pickup but 300 on the SUV and 2X, which share the
+  standard battery. So 350 is on the 24-module entry only. Inferred, not stated by GMC.
+- **Hummer battery** kWh: 170 (20-module) and 205 (24-module) are the figures for the same packs in the Sierra EV.
+  Edmunds gives 212 for the Hummer's 24-module pack.
+- [ ] GMC and Hummer top speeds: GM publishes none, so the old 112 and 106 were dropped
+- [ ] Hummer 3X towing with the 24-module battery
+- [ ] What "Luxury Seating" is made of (Sierra Denali, Hummers); leather is unknown there, not "yes" as before
+- [ ] Hummer 3X pickup 0-60 on the standard battery; Sierra 0-60 for the Elevation Standard, both AT4s and Denali Extended
+- [ ] All eleven need their 2027 EPA links once fueleconomy.gov is back
+
 ## Second Cadillac batch (2026-12-28)
 
 Cadillac Vistiq (2 trims to 3) and Escalade IQ (2 to 3) rebased to MY2027 from cadillac.com's spec pages and
@@ -3222,7 +3246,7 @@ Max Range), the four trims in Chevrolet's builder. Neither 2026 trim survived, s
 - Horsepower is GM Authority's 2027 table; Chevrolet publishes only the 750 hp maximum. Tow ratings for the
   Standard and Max Range come from trucks in Chevrolet's inventory.
 - Trail Boss Max range: the model page says 478 miles (GM estimate); the builder's 493 is the Work Truck's.
-- [ ] CarPlay is "yes" on the 2026 Sierra EV and 2025 Hummer EVs: likely wrong, since the Silverado EV and Escalade IQ don't have it. Recheck at each rebase
+- [x] CarPlay on the Sierra EV and Hummer EVs: Edmunds says neither has it, fixed 2026-12-28
 - [ ] 410 miles for both Extended Range trims is GM's 2026 figure; check it against EPA's 2027 entries, and add EPA links
 
 ## Chevy batch (2026-12-28)
@@ -3241,7 +3265,7 @@ marks every feature Standard, Available or Not Available per trim, and `/summary
 - Towing by trim is from GM Authority; it matches where the builder offers a hitch.
 - Super Cruise is $39.99 a month on chevrolet.com, after three years included. Also filled in on the
   Bolt RS and both Silverado EVs, which that page names.
-- [ ] GMC records have no Super Cruise price: check gmc.com (Cadillacs done 2026-12-28, $39.99)
+- [x] GMC Super Cruise price: gmc.com says $39.99 too, done 2026-12-28
 - [ ] Needs 2027 EPA links once fueleconomy.gov is back
 
 ## Leaf batch (2026-12-28)
@@ -3320,9 +3344,9 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Dodge Charger Daytona** MY2025 → MY2027: Scat Pack $72,495, native NACS. **R/T is gone since MY2026: retire that trim in the rebase**
 - [ ] **Fiat 500e** MY2025 → MY2026: Pop $35,700, NACS; no 2027 announced
 - [ ] **Ford Mustang Mach-E** MY2026 → MY2027: 88 kWh pack now standard, from about $40,000; standard-range trim gone
-- [ ] **GMC Hummer EV Pickup** MY2025 → MY2027: production from 2026-11-30; native NACS. Unparks the 2026 Hummer item: skip to 2027
-- [ ] **GMC Hummer EV SUV** MY2025 → MY2027: as the pickup
-- [ ] **GMC Sierra EV** MY2026 → MY2027: production from October 2026
+- [x] **GMC Hummer EV Pickup** MY2025 → MY2027: done 2026-12-28, three entries (see "GMC batch" above)
+- [x] **GMC Hummer EV SUV** MY2025 → MY2027: done 2026-12-28, two trims (see "GMC batch" above)
+- [x] **GMC Sierra EV** MY2026 → MY2027: done 2026-12-28, all six trims (see "GMC batch" above)
 - [ ] **Genesis GV60** MY2025 → MY2027: from $46,250 on genesis.com
 - [x] **Hyundai Ioniq 5** MY2026 → MY2027: done 2026-12-28, now all 8 trims (see "Ioniq 5 batch" above)
 - [ ] **Hyundai Ioniq 5 N** MY2026 → MY2027: Hyundai calls it a carryover with no changes, but on 2026-12-28 its US site still sold the 2026 and gave no 2027 price. Rebase once it does
@@ -3398,6 +3422,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **218** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq). The audit now flags reuse.
+  have reused it. The next id is **225** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
