@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:9635a7e7f461380a8e07230a35d3284de86755a7b4d2fb3606b22800d13a0dda",
+  "hash": "sha256:3f3b29099f91180dff6ebae9955b7a9d89058bfca350075ef0c6e71c8a5efe80",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 133,
+  "count": 137,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -3817,7 +3817,7 @@
       "id": "hyundai-ioniq-9-2026-s-rwd",
       "url": "https://evcompare.org/2026/ioniq-9/s-rwd/",
       "catalogId": 55,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "S RWD",
@@ -3834,7 +3834,7 @@
       "maxPassengers": 7,
       "builtInBoosterSeats": false,
       "drivetrain": "RWD",
-      "allWheelDriveAvailable": true,
+      "allWheelDriveAvailable": false,
       "battery": {
         "usableKwh": 110.3,
         "warrantyYears": 10,
@@ -3852,15 +3852,15 @@
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 350,
+        "maxDcKw": null,
         "level2Kw": 11,
-        "vehicleToLoad": null,
+        "vehicleToLoad": false,
         "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
         "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -3872,32 +3872,278 @@
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
-      "wheelSizesIn": null,
+      "wheelSizesIn": [
+        19
+      ],
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 21.9,
         "maxCubicFeet": 86.9,
-        "frunkCubicFeet": 2
+        "frunkCubicFeet": 3.1
       },
       "towCapacityLbs": 3500,
       "groundClearanceIn": 6.9,
       "links": {
-        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9",
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/s",
         "review": "https://www.cars.com/research/hyundai-ioniq_9-2026/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49661"
       },
-      "notes": "Assembled in the US (Georgia), eligible for full federal EV tax credit at launch. Base S trim seats 7 with a 2nd-row bench; Limited/Calligraphy trims swap in 2nd-row captain's chairs, reducing capacity to 6. Single-motor RWD; AWD is available on higher trims of the same model."
+      "notes": "MSRP excludes destination. The entry Ioniq 9 and the only rear-wheel-drive one; every other trim has all-wheel drive. No V2L outlet. Seats 7, with a second-row bench. Seats are cloth. The tow rating assumes trailer brakes. Hyundai has announced a 2027 Ioniq 9 but had not published its full price list as of 28 December 2026. Hyundai quotes 10-80% DC charging in 24 minutes on a 350 kW charger, using the included CCS adapter, or 40 minutes on a Tesla V3 Supercharger. It doesn't publish the car's own peak speed in kW, and outside figures range from 215 to 250 kW."
+    },
+    {
+      "id": "hyundai-ioniq-9-2026-se-awd",
+      "url": "https://evcompare.org/2026/ioniq-9/se-awd/",
+      "catalogId": 176,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 9",
+      "trim": "SE AWD",
+      "modelYear": 2026,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 62765,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 110.3,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 320,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/se"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.2,
+        "horsepowerHp": 303,
+        "topSpeedMph": 124
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 21.9,
+        "maxCubicFeet": 86.9,
+        "frunkCubicFeet": 1.84
+      },
+      "towCapacityLbs": 5000,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/se",
+        "review": "https://www.cars.com/research/hyundai-ioniq_9-2026/"
+      },
+      "notes": "MSRP excludes destination. Adds a second motor and all-wheel drive to the S. No V2L outlet. Seats 7, with a second-row bench. Seats are cloth. The tow rating assumes trailer brakes. Hyundai has announced a 2027 Ioniq 9 but had not published its full price list as of 28 December 2026. Hyundai quotes 10-80% DC charging in 24 minutes on a 350 kW charger, using the included CCS adapter, or 40 minutes on a Tesla V3 Supercharger. It doesn't publish the car's own peak speed in kW, and outside figures range from 215 to 250 kW."
+    },
+    {
+      "id": "hyundai-ioniq-9-2026-sel-awd",
+      "url": "https://evcompare.org/2026/ioniq-9/sel-awd/",
+      "catalogId": 177,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 9",
+      "trim": "SEL AWD",
+      "modelYear": 2026,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 66320,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 110.3,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 320,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/sel"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.2,
+        "horsepowerHp": 303,
+        "topSpeedMph": 124
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 21.9,
+        "maxCubicFeet": 86.9,
+        "frunkCubicFeet": 1.84
+      },
+      "towCapacityLbs": 5000,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/sel",
+        "review": "https://www.cars.com/research/hyundai-ioniq_9-2026/"
+      },
+      "notes": "MSRP excludes destination. Adds ventilated front seats, heated second-row seats and a heated steering wheel to the SE. No V2L outlet. Seats 7, with a second-row bench. Seats are H-Tex synthetic leather. The tow rating assumes trailer brakes. Hyundai has announced a 2027 Ioniq 9 but had not published its full price list as of 28 December 2026. Hyundai quotes 10-80% DC charging in 24 minutes on a 350 kW charger, using the included CCS adapter, or 40 minutes on a Tesla V3 Supercharger. It doesn't publish the car's own peak speed in kW, and outside figures range from 215 to 250 kW."
+    },
+    {
+      "id": "hyundai-ioniq-9-2026-limited-awd",
+      "url": "https://evcompare.org/2026/ioniq-9/limited-awd/",
+      "catalogId": 178,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 9",
+      "trim": "Limited AWD",
+      "modelYear": 2026,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 71250,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 110.3,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 311,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49663"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 422,
+        "topSpeedMph": 124
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 21.9,
+        "maxCubicFeet": 86.9,
+        "frunkCubicFeet": 1.84
+      },
+      "towCapacityLbs": 5000,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/limited",
+        "review": "https://www.edmunds.com/car-news/2026-hyundai-ioniq-9-calligraphy-tested.html",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49663"
+      },
+      "notes": "MSRP excludes destination. The least expensive Ioniq 9 with the 422 hp Performance motors, and with a V2L outlet (in the cargo area). Seats 6, with powered second-row captain's chairs. Seats are H-Tex synthetic leather. The tow rating assumes trailer brakes. Hyundai has announced a 2027 Ioniq 9 but had not published its full price list as of 28 December 2026. Hyundai quotes 10-80% DC charging in 24 minutes on a 350 kW charger, using the included CCS adapter, or 40 minutes on a Tesla V3 Supercharger. It doesn't publish the car's own peak speed in kW, and outside figures range from 215 to 250 kW."
     },
     {
       "id": "hyundai-ioniq-9-2026-calligraphy-awd",
       "url": "https://evcompare.org/2026/ioniq-9/calligraphy-awd/",
       "catalogId": 56,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "Calligraphy AWD",
@@ -3932,9 +4178,9 @@
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 350,
+        "maxDcKw": null,
         "level2Kw": 11,
-        "vehicleToLoad": null,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -3952,9 +4198,11 @@
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
-      "wheelSizesIn": null,
+      "wheelSizesIn": [
+        21
+      ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -3962,7 +4210,7 @@
       "cargo": {
         "rearCubicFeet": 21.9,
         "maxCubicFeet": 86.9,
-        "frunkCubicFeet": 3
+        "frunkCubicFeet": 1.84
       },
       "towCapacityLbs": 5000,
       "groundClearanceIn": 6.9,
@@ -3971,7 +4219,89 @@
         "review": "https://www.edmunds.com/car-news/2026-hyundai-ioniq-9-calligraphy-tested.html",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49663"
       },
-      "notes": "Calligraphy uses the 422-hp dual-motor Performance AWD powertrain shared with Limited and Calligraphy Design trims. 2nd row has captain's chairs (6-passenger); base S/SE/SEL trims offer a bench for 7."
+      "notes": "MSRP excludes destination. Adds a head-up display and an Ergo Motion driver's seat to the Limited. Edmunds measured 0-60 in 4.8 seconds. Seats 6, with powered second-row captain's chairs. Seats are H-Tex synthetic leather. The tow rating assumes trailer brakes. Hyundai has announced a 2027 Ioniq 9 but had not published its full price list as of 28 December 2026. Hyundai quotes 10-80% DC charging in 24 minutes on a 350 kW charger, using the included CCS adapter, or 40 minutes on a Tesla V3 Supercharger. It doesn't publish the car's own peak speed in kW, and outside figures range from 215 to 250 kW."
+    },
+    {
+      "id": "hyundai-ioniq-9-2026-calligraphy-design-awd",
+      "url": "https://evcompare.org/2026/ioniq-9/calligraphy-design-awd/",
+      "catalogId": 179,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 9",
+      "trim": "Calligraphy Design AWD",
+      "modelYear": 2026,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 76490,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 110.3,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 311,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49663"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 422,
+        "topSpeedMph": 124
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 21.9,
+        "maxCubicFeet": 86.9,
+        "frunkCubicFeet": 1.84
+      },
+      "towCapacityLbs": 5000,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/calligraphy-design",
+        "review": "https://www.edmunds.com/car-news/2026-hyundai-ioniq-9-calligraphy-tested.html",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49663"
+      },
+      "notes": "MSRP excludes destination. The Calligraphy with its own wheel design; Hyundai lists the same range, power and seating. Seats 6, with powered second-row captain's chairs. Seats are H-Tex synthetic leather. The tow rating assumes trailer brakes. Hyundai has announced a 2027 Ioniq 9 but had not published its full price list as of 28 December 2026. Hyundai quotes 10-80% DC charging in 24 minutes on a 350 kW charger, using the included CCS adapter, or 40 minutes on a Tesla V3 Supercharger. It doesn't publish the car's own peak speed in kW, and outside figures range from 215 to 250 kW."
     },
     {
       "id": "hyundai-kona-electric-2025-se-fwd",
