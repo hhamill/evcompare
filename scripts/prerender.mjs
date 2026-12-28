@@ -201,7 +201,12 @@ function staticLinksBlock(car) {
   if (manufacturerSpecHref) links.push(`<a href="${esc(manufacturerSpecHref)}" target="_blank" rel="noopener">Manufacturer specs ↗</a>`);
   if (reviewHref) links.push(`<a href="${esc(reviewHref)}" target="_blank" rel="noopener">Review ↗</a>`);
   if (epaStickerHref) links.push(`<a href="${esc(epaStickerHref)}" target="_blank" rel="noopener">EPA window sticker ↗</a>`);
-  if (rangeSourceHref) links.push(`<a href="${esc(rangeSourceHref)}" target="_blank" rel="noopener">fueleconomy.gov ↗</a>`);
+  // Not every range comes from EPA: some records cite the maker or the press. Name the link for
+  // where it goes, and drop it when it repeats one already shown above.
+  if (rangeSourceHref && rangeSourceHref !== manufacturerSpecHref && rangeSourceHref !== reviewHref) {
+    const label = /^https?:\/\/(www\.)?fueleconomy\.gov\//.test(rangeSourceHref) ? "fueleconomy.gov" : "Range source";
+    links.push(`<a href="${esc(rangeSourceHref)}" target="_blank" rel="noopener">${label} ↗</a>`);
+  }
   return links.length ? `<div class="modal-section"><h4>Links</h4><div class="modal-links">${links.join("")}</div></div>` : "";
 }
 

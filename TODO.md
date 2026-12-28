@@ -3130,6 +3130,22 @@ of some of these. Rule applied: the US version is no longer made or allocated.
 - **Mercedes-Maybach EQS SUV** (1), 2026-10: Mercedes confirmed no MY2027 for the US
 - **Tesla Model S** (2), 2026-04: Discontinued by Tesla
 
+## Kia batch (2026-12-28)
+
+EV3 added (7 trims) and EV6 rebased to MY2027 (2 trims became 7), all from kiamedia.com's 2027
+specification, features and pricing pages plus kia.com's trim comparison.
+
+- **Highway Driving Assist is hands-on, so it is no longer marked hands-free.** Hyundai's 2026 US
+  manual says "Always have your hands on the steering wheel" and Kia's manuals say the same. That
+  fails SCHEMA's definition, so Ioniq 5 (2), Ioniq 5 N and EV9 (2) changed too.
+- **EV6 Light tow rating** was 2,700 lb; Kia gives that trim none, so it is now 0.
+- **EV6 GT-Line AWD** comes on 20-inch wheels only. We listed 19 as standard.
+- **Links said "fueleconomy.gov" whatever they opened.** 29 records cite the maker or the press for
+  range. Those now read "Range source", or are dropped when they repeat a link already shown.
+- [ ] EV6 frunk volumes (1.8 RWD, 0.7 AWD) are carried over from MY2026; not found in Kia's 2027 pages
+- [ ] EV3 needs EPA links and `epaSizeClass` once fueleconomy.gov is back; EV6 needs 2027 EPA links
+- [ ] EV3 peak DC kW: Kia publishes only charging times
+
 ## New model year out: rebase 45 models
 
 Prices are leads from news coverage, not vendor-verified. Confirm each with the maker before writing.
@@ -3156,7 +3172,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Hyundai Ioniq 5** MY2026 → MY2027: from $35,250
 - [ ] **Hyundai Ioniq 5 N** MY2026 → MY2027: unchanged carryover
 - [ ] **Hyundai Ioniq 9** MY2026 → MY2027: new Calligraphy Black Ink; pricing was still pending 2026-11-11
-- [ ] **Kia EV6** MY2026 → MY2027: from $37,900
+- [x] **Kia EV6** MY2026 → MY2027: done 2026-12-28, now all 7 trims (see "Kia batch" above)
 - [ ] **Kia EV9** MY2026 → MY2027: $54,990 to $71,990
 - [ ] **Lexus RZ** MY2026 → MY2027: 350e $47,495 with delivery; dealers early 2027
 - [ ] **Lucid Air** MY2025 → MY2027: prices unchanged
@@ -3197,7 +3213,7 @@ No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electr
 
 On sale in the US, or reported as arriving at dealers:
 
-- [ ] **Kia EV3** (2027): from $29,890, 221 to 321 mi. EPA lists four versions
+- [x] **Kia EV3** (2027): done 2026-12-28, all 7 trims (see "Kia batch" above)
 - [ ] **Subaru Trailseeker** (2027): from $39,995. On sale since the 2026 model, so we missed it earlier
 - [ ] **Toyota C-HR** (2027): SE $37,080, XSE $39,080, up to 287 mi
 - [ ] **Lexus TZ** (2027), three-row: from $64,050 with destination, up to 315 mi
@@ -3227,6 +3243,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **155**. The audit now flags reuse.
+  have reused it. The next id is **167** (155 to 166 went to the Kia batch). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

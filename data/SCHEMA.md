@@ -85,7 +85,7 @@ Each entry in `models` is one **trim** of one model (a single model year, e.g. "
   },
   "driverAssist": {
     "handsFreeDriving": {
-      "available": true,                    // true if the system lets you take hands off the wheel under at least some real conditions (even if geo-limited or highway-only for now) — the "if," not the "where." Distinct from adaptiveCruiseControl below, which covers hands-on Level 2 systems (BMW Driving Assistant Professional, Porsche InnoDrive, etc.) that never go hands-free.
+      "available": true,                    // true if the system lets you take hands off the wheel under at least some real conditions (even if geo-limited or highway-only for now) — the "if," not the "where." Distinct from adaptiveCruiseControl below, which covers hands-on Level 2 systems (BMW Driving Assistant Professional, Porsche InnoDrive, Hyundai/Kia Highway Driving Assist 1 and 2, etc.) that never go hands-free.
       "name": "BlueCruise",
       "subscriptionUsdPerMonth": 49.99
     },

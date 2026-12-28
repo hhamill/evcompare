@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:7f8720a17e2d05d4869c7a0406a8eefe11d0f40e95caa3a035095e0fb9fbef3c",
+  "hash": "sha256:e994578f458d100748081ceb30d81707e037272ec8ac0bfd017a403c6482dd19",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 112,
+  "count": 124,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -3216,8 +3216,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Highway Driving Assist",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -3298,8 +3298,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Highway Driving Assist 2",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -3820,14 +3820,583 @@
       "notes": "EPA range varies by tire choice: 294 mi with standard Falken all-season tires, 262 mi with optional Pirelli tires."
     },
     {
-      "id": "kia-ev6-2026-light-rwd",
-      "url": "https://evcompare.org/2026/ev6/light-rwd/",
+      "id": "kia-ev3-2027-light-fwd",
+      "url": "https://evcompare.org/2027/ev3/light-fwd/",
+      "catalogId": 155,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV3",
+      "trim": "Light FWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 29890,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 58.3,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 221,
+        "source": "https://www.kia.com/us/en/ev3/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.1,
+        "horsepowerHp": 201,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        17
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 56.5,
+        "frunkCubicFeet": 0.88
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.9,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev3/specs-compare",
+        "review": "https://www.edmunds.com/car-news/2027-kia-ev3-first-drive-review.html"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. The entry EV3, and the only one with the smaller 58.3 kWh battery. Front-wheel drive only, with cloth seats; heated front seats and wireless phone charging start with the Wind. Kia publishes a 10-80% DC charging time (29 minutes) rather than a peak charging speed in kW, and no US tow rating. Cargo figures are with the luggage floor in its lower position."
+    },
+    {
+      "id": "kia-ev3-2027-wind-fwd",
+      "url": "https://evcompare.org/2027/ev3/wind-fwd/",
+      "catalogId": 156,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV3",
+      "trim": "Wind FWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 34990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 81.4,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 321,
+        "wheelSizeIn": 17,
+        "source": "https://www.kia.com/us/en/ev3/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.3,
+        "horsepowerHp": 201,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        17,
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 56.5,
+        "frunkCubicFeet": 0.88
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.9,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev3/specs-compare",
+        "review": "https://www.edmunds.com/car-news/2027-kia-ev3-first-drive-review.html"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. 17-inch wheels are standard; 19-inch wheels come with the $1,500 Nightfall package, and 0-60 is then 7.5 seconds. A heat pump and heated steering wheel come only with all-wheel drive. Kia publishes a 10-80% DC charging time (31 minutes) rather than a peak charging speed in kW, and no US tow rating. Cargo figures are with the luggage floor in its lower position."
+    },
+    {
+      "id": "kia-ev3-2027-wind-awd",
+      "url": "https://evcompare.org/2027/ev3/wind-awd/",
+      "catalogId": 157,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV3",
+      "trim": "Wind AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 38690,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 81.4,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 280,
+        "source": "https://www.kia.com/us/en/ev3/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.3,
+        "horsepowerHp": 261,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 56.5,
+        "frunkCubicFeet": 0.88
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.9,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev3/specs-compare",
+        "review": "https://www.edmunds.com/car-news/2027-kia-ev3-first-drive-review.html"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. All-wheel drive adds a second motor, a heat pump, a heated steering wheel and 19-inch wheels to the Wind. Kia publishes a 10-80% DC charging time (31 minutes) rather than a peak charging speed in kW, and no US tow rating. Cargo figures are with the luggage floor in its lower position."
+    },
+    {
+      "id": "kia-ev3-2027-land-fwd",
+      "url": "https://evcompare.org/2027/ev3/land-fwd/",
+      "catalogId": 158,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV3",
+      "trim": "Land FWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 38490,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 81.4,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 321,
+        "source": "https://www.kia.com/us/en/ev3/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.5,
+        "horsepowerHp": 201,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 56.5,
+        "frunkCubicFeet": 0.88
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.9,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev3/specs-compare",
+        "review": "https://www.edmunds.com/car-news/2027-kia-ev3-first-drive-review.html"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. A heat pump and heated steering wheel come only with all-wheel drive. Kia publishes a 10-80% DC charging time (31 minutes) rather than a peak charging speed in kW, and no US tow rating. Cargo figures are with the luggage floor in its lower position."
+    },
+    {
+      "id": "kia-ev3-2027-land-awd",
+      "url": "https://evcompare.org/2027/ev3/land-awd/",
+      "catalogId": 159,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV3",
+      "trim": "Land AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 41690,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 81.4,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 280,
+        "source": "https://www.kia.com/us/en/ev3/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.3,
+        "horsepowerHp": 261,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 56.5,
+        "frunkCubicFeet": 0.88
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.9,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev3/specs-compare",
+        "review": "https://www.edmunds.com/car-news/2027-kia-ev3-first-drive-review.html"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. All-wheel drive adds a second motor, a heat pump and a heated steering wheel to the Land. Kia publishes a 10-80% DC charging time (31 minutes) rather than a peak charging speed in kW, and no US tow rating. Cargo figures are with the luggage floor in its lower position."
+    },
+    {
+      "id": "kia-ev3-2027-gt-line-awd",
+      "url": "https://evcompare.org/2027/ev3/gt-line-awd/",
+      "catalogId": 160,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV3",
+      "trim": "GT-Line AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 43490,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 81.4,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 280,
+        "source": "https://www.kia.com/us/en/ev3/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.3,
+        "horsepowerHp": 261,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 56.5,
+        "frunkCubicFeet": 0.88
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.2,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev3/specs-compare",
+        "review": "https://www.motor1.com/reviews/810838/2027-kia-ev3-first-drive-review/"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. All-wheel drive is standard. The GT-Line and GT are the only EV3s that can power external devices from the battery (V2L). Kia publishes a 10-80% DC charging time (31 minutes) rather than a peak charging speed in kW, and no US tow rating. Cargo figures are with the luggage floor in its lower position."
+    },
+    {
+      "id": "kia-ev3-2027-gt-awd",
+      "url": "https://evcompare.org/2027/ev3/gt-awd/",
+      "catalogId": 161,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV3",
+      "trim": "GT AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 45890,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 81.4,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 280,
+        "source": "https://www.kia.com/us/en/ev3/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.4,
+        "horsepowerHp": 288,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 56.5,
+        "frunkCubicFeet": 0.88
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.0,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev3/specs-compare",
+        "review": "https://www.greencars.com/expert-insights/2027-kia-ev3-gt-review-is-this-an-electric-gti-challenger"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. The performance EV3: 288 hp, sport-tuned suspension and steering, and SynTex and suede sport seats. The GT-Line and GT are the only EV3s that can power external devices from the battery (V2L). Kia publishes a 10-80% DC charging time (31 minutes) rather than a peak charging speed in kW, and no US tow rating. Cargo figures are with the luggage floor in its lower position."
+    },
+    {
+      "id": "kia-ev6-2027-light-rwd",
+      "url": "https://evcompare.org/2027/ev6/light-rwd/",
       "catalogId": 61,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Kia",
       "model": "EV6",
       "trim": "Light RWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -3848,7 +4417,7 @@
       },
       "range": {
         "epaMiles": 237,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50215"
+        "source": "https://www.kia.com/us/en/ev6/specs-compare"
       },
       "performance": {
         "zeroTo60Sec": 8.3,
@@ -3870,8 +4439,89 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Highway Driving Assist",
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 24.4,
+        "maxCubicFeet": 46.7,
+        "frunkCubicFeet": 1.8
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev6/specs-compare",
+        "review": "https://cars.usnews.com/cars-trucks/kia/ev6"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. The entry EV6, and the only one with the smaller 63 kWh battery. Rear-wheel drive only; all-wheel drive starts with the Light Long Range. Kia gives no tow rating for this trim, unlike the rest of the EV6 line."
+    },
+    {
+      "id": "kia-ev6-2027-light-long-range-rwd",
+      "url": "https://evcompare.org/2027/ev6/light-long-range-rwd/",
+      "catalogId": 162,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV6",
+      "trim": "Light Long Range RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 41200,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 319,
+        "source": "https://www.kia.com/us/en/ev6/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.3,
+        "horsepowerHp": 225,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 240,
+        "level2Kw": 10.9,
+        "vehicleToLoad": false,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -3896,20 +4546,343 @@
       "groundClearanceIn": 6.1,
       "links": {
         "manufacturerSpec": "https://www.kia.com/us/en/ev6/specs-compare",
-        "review": "https://cars.usnews.com/cars-trucks/kia/ev6",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50215"
+        "review": "https://cars.usnews.com/cars-trucks/kia/ev6"
       },
-      "notes": "2026 'Light' trim is RWD-only — AWD becomes available starting with Light Long Range. Base MSRP excludes the $1,545 destination fee. Top speed is 115 mph; frunk volume is 1.8 cu ft."
+      "notes": "MSRP excludes the $1,545 destination fee. The Light trim with the larger 84 kWh battery. A heat pump, heated steering wheel and heated rear seats come only with all-wheel drive. The 2,700 lb tow rating is for a trailer with brakes."
     },
     {
-      "id": "kia-ev6-2026-gt-line-awd",
-      "url": "https://evcompare.org/2026/ev6/gt-line-awd/",
+      "id": "kia-ev6-2027-light-long-range-awd",
+      "url": "https://evcompare.org/2027/ev6/light-long-range-awd/",
+      "catalogId": 163,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV6",
+      "trim": "Light Long Range AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 45200,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 295,
+        "source": "https://www.kia.com/us/en/ev6/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.0,
+        "horsepowerHp": 320,
+        "topSpeedMph": 117
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 240,
+        "level2Kw": 10.9,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 24.4,
+        "maxCubicFeet": 46.7,
+        "frunkCubicFeet": 0.7
+      },
+      "towCapacityLbs": 2700,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev6/specs-compare",
+        "review": "https://cars.usnews.com/cars-trucks/kia/ev6"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. The Light trim with the larger 84 kWh battery. All-wheel drive adds a second motor, a heat pump, a heated steering wheel and heated rear seats. The 2,700 lb tow rating is for a trailer with brakes."
+    },
+    {
+      "id": "kia-ev6-2027-wind-rwd",
+      "url": "https://evcompare.org/2027/ev6/wind-rwd/",
+      "catalogId": 164,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV6",
+      "trim": "Wind RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 44800,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 319,
+        "source": "https://www.kia.com/us/en/ev6/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.3,
+        "horsepowerHp": 225,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 240,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 24.4,
+        "maxCubicFeet": 46.7,
+        "frunkCubicFeet": 1.8
+      },
+      "towCapacityLbs": 2700,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev6/specs-compare",
+        "review": "https://cars.usnews.com/cars-trucks/kia/ev6"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. A heat pump, heated steering wheel and heated rear seats come only with all-wheel drive. Seats are SynTex synthetic leather. The 2,700 lb tow rating is for a trailer with brakes."
+    },
+    {
+      "id": "kia-ev6-2027-wind-awd",
+      "url": "https://evcompare.org/2027/ev6/wind-awd/",
+      "catalogId": 165,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV6",
+      "trim": "Wind AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 48800,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 295,
+        "source": "https://www.kia.com/us/en/ev6/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.0,
+        "horsepowerHp": 320,
+        "topSpeedMph": 117
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 240,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 24.4,
+        "maxCubicFeet": 46.7,
+        "frunkCubicFeet": 0.7
+      },
+      "towCapacityLbs": 2700,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev6/specs-compare",
+        "review": "https://cars.usnews.com/cars-trucks/kia/ev6"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. All-wheel drive adds a second motor, a heat pump, a heated steering wheel and heated rear seats. Seats are SynTex synthetic leather. The 2,700 lb tow rating is for a trailer with brakes."
+    },
+    {
+      "id": "kia-ev6-2027-gt-line-rwd",
+      "url": "https://evcompare.org/2027/ev6/gt-line-rwd/",
+      "catalogId": 166,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Kia",
+      "model": "EV6",
+      "trim": "GT-Line RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 48700,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 319,
+        "source": "https://www.kia.com/us/en/ev6/specs-compare"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.3,
+        "horsepowerHp": 225,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 240,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 24.4,
+        "maxCubicFeet": 46.7,
+        "frunkCubicFeet": 1.8
+      },
+      "towCapacityLbs": 2700,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.kia.com/us/en/ev6/specs-compare",
+        "review": "https://www.edmunds.com/car-news/2025-kia-ev6-gt-line-tested.html"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. A heat pump, heated steering wheel and heated rear seats come only with all-wheel drive. Seats are SynTex synthetic leather; a SynTex suede package is optional. The 2,700 lb tow rating is for a trailer with brakes."
+    },
+    {
+      "id": "kia-ev6-2027-gt-line-awd",
+      "url": "https://evcompare.org/2027/ev6/gt-line-awd/",
       "catalogId": 62,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Kia",
       "model": "EV6",
       "trim": "GT-Line AWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -3930,17 +4903,17 @@
       },
       "range": {
         "epaMiles": 270,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50213"
+        "source": "https://www.kia.com/us/en/ev6/specs-compare"
       },
       "performance": {
-        "zeroTo60Sec": 5,
+        "zeroTo60Sec": 5.0,
         "horsepowerHp": 320,
         "topSpeedMph": 117
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 239,
+        "maxDcKw": 240,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
         "heatPump": true
@@ -3952,8 +4925,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Highway Driving Assist 2",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -3961,7 +4934,6 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
         20
       ],
       "seats": {
@@ -3979,10 +4951,9 @@
       "groundClearanceIn": 6.1,
       "links": {
         "manufacturerSpec": "https://www.kia.com/us/en/ev6/specs-compare",
-        "review": "https://www.edmunds.com/car-news/2025-kia-ev6-gt-line-tested.html",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50213"
+        "review": "https://www.edmunds.com/car-news/2025-kia-ev6-gt-line-tested.html"
       },
-      "notes": "GT-Line AWD is $53,000 ($48,700 GT-Line base + $4,300 AWD upcharge), excluding the $1,545 destination fee. Seat material is SynTex synthetic leather/suede — no genuine leather option is offered on EV6. 19-inch black alloy wheels are standard, 20-inch available. Top speed is 117 mph; frunk volume is 0.7 cu ft (reduced vs. RWD due to the front drive motor)."
+      "notes": "MSRP excludes the $1,545 destination fee. All-wheel drive adds a second motor, a heat pump, a heated steering wheel and heated rear seats. It also swaps the 19-inch wheels for 20-inch ones, and is rated at 270 miles against the Wind AWD's 295. Seats are SynTex synthetic leather; a SynTex suede package is optional. The 2,700 lb tow rating is for a trailer with brakes."
     },
     {
       "id": "kia-ev9-2026-light-rwd",
@@ -4035,8 +5006,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Highway Driving Assist 2",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -4117,8 +5088,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Highway Driving Assist 2",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -8183,8 +9154,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Highway Driving Assist 2",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
