@@ -3194,7 +3194,10 @@ Toyota's August 2026 releases, which say both are unchanged from 2026.
   and support article say Drive Connect, which comes in the $15 plan.
 - **Woodland 0-60** is 4.5s in the 2027 release; the 2026 release said 4.4.
 - [ ] bZ and Woodland: no top speed published. Woodland front trunk not confirmed (Edmunds says the bZ has none)
-- [ ] Both need 2027 EPA links once fueleconomy.gov is back
+- **C-HR** added with both trims. Its V2L outlet is in Toyota's release but missing from the spec page,
+  so absence from that page is not a "no". XSE heated rear seats are an option, so not "standard".
+- [ ] C-HR: heat pump and top speed not confirmed
+- [ ] All three need 2027 EPA links, and the C-HR its `epaSizeClass`, once fueleconomy.gov is back
 
 ## Subaru batch (2026-12-28)
 
@@ -3291,7 +3294,7 @@ On sale in the US, or reported as arriving at dealers:
 
 - [x] **Kia EV3** (2027): done 2026-12-28, all 7 trims (see "Kia batch" above)
 - [x] **Subaru Trailseeker** (2027): done 2026-12-28, all 3 trims (see "Subaru batch" above)
-- [ ] **Toyota C-HR** (2027): SE $37,080, XSE $39,080, up to 287 mi
+- [x] **Toyota C-HR** (2027): done 2026-12-28, both trims (see "Toyota batch" above)
 - [ ] **Lexus TZ** (2027), three-row: from $64,050 with destination, up to 315 mi
 - [ ] **Mercedes-Benz GLC Electric** (2027): GLC 400 4MATIC $63,500, 350 mi. Deliveries were due late 2026; confirm they began
 - [ ] **Mitsubishi Eclipse Sportback EV** (2027), Leaf-based: $37,745, 282 mi. Confirm it has reached dealers
@@ -3319,6 +3322,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **189** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 188 to Toyota). The audit now flags reuse.
+  have reused it. The next id is **191** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:256733891f4daf27b5a05a71b862776c361631241df56e742e03bc573d1b6aa4",
+  "hash": "sha256:6b3580d61bbbdcdcd317cb2d52f2ff3f59b551a4dffc19474483a68340366851",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 146,
+  "count": 148,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -9725,6 +9725,168 @@
         "review": "https://www.edmunds.com/toyota/bz/"
       },
       "notes": "MSRP excludes the $1,595 delivery fee. The Limited with a second motor and all-wheel drive. Its range is 10 miles shorter than the XLE AWD's, which has 18-inch wheels. Seats are SofTex synthetic leather. The 0-60 time is Toyota's; Edmunds measured 4.6 seconds. A 120V/1500W outlet is built into the cargo area. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on limited-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed."
+    },
+    {
+      "id": "toyota-c-hr-2027-se-awd",
+      "url": "https://evcompare.org/2027/c-hr/se-awd/",
+      "catalogId": 189,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Toyota",
+      "model": "C-HR",
+      "trim": "SE AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 37080,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 287,
+        "source": "https://www.toyota.com/c-hr/2027/features/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 338,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 25.3,
+        "maxCubicFeet": 59.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8,
+      "links": {
+        "manufacturerSpec": "https://www.toyota.com/c-hr/2027/features/",
+        "review": "https://www.edmunds.com/toyota/c-hr/"
+      },
+      "notes": "MSRP excludes the $1,595 delivery fee. Toyota's smallest EV: about 7 inches shorter than the bZ, with the bZ AWD's battery and 338 hp motors, and all-wheel drive on every trim. Seats are fabric and SofTex synthetic leather. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Toyota does not publish a top speed, and we could not confirm whether it has a heat pump."
+    },
+    {
+      "id": "toyota-c-hr-2027-xse-awd",
+      "url": "https://evcompare.org/2027/c-hr/xse-awd/",
+      "catalogId": 190,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Toyota",
+      "model": "C-HR",
+      "trim": "XSE AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 39080,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 273,
+        "source": "https://www.toyota.com/c-hr/2027/features/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 338,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 25.3,
+        "maxCubicFeet": 59.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8,
+      "links": {
+        "manufacturerSpec": "https://www.toyota.com/c-hr/2027/features/",
+        "review": "https://www.edmunds.com/toyota/c-hr/"
+      },
+      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, synthetic suede seats, a power passenger seat and a 360-degree camera to the SE. Heated rear seats and a panoramic glass roof are options. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on controlled-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed, and we could not confirm whether it has a heat pump."
     },
     {
       "id": "vinfast-vf8-2025-eco-awd",
