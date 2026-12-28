@@ -3180,6 +3180,19 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## Second Cadillac batch (2026-12-28)
+
+Cadillac Vistiq (2 trims to 3) and Escalade IQ (2 to 3) rebased to MY2027 from cadillac.com's spec pages and
+builder, and the longer Escalade IQL added as its own model (3). Luxury and Sport share an entry, as before.
+
+- **Old errors fixed**: CarPlay and Android Auto were "yes" on both (Edmunds: neither), leather was "yes"
+  (GM says neither uses any: Inteluxe is PVC, Nouveauluxe polyurethane), and the Escalade IQ's home
+  charging was 11.5 kW (Cadillac: 19.2 standard).
+- Vistiq front trunk is 0: Electrek and AAA both say it has none.
+- 0-60 stays on Cadillac's figures, with the measured time in the note, so the IQ and IQL compare fairly.
+- [ ] Escalade IQ and IQL range is Cadillac's estimate; EPA had no entry for either in 2025 or 2026
+- [ ] Vistiq needs its 2027 EPA links once fueleconomy.gov is back
+
 ## Cadillac batch (2026-12-28)
 
 Cadillac Lyriq (2 trims to 8) and Optiq (2 to 5) rebased to MY2027 from cadillac.com's spec pages and its
@@ -3209,7 +3222,7 @@ Max Range), the four trims in Chevrolet's builder. Neither 2026 trim survived, s
 - Horsepower is GM Authority's 2027 table; Chevrolet publishes only the 750 hp maximum. Tow ratings for the
   Standard and Max Range come from trucks in Chevrolet's inventory.
 - Trail Boss Max range: the model page says 478 miles (GM estimate); the builder's 493 is the Work Truck's.
-- [ ] CarPlay is "yes" on the 2026 Sierra EV, 2025 Hummer EVs, Vistiq and Escalade IQ: recheck each at its rebase (the Lyriq does have it)
+- [ ] CarPlay is "yes" on the 2026 Sierra EV and 2025 Hummer EVs: likely wrong, since the Silverado EV and Escalade IQ don't have it. Recheck at each rebase
 - [ ] 410 miles for both Extended Range trims is GM's 2026 figure; check it against EPA's 2027 entries, and add EPA links
 
 ## Chevy batch (2026-12-28)
@@ -3297,10 +3310,10 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Audi e-tron GT** MY2025 → MY2027: EPA lists S e-tron GT and RS performance
 - [ ] **BMW i5** MY2026 → MY2027: EPA lists it, plus an xDrive40 we lack
 - [ ] **BMW i7** MY2026 → MY2027: xDrive50 / xDrive60; half-sourced already (see the ranked list)
-- [ ] **Cadillac Escalade IQ** MY2026 → MY2027: native NACS; pricing not found yet
+- [x] **Cadillac Escalade IQ** MY2026 → MY2027: done 2026-12-28, three entries, plus three for the longer IQL (see "Second Cadillac batch" above)
 - [x] **Cadillac Lyriq** MY2025 → MY2027: done 2026-12-28, eight entries (see "Cadillac batch" above)
 - [x] **Cadillac Optiq** MY2025 → MY2027: done 2026-12-28, five entries (see "Cadillac batch" above)
-- [ ] **Cadillac Vistiq** MY2026 → MY2027: $80,395 with destination
+- [x] **Cadillac Vistiq** MY2026 → MY2027: done 2026-12-28, three entries (see "Second Cadillac batch" above)
 - [x] **Chevrolet Blazer EV** MY2026 → MY2027: done 2026-12-28, five trims (see "Chevy batch" above)
 - [x] **Chevrolet Equinox EV** MY2026 → MY2027: done 2026-12-28, six trims (see "Chevy batch" above)
 - [x] **Chevrolet Silverado EV** MY2026 → MY2027: done 2026-12-28, four trims; both 2026 trims retired (see "Silverado EV batch" above)
@@ -3385,6 +3398,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **213** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq). The audit now flags reuse.
+  have reused it. The next id is **218** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

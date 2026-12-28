@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:81dc761f5b8579ccf23e2544ff062c5eecef22753ca0e6869b1888dda05dbf1a",
+  "hash": "sha256:d3b10a9ee0c43f992f3b301455654495c18731b45e8bc04b4497cefb94533f1b",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 166,
+  "count": 171,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -683,18 +683,18 @@
       "notes": "First US 'Neue Klasse' platform BMW, on sale starting September 25, 2026. 800V architecture with 400 kW max DC charging (10-80% in ~21 min) and a native NACS port; supports bidirectional (V2L/V2H) charging. Base MSRP of $61,500 excludes $1,350 destination/handling. At launch, ventilated front seats and heated rear seats aren't yet available (expected to be added later)."
     },
     {
-      "id": "cadillac-escalade-iq-2026-luxury-awd",
-      "url": "https://evcompare.org/2026/escalade-iq/luxury-awd/",
+      "id": "cadillac-escalade-iq-2027-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/escalade-iq/luxury-sport-awd/",
       "catalogId": 18,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
       "model": "Escalade IQ",
-      "trim": "Luxury AWD",
-      "modelYear": 2026,
+      "trim": "Luxury / Sport AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": null,
       "onSaleDate": null,
-      "msrp": 127405,
+      "msrp": 129700,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -711,7 +711,7 @@
       },
       "range": {
         "epaMiles": 465,
-        "source": "https://cars.usnews.com/cars-trucks/cadillac/escalade-iq"
+        "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
         "zeroTo60Sec": 4.7,
@@ -719,17 +719,16 @@
         "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 350,
-        "level2Kw": 11.5,
+        "level2Kw": 19.2,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
+        "appleCarPlay": false,
+        "androidAuto": false,
         "wirelessPhoneCharging": true
       },
       "driverAssist": {
@@ -743,10 +742,11 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        22
+        22,
+        24
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -754,30 +754,29 @@
       "cargo": {
         "rearCubicFeet": 23.6,
         "maxCubicFeet": 119.1,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 12.2
       },
       "towCapacityLbs": 8000,
       "groundClearanceIn": 6.9,
       "links": {
-        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iq/specs",
-        "review": "https://cars.usnews.com/cars-trucks/cadillac/escalade-iq",
-        "epaWindowSticker": null
+        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iq",
+        "review": "https://www.edmunds.com/cadillac/escalade-iq/"
       },
-      "notes": "800V architecture supports up to 350 kW DC fast charging. Super Cruise (hands-free highway driver-assist with automatic lane change, not full self-driving) is standard."
+      "notes": "MSRP excludes the $2,995 destination fee. Luxury and Sport are the same vehicle with different styling; the price is for the Luxury, and the Sport is $600 more. Seats are synthetic leather. The range is Cadillac's own estimate; EPA had no listing for the 2025 or 2026 Escalade IQ. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured 4.9 seconds. It can power a home (V2H) with GM's home equipment. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
     },
     {
-      "id": "cadillac-escalade-iq-2026-premium-sport-awd",
-      "url": "https://evcompare.org/2026/escalade-iq/premium-sport-awd/",
+      "id": "cadillac-escalade-iq-2027-premium-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/escalade-iq/premium-luxury-sport-awd/",
       "catalogId": 19,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
       "model": "Escalade IQ",
-      "trim": "Premium Sport AWD",
-      "modelYear": 2026,
+      "trim": "Premium Luxury / Sport AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": null,
       "onSaleDate": null,
-      "msrp": 148205,
+      "msrp": 148600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -794,7 +793,7 @@
       },
       "range": {
         "epaMiles": 465,
-        "source": "https://cars.usnews.com/cars-trucks/cadillac/escalade-iq"
+        "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
         "zeroTo60Sec": 4.7,
@@ -802,17 +801,16 @@
         "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 350,
-        "level2Kw": 11.5,
+        "level2Kw": 19.2,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
+        "appleCarPlay": false,
+        "androidAuto": false,
         "wirelessPhoneCharging": true
       },
       "driverAssist": {
@@ -829,7 +827,7 @@
         24
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -837,16 +835,340 @@
       "cargo": {
         "rearCubicFeet": 23.6,
         "maxCubicFeet": 119.1,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 12.2
       },
       "towCapacityLbs": 8000,
       "groundClearanceIn": 6.9,
       "links": {
-        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iq/specs",
-        "review": "https://cars.usnews.com/cars-trucks/cadillac/escalade-iq",
-        "epaWindowSticker": null
+        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iq",
+        "review": "https://www.edmunds.com/cadillac/escalade-iq/"
       },
-      "notes": "Premium Sport adds power-opening front/rear doors, 24-inch wheels (up from 22-inch standard), and dual power captain's chairs over Luxury. Super Cruise (hands-free highway driver-assist, not full self-driving) is standard."
+      "notes": "MSRP excludes the $2,995 destination fee. Luxury and Sport are the same vehicle with different styling; the price is for the Luxury, and the Sport is $600 more. Adds power-opening doors, a 38-speaker stereo, massaging front seats, night vision and 24-inch wheels to the base version. Seats are synthetic leather. The range is Cadillac's own estimate; EPA had no listing for the 2025 or 2026 Escalade IQ. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured 4.9 seconds. It can power a home (V2H) with GM's home equipment. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "cadillac-escalade-iq-2027-signature-sport-awd",
+      "url": "https://evcompare.org/2027/escalade-iq/signature-sport-awd/",
+      "catalogId": 213,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Escalade IQ",
+      "trim": "Signature Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 155400,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 205,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 465,
+        "source": "https://www.cadillac.com/electric/escalade-iq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.7,
+        "horsepowerHp": 750,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        24
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 23.6,
+        "maxCubicFeet": 119.1,
+        "frunkCubicFeet": 12.2
+      },
+      "towCapacityLbs": 8000,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iq",
+        "review": "https://www.edmunds.com/cadillac/escalade-iq/"
+      },
+      "notes": "MSRP excludes the $2,995 destination fee. The top version, with two-tone paint, its own 24-inch wheels and quilted seats. Seats are synthetic leather. The range is Cadillac's own estimate; EPA had no listing for the 2025 or 2026 Escalade IQ. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured 4.9 seconds. It can power a home (V2H) with GM's home equipment. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "cadillac-escalade-iql-2027-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/escalade-iql/luxury-sport-awd/",
+      "catalogId": 214,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Escalade IQL",
+      "trim": "Luxury / Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 132700,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 205,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 460,
+        "source": "https://www.cadillac.com/electric/escalade-iq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.7,
+        "horsepowerHp": 750,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22,
+        24
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 24.2,
+        "maxCubicFeet": 125.2,
+        "frunkCubicFeet": 12.2
+      },
+      "towCapacityLbs": 7500,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iql",
+        "review": "https://insideevs.com/reviews/801911/cadillac-escalade-iql-review/"
+      },
+      "notes": "MSRP excludes the $2,995 destination fee. The longer Escalade IQ, with more third-row legroom and cargo space. Luxury and Sport are the same vehicle with different styling; the price is for the Luxury, and the Sport is $600 more. Seats are synthetic leather. The range is Cadillac's own estimate; EPA had no listing for the 2025 or 2026 Escalade IQ. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured 4.9 seconds in the shorter Escalade IQ. It can power a home (V2H) with GM's home equipment. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "cadillac-escalade-iql-2027-premium-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/escalade-iql/premium-luxury-sport-awd/",
+      "catalogId": 215,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Escalade IQL",
+      "trim": "Premium Luxury / Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 151600,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 205,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 460,
+        "source": "https://www.cadillac.com/electric/escalade-iq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.7,
+        "horsepowerHp": 750,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        24
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 24.2,
+        "maxCubicFeet": 125.2,
+        "frunkCubicFeet": 12.2
+      },
+      "towCapacityLbs": 7500,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iql",
+        "review": "https://insideevs.com/reviews/801911/cadillac-escalade-iql-review/"
+      },
+      "notes": "MSRP excludes the $2,995 destination fee. The longer Escalade IQ, with more third-row legroom and cargo space. Luxury and Sport are the same vehicle with different styling; the price is for the Luxury, and the Sport is $600 more. Adds power-opening doors, a 38-speaker stereo, massaging front seats, night vision and 24-inch wheels to the base version. Seats are synthetic leather. The range is Cadillac's own estimate; EPA had no listing for the 2025 or 2026 Escalade IQ. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured 4.9 seconds in the shorter Escalade IQ. It can power a home (V2H) with GM's home equipment. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "cadillac-escalade-iql-2027-signature-sport-awd",
+      "url": "https://evcompare.org/2027/escalade-iql/signature-sport-awd/",
+      "catalogId": 216,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Escalade IQL",
+      "trim": "Signature Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 158400,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 205,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 460,
+        "source": "https://www.cadillac.com/electric/escalade-iq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.7,
+        "horsepowerHp": 750,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        24
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 24.2,
+        "maxCubicFeet": 125.2,
+        "frunkCubicFeet": 12.2
+      },
+      "towCapacityLbs": 7500,
+      "groundClearanceIn": 6.9,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/escalade-iql",
+        "review": "https://insideevs.com/reviews/801911/cadillac-escalade-iql-review/"
+      },
+      "notes": "MSRP excludes the $2,995 destination fee. The longer Escalade IQ, with more third-row legroom and cargo space. The top version, with two-tone paint, its own 24-inch wheels and quilted seats. Seats are synthetic leather. The range is Cadillac's own estimate; EPA had no listing for the 2025 or 2026 Escalade IQ. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured 4.9 seconds in the shorter Escalade IQ. It can power a home (V2H) with GM's home equipment. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
     },
     {
       "id": "cadillac-lyriq-2027-luxury-sport-rwd",
@@ -1910,24 +2232,24 @@
       "notes": "MSRP excludes the $1,795 destination fee. The performance Optiq, also called the Optiq-V, with Brembo front brakes and adaptive dampers. Seats are synthetic leather. An optional 19.2 kW home charger cuts range to 250 miles. Horsepower is in Velocity Max mode. The 0-60 time is Edmunds' test; Cadillac claims 3.5 seconds. It isn't rated to tow. No Apple CarPlay or Android Auto. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
     },
     {
-      "id": "cadillac-vistiq-2026-luxury-awd",
-      "url": "https://evcompare.org/2026/vistiq/luxury-awd/",
+      "id": "cadillac-vistiq-2027-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/vistiq/luxury-sport-awd/",
       "catalogId": 24,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
       "model": "Vistiq",
-      "trim": "Luxury AWD",
-      "modelYear": 2026,
+      "trim": "Luxury / Sport AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 77395,
+      "msrp": 78400,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
       "isThreeRow": true,
       "seatingRows": 3,
-      "maxPassengers": 6,
+      "maxPassengers": 7,
       "builtInBoosterSeats": false,
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
@@ -1938,7 +2260,7 @@
       },
       "range": {
         "epaMiles": 305,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49636"
+        "source": "https://www.cadillac.com/electric/vistiq/specs"
       },
       "performance": {
         "zeroTo60Sec": 3.7,
@@ -1946,17 +2268,16 @@
         "topSpeedMph": 130
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 190,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
+        "appleCarPlay": false,
+        "androidAuto": false,
         "wirelessPhoneCharging": true
       },
       "driverAssist": {
@@ -1973,7 +2294,7 @@
         21
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -1981,30 +2302,29 @@
       "cargo": {
         "rearCubicFeet": 15.2,
         "maxCubicFeet": 80.2,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 5000,
       "groundClearanceIn": 7.2,
       "links": {
-        "manufacturerSpec": "https://www.cadillac.com/electric/preceding-year/vistiq",
-        "review": "https://cars.usnews.com/cars-trucks/cadillac/vistiq",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49636"
+        "manufacturerSpec": "https://www.cadillac.com/electric/vistiq",
+        "review": "https://www.edmunds.com/cadillac/vistiq/"
       },
-      "notes": "Standard 11.5 kW onboard charger yields 305-mile EPA range. Super Cruise (hands-free highway driver-assist, not full self-driving) is standard."
+      "notes": "MSRP excludes the $1,995 destination fee. Luxury and Sport are the same vehicle with different styling; the price is for the Luxury, and the Sport is $600 more. Seats seven, with a second-row bench; captain's chairs, for six, are an option. An optional 19.2 kW home charger cuts range to 300 miles. Seats are synthetic leather. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured just under 4 seconds. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
     },
     {
-      "id": "cadillac-vistiq-2026-platinum-awd",
-      "url": "https://evcompare.org/2026/vistiq/platinum-awd/",
-      "catalogId": 25,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "cadillac-vistiq-2027-premium-luxury-awd",
+      "url": "https://evcompare.org/2027/vistiq/premium-luxury-awd/",
+      "catalogId": 217,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
       "model": "Vistiq",
-      "trim": "Platinum AWD",
-      "modelYear": 2026,
+      "trim": "Premium Luxury AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 96495,
+      "msrp": 92900,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -2021,7 +2341,7 @@
       },
       "range": {
         "epaMiles": 300,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49637"
+        "source": "https://www.cadillac.com/electric/vistiq/specs"
       },
       "performance": {
         "zeroTo60Sec": 3.7,
@@ -2029,17 +2349,16 @@
         "topSpeedMph": 130
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 190,
         "level2Kw": 19.2,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
+        "appleCarPlay": false,
+        "androidAuto": false,
         "wirelessPhoneCharging": true
       },
       "driverAssist": {
@@ -2053,10 +2372,11 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        22
+        22,
+        23
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -2064,16 +2384,97 @@
       "cargo": {
         "rearCubicFeet": 15.2,
         "maxCubicFeet": 80.2,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 5000,
       "groundClearanceIn": 7.2,
       "links": {
-        "manufacturerSpec": "https://www.cadillac.com/electric/preceding-year/vistiq",
-        "review": "https://cars.usnews.com/cars-trucks/cadillac/vistiq",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49637"
+        "manufacturerSpec": "https://www.cadillac.com/electric/vistiq",
+        "review": "https://www.edmunds.com/cadillac/vistiq/"
       },
-      "notes": "The optional 19.2 kW onboard charger trims EPA range slightly vs. the 11.5 kW unit on Luxury/Sport (300 vs. 305 mi). Adds Brembo front brakes, 22-inch Reverse Rim wheels, and a black-painted roof. Super Cruise (hands-free highway driver-assist, not full self-driving) is standard."
+      "notes": "MSRP excludes the $1,995 destination fee. Adds air suspension, rear-wheel steering, a head-up display, night vision and faster 19.2 kW home charging to the Luxury. Seats six, with second-row captain's chairs. Seats are synthetic leather. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured just under 4 seconds. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
+    },
+    {
+      "id": "cadillac-vistiq-2027-platinum-awd",
+      "url": "https://evcompare.org/2027/vistiq/platinum-awd/",
+      "catalogId": 25,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Vistiq",
+      "trim": "Platinum AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 97500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 300,
+        "source": "https://www.cadillac.com/electric/vistiq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.7,
+        "horsepowerHp": 615,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22,
+        23
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 15.2,
+        "maxCubicFeet": 80.2,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 5000,
+      "groundClearanceIn": 7.2,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/vistiq",
+        "review": "https://www.edmunds.com/cadillac/vistiq/"
+      },
+      "notes": "MSRP excludes the $1,995 destination fee. Adds Brembo front brakes, a black roof and its own styling to the Premium Luxury. Seats six, with second-row captain's chairs. Seats are synthetic leather. Horsepower and the 0-60 time are Cadillac's figures in Velocity Max mode; Edmunds measured just under 4 seconds. 110-volt cabin outlets are standard, but Cadillac doesn't say how much power they give, so we don't count them as V2L. Super Cruise is standard, with three years of service before the monthly fee. No Apple CarPlay or Android Auto."
     },
     {
       "id": "chevrolet-blazer-ev-2027-lt-fwd",
