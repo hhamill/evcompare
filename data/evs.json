@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:6b3580d61bbbdcdcd317cb2d52f2ff3f59b551a4dffc19474483a68340366851",
+  "hash": "sha256:7bc173cb6429284543b48e92322e69804c543fed56af1e91859375b95904c92f",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7348,100 +7348,18 @@
       "notes": "Top dual-motor AWD sedan trim. The same conditional Level 3 'Drive Pilot' hands-off highway assist applies as the 450+ — a CA/NV highway-only paid subscription, not a broad self-driving product."
     },
     {
-      "id": "nissan-leaf-2026-s-plus-fwd",
-      "url": "https://evcompare.org/2026/leaf/s-fwd/",
-      "catalogId": 87,
-      "lastVerifiedDate": "2026-08-28",
-      "make": "Nissan",
-      "model": "Leaf",
-      "trim": "S+ FWD",
-      "modelYear": 2026,
-      "bodyStyle": "Hatchback",
-      "epaSizeClass": "Small Wagon",
-      "onSaleDate": null,
-      "msrp": 29990,
-      "doors": 5,
-      "rearDoorStyle": "Hinged",
-      "slidingDoors": false,
-      "isThreeRow": false,
-      "seatingRows": 2,
-      "maxPassengers": 5,
-      "builtInBoosterSeats": false,
-      "drivetrain": "FWD",
-      "allWheelDriveAvailable": false,
-      "battery": {
-        "usableKwh": 75,
-        "warrantyYears": 8,
-        "warrantyMiles": 100000
-      },
-      "range": {
-        "epaMiles": 303,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49975"
-      },
-      "performance": {
-        "zeroTo60Sec": 7.2,
-        "horsepowerHp": 214,
-        "topSpeedMph": 99
-      },
-      "charging": {
-        "portType": "NACS",
-        "superchargerAccess": true,
-        "maxDcKw": 150,
-        "level2Kw": 11,
-        "vehicleToLoad": false,
-        "heatPump": false
-      },
-      "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
-        "wirelessPhoneCharging": false
-      },
-      "driverAssist": {
-        "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
-        },
-        "collisionAvoidanceAutoBrake": true,
-        "laneKeepAssist": null,
-        "adaptiveCruiseControl": false
-      },
-      "wheelSizesIn": [
-        18
-      ],
-      "seats": {
-        "leatherAvailable": false,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": false
-      },
-      "cargo": {
-        "rearCubicFeet": 20,
-        "maxCubicFeet": 55.5,
-        "frunkCubicFeet": 0
-      },
-      "towCapacityLbs": null,
-      "groundClearanceIn": 5.3,
-      "links": {
-        "manufacturerSpec": "https://www.nissanusa.com/vehicles/electric-cars/leaf/specs-trims.html",
-        "review": "https://www.edmunds.com/nissan/leaf/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49975"
-      },
-      "notes": "All-new, redesigned third-generation Leaf switches from hatchback to crossover styling; entry trim of the fall-2026 launch lineup (S+, SV+, Platinum+). A lower-cost base 'S' grade with a smaller 52 kWh battery is planned to follow later, but isn't on sale yet. All launch trims share the same 75 kWh battery and 214 hp FWD motor; S+ has adaptive cruise as an option rather than standard, and ProPILOT Assist (lane centering) is standard only on SV+/Platinum+. Dual charge ports: NACS (DC fast charge, passenger fender) plus a J1772 Level 2 port on the driver's side."
-    },
-    {
-      "id": "nissan-leaf-2026-sv-plus-fwd",
-      "url": "https://evcompare.org/2026/leaf/sv-fwd/",
+      "id": "nissan-leaf-2027-sv-plus-fwd",
+      "url": "https://evcompare.org/2027/leaf/sv-fwd/",
       "catalogId": 88,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Nissan",
       "model": "Leaf",
       "trim": "SV+ FWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "Hatchback",
       "epaSizeClass": "Small Wagon",
       "onSaleDate": null,
-      "msrp": 34230,
+      "msrp": 35190,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -7458,11 +7376,11 @@
       },
       "range": {
         "epaMiles": 288,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49974"
+        "source": "https://usa.nissannews.com/en-US/releases/2027-nissan-leaf-press-kit"
       },
       "performance": {
         "zeroTo60Sec": 7.2,
-        "horsepowerHp": 214,
+        "horsepowerHp": 215,
         "topSpeedMph": 99
       },
       "charging": {
@@ -7470,7 +7388,7 @@
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -7493,8 +7411,8 @@
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": false
       },
       "cargo": {
@@ -7502,14 +7420,94 @@
         "maxCubicFeet": 55.5,
         "frunkCubicFeet": 0
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 0,
       "groundClearanceIn": 5.3,
       "links": {
-        "manufacturerSpec": "https://www.nissanusa.com/vehicles/electric-cars/leaf/specs-trims.html",
-        "review": "https://www.edmunds.com/nissan/leaf/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49974"
+        "manufacturerSpec": "https://usa.nissannews.com/en-US/releases/2027-nissan-leaf-press-kit",
+        "review": "https://www.edmunds.com/nissan/leaf/"
       },
-      "notes": "All-new, redesigned third-generation Leaf switches from hatchback to crossover styling. SV+ adds standard ProPILOT Assist (adaptive cruise + lane centering), heated front seats, wireless phone charging, and two extra rear USB-C ports over S+. Shares the 75-kWh battery/214-hp FWD motor with all other 2026 launch trims. Dual charge ports: NACS (DC fast charge) plus J1772 Level 2."
+      "notes": "MSRP excludes the $1,575 destination fee. The entry Leaf for 2027, now that the cheaper S+ is gone. A $690 Cold Package adds heated front seats, a heated steering wheel and a battery heater. Powering external devices (V2L) needs an adapter for the J1772 port. Both trims have the same battery and motor. Two charge ports: NACS for fast charging and J1772 for home charging, which is faster for 2027 (11 kW, up from 7). The 0-60 time is Edmunds' test. Nissan announced 2027 prices on December 17, 2026 without a dealer arrival date, so some dealers may still only have the 2026."
+    },
+    {
+      "id": "nissan-leaf-2027-platinum-plus-fwd",
+      "url": "https://evcompare.org/2027/leaf/platinum-fwd/",
+      "catalogId": 191,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Nissan",
+      "model": "Leaf",
+      "trim": "Platinum+ FWD",
+      "modelYear": 2027,
+      "bodyStyle": "Hatchback",
+      "epaSizeClass": "Small Wagon",
+      "onSaleDate": null,
+      "msrp": 39990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 75,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 259,
+        "source": "https://usa.nissannews.com/en-US/releases/2027-nissan-leaf-press-kit"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.2,
+        "horsepowerHp": 215,
+        "topSpeedMph": 99
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 20,
+        "maxCubicFeet": 55.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.3,
+      "links": {
+        "manufacturerSpec": "https://usa.nissannews.com/en-US/releases/2027-nissan-leaf-press-kit",
+        "review": "https://www.edmunds.com/nissan/leaf/"
+      },
+      "notes": "MSRP excludes the $1,575 destination fee. Adds 19-inch wheels, a dimming panoramic roof, heated front and rear seats, a heated steering wheel, a head-up display and Bose audio to the SV+. A V2L outlet is built into the cargo area; using V2L from the J1772 port needs an adapter. Both trims have the same battery and motor. Two charge ports: NACS for fast charging and J1772 for home charging, which is faster for 2027 (11 kW, up from 7). The 0-60 time is Edmunds' test. Nissan announced 2027 prices on December 17, 2026 without a dealer arrival date, so some dealers may still only have the 2026."
     },
     {
       "id": "porsche-macan-electric-2025-4-awd",

@@ -3180,6 +3180,18 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## Leaf batch (2026-12-28)
+
+Nissan Leaf rebased to MY2027 from Nissan's 2026-12-17 US press kit (price sheet and trim-by-trim spec
+table): SV+ kept, Platinum+ added, S+ retired because Nissan dropped it for 2027.
+
+- **Old errors fixed**: V2L was "no", but every trim has it (the SV+ through an adapter, the Platinum+
+  also through a cargo outlet). Our 2026 records said 11 kW Level 2; that is new for 2027.
+- nissanusa.com still showed only the 2026 on 2026-12-28, S+ included, so the links go to the press kit.
+- [ ] Nissan gave no on-sale date, so `onSaleDate` is blank and the page reads "Available now"; check it has reached dealers
+- [ ] Point `manufacturerSpec` at nissanusa.com once it shows the 2027
+- [ ] Needs 2027 EPA links once fueleconomy.gov is back
+
 ## Toyota batch (2026-12-28)
 
 bZ (2 trims to 5) and bZ Woodland (2 trims) rebased to MY2027 from toyota.com's full-spec pages and
@@ -3261,7 +3273,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Mercedes-Benz EQE SUV** MY2025 → MY2027: from $64,950; EPA lists 320+, not our 350+/500
 - [ ] **Mercedes-Benz EQS SUV** MY2025 → MY2027: from $89,950; EPA lists 400 and 550 4MATIC, not our 450+/580
 - [ ] **Mercedes-Benz EQS Sedan** MY2025 → MY2027: 450+ $101,450, 580 $123,900; new 800V platform, so re-source everything
-- [ ] **Nissan Leaf** MY2026 → MY2027: SV+ $35,190, Platinum+ $39,990. **S+ is dropped: retire that trim in the rebase**
+- [x] **Nissan Leaf** MY2026 → MY2027: done 2026-12-28, SV+ and Platinum+; S+ retired (see "Leaf batch" above)
 - [ ] **Porsche Cayenne Electric** MY2026 → MY2027: S $126,300, Turbo $163,000; deliveries Q1 2027
 - [ ] **Porsche Macan Electric** MY2025 → MY2027: base $80,300, 4 $84,000 (dealer listing, verify)
 - [ ] **Porsche Taycan** MY2025 → MY2027: from $111,900
@@ -3322,6 +3334,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **191** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota). The audit now flags reuse.
+  have reused it. The next id is **192** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
