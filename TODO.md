@@ -3180,6 +3180,22 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## Toyota batch (2026-12-28)
+
+bZ (2 trims to 5) and bZ Woodland (2 trims) rebased to MY2027 from toyota.com's full-spec pages and
+Toyota's August 2026 releases, which say both are unchanged from 2026.
+
+- **Old errors fixed**: the bZ was "no" for heat pump (Toyota's 2026 release lists one), V2L (every bZ
+  has a 1500W cargo outlet) and the Limited's ventilated seats (standard). Old prices included
+  delivery. The base Woodland was "no" for heated rear seats and wheel; both are standard.
+- **Limited AWD range is 278**: Toyota's 2027 release says both 278 and 299; its spec page says 278.
+- **Hands-free is "yes" on the bZ Limited only.** The XLE does not get Traffic Jam Assist and Toyota's
+  Woodland pages never mention it. Toyota's releases tie it to Remote Connect ($8), but its bZ page
+  and support article say Drive Connect, which comes in the $15 plan.
+- **Woodland 0-60** is 4.5s in the 2027 release; the 2026 release said 4.4.
+- [ ] bZ and Woodland: no top speed published. Woodland front trunk not confirmed (Edmunds says the bZ has none)
+- [ ] Both need 2027 EPA links once fueleconomy.gov is back
+
 ## Subaru batch (2026-12-28)
 
 Solterra (2 trims to 4) and Uncharted (2 to 3) rebased to MY2027 from subaru.com's trim tables and
@@ -3193,7 +3209,7 @@ Subaru's June 2026 price releases.
 - **0-60**: Solterra XT 4.8s and Uncharted GT 4.2s are Edmunds tests. The GT's old 4.7 had no source.
 - **Top speed**: Solterra XT 101 mph is Car and Driver's, as reported by Electrek.
 - The old Uncharted notes said it was on a different platform from the Solterra; that claim is gone.
-- [ ] Toyota bZ, bZ Woodland and Lexus ES/RZ may offer the same Traffic Jam Assist: check when rebasing
+- [ ] Lexus ES/RZ may offer the same Traffic Jam Assist: check when rebasing (Toyota checked, see "Toyota batch")
 - [ ] Solterra heat pump: was "no" on the 2025, not confirmed for the redesigned car, so blank
 - [ ] Uncharted: no source for a V2L outlet either way; Sport needs a 0-60 and top speed
 - [ ] Solterra Premium and Limited (233 hp) need a 0-60 and top speed
@@ -3250,8 +3266,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Rivian R1T** MY2025 → MY2027: from $79,990; same renaming
 - [x] **Subaru Solterra** MY2025 → MY2027: done 2026-12-28, now all 4 trims (see "Subaru batch" above)
 - [x] **Subaru Uncharted** MY2026 → MY2027: done 2026-12-28, now all 3 trims (see "Subaru batch" above)
-- [ ] **Toyota bZ** MY2026 → MY2027: from about $34,980
-- [ ] **Toyota bZ Woodland** MY2026 → MY2027: $45,380 / $47,480
+- [x] **Toyota bZ** MY2026 → MY2027: done 2026-12-28, now all 5 trims (see "Toyota batch" above)
+- [x] **Toyota bZ Woodland** MY2026 → MY2027: done 2026-12-28, both trims (see "Toyota batch" above)
 - [ ] **VinFast VF8** MY2025 → MY2027: Eco $40,400, Plus $45,600
 - [ ] **VinFast VF9** MY2025 → MY2027: EPA lists VF 9 Plus
 - [ ] **Volvo EX90** MY2026 → MY2027: EPA lists it
@@ -3303,6 +3319,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **186** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru). The audit now flags reuse.
+  have reused it. The next id is **189** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 188 to Toyota). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

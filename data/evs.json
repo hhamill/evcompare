@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:5c96b6895528b89715c1aabd480df5f190c225e36ce38f0e9fc0bf3aa86198b6",
+  "hash": "sha256:256733891f4daf27b5a05a71b862776c361631241df56e742e03bc573d1b6aa4",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 143,
+  "count": 146,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -9322,18 +9322,18 @@
       "notes": "Tesla renamed this trim tier mid-2026 — Long Range Standard/AWD became Premium RWD/Premium AWD (a label change, not a spec change). Battery capacity is a third-party estimate — Tesla doesn't officially publish pack capacity."
     },
     {
-      "id": "toyota-bz-2026-xle-fwd",
-      "url": "https://evcompare.org/2026/bz/xle-fwd/",
+      "id": "toyota-bz-2027-xle-fwd",
+      "url": "https://evcompare.org/2027/bz/xle-fwd/",
       "catalogId": 113,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Toyota",
       "model": "bZ",
       "trim": "XLE FWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 36350,
+      "msrp": 34980,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -9350,11 +9350,11 @@
       },
       "range": {
         "epaMiles": 236,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49983"
+        "source": "https://www.toyota.com/bz/2027/features/"
       },
       "performance": {
         "zeroTo60Sec": 8,
-        "horsepowerHp": 168,
+        "horsepowerHp": 165,
         "topSpeedMph": null
       },
       "charging": {
@@ -9362,8 +9362,8 @@
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11,
-        "vehicleToLoad": false,
-        "heatPump": false
+        "vehicleToLoad": true,
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -9392,30 +9392,29 @@
       "cargo": {
         "rearCubicFeet": 27.7,
         "maxCubicFeet": 56.9,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": 8.2,
+      "groundClearanceIn": 8.1,
       "links": {
-        "manufacturerSpec": "https://www.toyota.com/bz/",
-        "review": "https://www.edmunds.com/toyota/bz/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49983"
+        "manufacturerSpec": "https://www.toyota.com/bz/2027/features/",
+        "review": "https://www.edmunds.com/toyota/bz/"
       },
-      "notes": "Uses the smaller 57.7 kWh base battery (the bigger 74.7 kWh pack is reserved for XLE Plus/Limited trims). Renamed from bZ4X to 'bZ' for MY2026 as part of a facelift with a new front/rear fascia. Switched from CCS1 to a native NACS port; DC fast-charge ceiling is standardized at 150 kW across trims (was split 150/100 kW FWD/AWD on the old bZ4X), and Level 2 AC charging increased to 11 kW (was 6.6 kW). Toyota's current trim ladder is XLE / XLE Plus / Limited, each FWD or AWD. Public sources for this trim are limited: Toyota does not publish a top speed for the bZ, and the spec databases still carry only the pre-facelift bZ4X, whose figures do not transfer to this more powerful car — so top speed is left blank rather than estimated."
+      "notes": "MSRP excludes the $1,595 delivery fee. The only bZ with the smaller 57.7 kWh battery; every other trim has 74.7 kWh. Seats are fabric and SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
     },
     {
-      "id": "toyota-bz-2026-limited-awd",
-      "url": "https://evcompare.org/2026/bz/limited-awd/",
-      "catalogId": 114,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "toyota-bz-2027-xle-fwd-plus",
+      "url": "https://evcompare.org/2027/bz/xle-fwd-plus/",
+      "catalogId": 186,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Toyota",
       "model": "bZ",
-      "trim": "Limited AWD",
-      "modelYear": 2026,
+      "trim": "XLE FWD Plus",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 46750,
+      "msrp": 37980,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -9423,7 +9422,7 @@
       "seatingRows": 2,
       "maxPassengers": 5,
       "builtInBoosterSeats": false,
-      "drivetrain": "AWD",
+      "drivetrain": "FWD",
       "allWheelDriveAvailable": true,
       "battery": {
         "usableKwh": 74.7,
@@ -9431,12 +9430,12 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 278,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49986"
+        "epaMiles": 314,
+        "source": "https://www.toyota.com/bz/2027/features/"
       },
       "performance": {
-        "zeroTo60Sec": 4.9,
-        "horsepowerHp": 338,
+        "zeroTo60Sec": 6.1,
+        "horsepowerHp": 221,
         "topSpeedMph": null
       },
       "charging": {
@@ -9444,8 +9443,8 @@
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11,
-        "vehicleToLoad": false,
-        "heatPump": false
+        "vehicleToLoad": true,
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -9463,27 +9462,269 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20
+        18
       ],
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 27.7,
+        "maxCubicFeet": 56.9,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8.1,
+      "links": {
+        "manufacturerSpec": "https://www.toyota.com/bz/2027/features/",
+        "review": "https://www.edmunds.com/toyota/bz/"
+      },
+      "notes": "MSRP excludes the $1,595 delivery fee. The longest-range bZ: the XLE with the bigger 74.7 kWh battery and a stronger motor. Seats are fabric and SofTex synthetic leather. The 0-60 time is Edmunds' test of the 221 hp front-wheel-drive bZ. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
+    },
+    {
+      "id": "toyota-bz-2027-xle-awd",
+      "url": "https://evcompare.org/2027/bz/xle-awd/",
+      "catalogId": 187,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Toyota",
+      "model": "bZ",
+      "trim": "XLE AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 39980,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 288,
+        "source": "https://www.toyota.com/bz/2027/features/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 338,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 27.7,
+        "maxCubicFeet": 56.9,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8.1,
+      "links": {
+        "manufacturerSpec": "https://www.toyota.com/bz/2027/features/",
+        "review": "https://www.edmunds.com/toyota/bz/"
+      },
+      "notes": "MSRP excludes the $1,595 delivery fee. The XLE with the bigger battery, a second motor and all-wheel drive. Seats are fabric and SofTex synthetic leather. The 0-60 time is Toyota's; Edmunds measured 4.6 seconds. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
+    },
+    {
+      "id": "toyota-bz-2027-limited-fwd",
+      "url": "https://evcompare.org/2027/bz/limited-fwd/",
+      "catalogId": 188,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Toyota",
+      "model": "bZ",
+      "trim": "Limited FWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 43380,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 299,
+        "source": "https://www.toyota.com/bz/2027/features/"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.1,
+        "horsepowerHp": 221,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 27.7,
         "maxCubicFeet": 56.9,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": 8.2,
+      "groundClearanceIn": 8.1,
       "links": {
-        "manufacturerSpec": "https://www.toyota.com/bz/",
-        "review": "https://www.edmunds.com/toyota/bz/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49986"
+        "manufacturerSpec": "https://www.toyota.com/bz/2027/features/",
+        "review": "https://www.edmunds.com/toyota/bz/"
       },
-      "notes": "AWD dual-motor, 338 hp combined — a meaningful power jump from the old bZ4X Limited AWD's 214 hp. DC fast-charge is unified at 150 kW (the old bZ4X AWD was capped at 100 kW). Renamed from bZ4X to 'bZ' for MY2026 as part of a facelift with a new front/rear fascia; switched from CCS1 to native NACS, and Level 2 AC charging increased to 11 kW (was 6.6 kW). Public sources for this trim are limited: Toyota does not publish a top speed for the bZ, and the spec databases still carry only the pre-facelift bZ4X, whose figures do not transfer to this more powerful car — so top speed is left blank rather than estimated."
+      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, a panoramic glass roof, ventilated front seats and heated rear seats to the XLE FWD Plus. Seats are SofTex synthetic leather. The 0-60 time is Edmunds' test of the 221 hp front-wheel-drive bZ. A 120V/1500W outlet is built into the cargo area. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on limited-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed."
+    },
+    {
+      "id": "toyota-bz-2027-limited-awd",
+      "url": "https://evcompare.org/2027/bz/limited-awd/",
+      "catalogId": 114,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Toyota",
+      "model": "bZ",
+      "trim": "Limited AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 45380,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 278,
+        "source": "https://www.toyota.com/bz/2027/features/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 338,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 27.7,
+        "maxCubicFeet": 56.9,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8.1,
+      "links": {
+        "manufacturerSpec": "https://www.toyota.com/bz/2027/features/",
+        "review": "https://www.edmunds.com/toyota/bz/"
+      },
+      "notes": "MSRP excludes the $1,595 delivery fee. The Limited with a second motor and all-wheel drive. Its range is 10 miles shorter than the XLE AWD's, which has 18-inch wheels. Seats are SofTex synthetic leather. The 0-60 time is Toyota's; Edmunds measured 4.6 seconds. A 120V/1500W outlet is built into the cargo area. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on limited-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed."
     },
     {
       "id": "vinfast-vf8-2025-eco-awd",
@@ -11547,18 +11788,18 @@
       "notes": "Cheaper entry point below the Grand Touring — same Gravity body/platform but a smaller 89 kWh pack (vs. Grand Touring's 123 kWh) and single-tier motor output. Base configuration is the 5-seat/2-row layout (111.9 cu ft folded); a 7-seat/3-row option also exists (106.2 cu ft folded). Ground clearance is adjustable via air suspension, so no single figure is published. Public sources for this trim are limited on top speed: Lucid publishes one for the Grand Touring but not the Touring, and the two have different power outputs, so the Grand Touring's figure is not carried across."
     },
     {
-      "id": "toyota-bz-woodland-2026-woodland",
-      "url": "https://evcompare.org/2026/bz-woodland/woodland/",
+      "id": "toyota-bz-woodland-2027-woodland",
+      "url": "https://evcompare.org/2027/bz-woodland/woodland/",
       "catalogId": 144,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Toyota",
       "model": "bZ Woodland",
       "trim": "Woodland",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 45300,
+      "msrp": 45380,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -11575,10 +11816,10 @@
       },
       "range": {
         "epaMiles": 281,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50305"
+        "source": "https://www.toyota.com/bzwoodland/2027/features/"
       },
       "performance": {
-        "zeroTo60Sec": 4.4,
+        "zeroTo60Sec": 4.5,
         "horsepowerHp": 375,
         "topSpeedMph": null
       },
@@ -11587,7 +11828,7 @@
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11,
-        "vehicleToLoad": null,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -11611,36 +11852,35 @@
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": false,
-        "heatedRearSeats": false
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": null,
-        "maxCubicFeet": 74.9,
+        "rearCubicFeet": 33.8,
+        "maxCubicFeet": 74.3,
         "frunkCubicFeet": null
       },
       "towCapacityLbs": 3500,
-      "groundClearanceIn": 8.3,
+      "groundClearanceIn": 8.4,
       "links": {
-        "manufacturerSpec": "https://www.toyota.com/bzwoodland/",
-        "review": "https://insideevs.com/reviews/787449/toyota-bz-woodland-ev-review-2026/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50305"
+        "manufacturerSpec": "https://www.toyota.com/bzwoodland/2027/features/",
+        "review": "https://www.edmunds.com/toyota/bz-woodland/"
       },
-      "notes": "Off-road-styled variant of the compact bZ (formerly bZ4X, renamed 'bZ' for MY2026), listed as its own model since Toyota markets Woodland as a distinct trim family. Standard AWD dual-motor, no FWD/single-motor option. Two EPA-certified range configurations exist depending on tire choice (235/60R18 = 281 mi used here, 235/65R18 = 260 mi). Woodland Premium adds heated and ventilated seats over this base Woodland grade. Public sources for this model are limited on top speed: Toyota does not publish one, and the spec databases carry only the pre-facelift bZ4X, which is a different vehicle — so it is left blank rather than estimated."
+      "notes": "MSRP excludes the $1,595 delivery fee. A longer, roomier and more powerful bZ with standard all-wheel drive, roof rails and a tow rating. Optional all-terrain tires cut the range to 260 miles. Seats are SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
     },
     {
-      "id": "toyota-bz-woodland-2026-woodland-premium",
-      "url": "https://evcompare.org/2026/bz-woodland/woodland-premium/",
+      "id": "toyota-bz-woodland-2027-woodland-premium",
+      "url": "https://evcompare.org/2027/bz-woodland/woodland-premium/",
       "catalogId": 145,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Toyota",
       "model": "bZ Woodland",
       "trim": "Woodland Premium",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 47400,
+      "msrp": 47480,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -11657,10 +11897,10 @@
       },
       "range": {
         "epaMiles": 281,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50305"
+        "source": "https://www.toyota.com/bzwoodland/2027/features/"
       },
       "performance": {
-        "zeroTo60Sec": 4.4,
+        "zeroTo60Sec": 4.5,
         "horsepowerHp": 375,
         "topSpeedMph": null
       },
@@ -11669,7 +11909,7 @@
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11,
-        "vehicleToLoad": null,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -11697,18 +11937,17 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": null,
-        "maxCubicFeet": 74.9,
+        "rearCubicFeet": 33.3,
+        "maxCubicFeet": 71.8,
         "frunkCubicFeet": null
       },
       "towCapacityLbs": 3500,
-      "groundClearanceIn": 8.3,
+      "groundClearanceIn": 8.4,
       "links": {
-        "manufacturerSpec": "https://www.toyota.com/bzwoodland/",
-        "review": "https://insideevs.com/reviews/787449/toyota-bz-woodland-ev-review-2026/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50305"
+        "manufacturerSpec": "https://www.toyota.com/bzwoodland/2027/features/",
+        "review": "https://www.edmunds.com/toyota/bz-woodland/"
       },
-      "notes": "Off-road-styled variant of the compact bZ (formerly bZ4X, renamed 'bZ' for MY2026), listed as its own model since Toyota markets Woodland as a distinct trim family. Standard AWD dual-motor, no FWD/single-motor option. Two EPA-certified range configurations exist depending on tire choice (235/60R18 = 281 mi used here, 235/65R18 = 260 mi). Adds heated and ventilated seats over the base Woodland grade. Public sources for this model are limited on top speed: Toyota does not publish one, and the spec databases carry only the pre-facelift bZ4X, which is a different vehicle — so it is left blank rather than estimated."
+      "notes": "MSRP excludes the $1,595 delivery fee. Adds ventilated front seats, a panoramic glass roof and JBL audio to the Woodland. Optional all-terrain tires cut the range to 260 miles. Seats are SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
     },
     {
       "id": "tesla-model-y-2026-l",
