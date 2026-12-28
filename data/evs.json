@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:ebd23f3dabf4bf2bc06e236dfba40a0bebc2bbc0fc90500eb3eaad9f1bbe9dbc",
+  "hash": "sha256:9635a7e7f461380a8e07230a35d3284de86755a7b4d2fb3606b22800d13a0dda",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 127,
+  "count": 133,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -3166,18 +3166,18 @@
       "notes": "A temporary 'Boost' mode raises output to 483 hp / 516 lb-ft for 10-second bursts; 429 hp is the steady-state rating shown here. Nappa leather and heated rear seats are standard. Uses CCS1; 2026+ GV60 switches to native NACS."
     },
     {
-      "id": "hyundai-ioniq-5-2026-se-standard-range-rwd",
-      "url": "https://evcompare.org/2026/ioniq-5/se-standard-range-rwd/",
+      "id": "hyundai-ioniq-5-2027-se-standard-range-rwd",
+      "url": "https://evcompare.org/2027/ioniq-5/se-standard-range-rwd/",
       "catalogId": 51,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Hyundai",
       "model": "Ioniq 5",
       "trim": "SE Standard Range RWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 35000,
+      "msrp": 35350,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -3194,17 +3194,17 @@
       },
       "range": {
         "epaMiles": 245,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49961"
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
       },
       "performance": {
-        "zeroTo60Sec": 8.5,
+        "zeroTo60Sec": null,
         "horsepowerHp": 168,
         "topSpeedMph": 115
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 250,
+        "maxDcKw": null,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
         "heatPump": false
@@ -3241,25 +3241,510 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": 6.1,
       "links": {
-        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/se-standard-range",
-        "review": "https://cars.usnews.com/cars-trucks/hyundai/ioniq-5/specs/ioniq-5-se-standard-range-rwd-474165",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49961"
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
       },
-      "notes": "MSRP of $35,000 excludes the $1,600 destination/freight charge. AWD isn't offered on this specific SE Standard Range trim — it's available on other 2026 Ioniq 5 trims. Seats are cloth; no leather option at this trim. V2L is supported via an accessory exterior adapter at the charge port; the interior 120V household outlet is reserved for Limited/XRT. Heated front seats are standard, but heated steering wheel, heated rear seats, and ventilated seats aren't available on this trim. Not factory tow-rated — only the XRT trim (with optional hitch) is rated to tow, 2,700 lb."
+      "notes": "MSRP excludes the $1,650 destination fee. The entry Ioniq 5, and the only one with the smaller 63 kWh battery. Rear-wheel drive only. Seats are cloth. Powering external devices (V2L) needs a $235 adapter for the charge port. Hyundai gives a tow rating only for the XRT. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW, and no 0-60 time."
     },
     {
-      "id": "hyundai-ioniq-5-2026-limited-awd",
-      "url": "https://evcompare.org/2026/ioniq-5/limited-awd/",
-      "catalogId": 52,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "hyundai-ioniq-5-2027-se-rwd",
+      "url": "https://evcompare.org/2027/ioniq-5/se-rwd/",
+      "catalogId": 170,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "Limited AWD",
-      "modelYear": 2026,
+      "trim": "SE RWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 48975,
+      "msrp": 37850,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 318,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 225,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.3,
+        "maxCubicFeet": 58.5,
+        "frunkCubicFeet": 0.85
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
+      },
+      "notes": "MSRP excludes the $1,650 destination fee. The SE with the larger 84 kWh battery. A heat pump comes only with all-wheel drive. Seats are cloth. Powering external devices (V2L) needs a $235 adapter for the charge port. Hyundai gives a tow rating only for the XRT. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW, and no 0-60 time."
+    },
+    {
+      "id": "hyundai-ioniq-5-2027-se-awd",
+      "url": "https://evcompare.org/2027/ioniq-5/se-awd/",
+      "catalogId": 171,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SE AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 41350,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 290,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 320,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.3,
+        "maxCubicFeet": 58.5,
+        "frunkCubicFeet": 0.85
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
+      },
+      "notes": "MSRP excludes the $1,650 destination fee. All-wheel drive adds a second motor and a heat pump to the SE. Seats are cloth. Powering external devices (V2L) needs a $235 adapter for the charge port. Hyundai gives a tow rating only for the XRT. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW, and no 0-60 time."
+    },
+    {
+      "id": "hyundai-ioniq-5-2027-sel-rwd",
+      "url": "https://evcompare.org/2027/ioniq-5/sel-rwd/",
+      "catalogId": 172,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 40300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 318,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 225,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.3,
+        "maxCubicFeet": 58.5,
+        "frunkCubicFeet": 0.85
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
+      },
+      "notes": "MSRP excludes the $1,650 destination fee. A heat pump comes only with all-wheel drive. Seats are H-Tex synthetic leather. Powering external devices (V2L) needs a $235 adapter for the charge port. Hyundai gives a tow rating only for the XRT. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW, and no 0-60 time."
+    },
+    {
+      "id": "hyundai-ioniq-5-2027-sel-awd",
+      "url": "https://evcompare.org/2027/ioniq-5/sel-awd/",
+      "catalogId": 173,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 43800,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 290,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 320,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.3,
+        "maxCubicFeet": 58.5,
+        "frunkCubicFeet": 0.85
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
+      },
+      "notes": "MSRP excludes the $1,650 destination fee. All-wheel drive adds a second motor and a heat pump to the SEL. Seats are H-Tex synthetic leather. Powering external devices (V2L) needs a $235 adapter for the charge port. Hyundai gives a tow rating only for the XRT. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW, and no 0-60 time."
+    },
+    {
+      "id": "hyundai-ioniq-5-2027-xrt-awd",
+      "url": "https://evcompare.org/2027/ioniq-5/xrt-awd/",
+      "catalogId": 174,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "XRT AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 46625,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 259,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 320,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.3,
+        "maxCubicFeet": 58.5,
+        "frunkCubicFeet": 0.85
+      },
+      "towCapacityLbs": 2700,
+      "groundClearanceIn": 7,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
+      },
+      "notes": "MSRP excludes the $1,650 destination fee. The off-road version, raised 23 mm, with all-terrain tires and terrain modes. The 2,700 lb tow rating needs the factory hitch, which makes it $47,075. Seats are H-Tex synthetic leather. A V2L outlet is built in at the second row; using V2L from the charge port needs a $235 adapter. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW, and no 0-60 time."
+    },
+    {
+      "id": "hyundai-ioniq-5-2027-limited-rwd",
+      "url": "https://evcompare.org/2027/ioniq-5/limited-rwd/",
+      "catalogId": 175,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 45325,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 318,
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 225,
+        "topSpeedMph": 115
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": false
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.3,
+        "maxCubicFeet": 58.5,
+        "frunkCubicFeet": 0.85
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
+      },
+      "notes": "MSRP excludes the $1,650 destination fee. A heat pump comes only with all-wheel drive. Seats are H-Tex synthetic leather. A V2L outlet is built in at the second row; using V2L from the charge port needs a $235 adapter. Hyundai gives a tow rating only for the XRT. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW, and no 0-60 time."
+    },
+    {
+      "id": "hyundai-ioniq-5-2027-limited-awd",
+      "url": "https://evcompare.org/2027/ioniq-5/limited-awd/",
+      "catalogId": 52,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 49225,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -3276,17 +3761,17 @@
       },
       "range": {
         "epaMiles": 269,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49963"
+        "source": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs"
       },
       "performance": {
-        "zeroTo60Sec": 4.6,
+        "zeroTo60Sec": 4.7,
         "horsepowerHp": 320,
         "topSpeedMph": 115
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 250,
+        "maxDcKw": null,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
         "heatPump": true
@@ -3323,11 +3808,10 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": 6.1,
       "links": {
-        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/limited",
-        "review": "https://cars.usnews.com/cars-trucks/hyundai/ioniq-5/specs/ioniq-5-limited-awd-474172",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49963"
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs",
+        "review": "https://www.edmunds.com/hyundai/ioniq-5/"
       },
-      "notes": "Dual-motor AWD: 165 kW rear + 74 kW front motor (239 kW / 320 hp combined, 446 lb-ft). Seat material is Hyundai's synthetic 'H-Tex' leatherette, not genuine leather. V2L includes both the exterior charge-port adapter and the interior 120V household outlet on this trim. Not factory tow-rated — only XRT (with optional hitch) is tow-rated."
+      "notes": "MSRP excludes the $1,650 destination fee. All-wheel drive adds a second motor, a heat pump and 20-inch wheels to the Limited. Seats are H-Tex synthetic leather. A V2L outlet is built in at the second row; using V2L from the charge port needs a $235 adapter. Hyundai gives a tow rating only for the XRT. Hyundai publishes a 10-80% DC charging time (20 minutes on a charger above 250 kW) rather than the car's own peak speed in kW. The 0-60 time is Edmunds' test result; Hyundai doesn't publish one."
     },
     {
       "id": "hyundai-ioniq-9-2026-s-rwd",
@@ -9348,7 +9832,7 @@
       "id": "hyundai-ioniq-5-n-2026",
       "url": "https://evcompare.org/2026/ioniq-5-n/n/",
       "catalogId": 132,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Hyundai",
       "model": "Ioniq 5 N",
       "trim": "N",
@@ -9410,10 +9894,10 @@
         "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": true
+        "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 26.3,
+        "rearCubicFeet": 26.1,
         "maxCubicFeet": 59.3,
         "frunkCubicFeet": 0.85
       },

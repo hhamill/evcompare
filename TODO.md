@@ -3151,6 +3151,20 @@ specification, features and pricing pages plus kia.com's trim comparison.
 - [ ] EV9 needs 2027 EPA links once fueleconomy.gov is back
 - [ ] Lexus ES (2) and RZ (2) also use a maker press release as their "Review" link
 
+## Ioniq 5 batch (2026-12-28)
+
+Rebased to MY2027, 2 trims became 8, from hyundaiusa.com's trim comparison and Hyundai's 24 November
+2026 price list. News coverage had the older $35,250 base price; it is now $35,350.
+
+- **Peak DC charging was 250 kW and is now blank.** Hyundai's 2027 sheet says its kW figures are "max
+  rates for chargers – not actual vehicle charging rates". This drops the Ioniq 5 from the 250 kW+ page.
+- **0-60:** Hyundai publishes none. Limited AWD is Edmunds' tested 4.7s (was an unsourced 4.6). The
+  base car's 8.5s had no source and is blank, as are the other trims.
+- **Ioniq 5 N** (still MY2026): Hyundai's list has no heated rear seats, and rear cargo is 26.1, not 26.3.
+- [ ] Find a tested or published peak DC kW and 0-60 for the other Ioniq 5 trims
+- [ ] Ioniq 5 needs 2027 EPA links once fueleconomy.gov is back
+- [ ] Ioniq 9's 350 kW peak may be the same charger-rating mix-up: check it in its rebase
+
 ## New model year out: rebase 45 models
 
 Prices are leads from news coverage, not vendor-verified. Confirm each with the maker before writing.
@@ -3174,8 +3188,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **GMC Hummer EV SUV** MY2025 → MY2027: as the pickup
 - [ ] **GMC Sierra EV** MY2026 → MY2027: production from October 2026
 - [ ] **Genesis GV60** MY2025 → MY2027: from $46,250 on genesis.com
-- [ ] **Hyundai Ioniq 5** MY2026 → MY2027: from $35,250
-- [ ] **Hyundai Ioniq 5 N** MY2026 → MY2027: unchanged carryover
+- [x] **Hyundai Ioniq 5** MY2026 → MY2027: done 2026-12-28, now all 8 trims (see "Ioniq 5 batch" above)
+- [ ] **Hyundai Ioniq 5 N** MY2026 → MY2027: Hyundai calls it a carryover with no changes, but on 2026-12-28 its US site still sold the 2026 and gave no 2027 price. Rebase once it does
 - [ ] **Hyundai Ioniq 9** MY2026 → MY2027: new Calligraphy Black Ink; pricing was still pending 2026-11-11
 - [x] **Kia EV6** MY2026 → MY2027: done 2026-12-28, now all 7 trims (see "Kia batch" above)
 - [x] **Kia EV9** MY2026 → MY2027: done 2026-12-28, now all 5 trims (see "Kia batch" above)
@@ -3248,6 +3262,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **170** (155 to 169 went to the Kia batch). The audit now flags reuse.
+  have reused it. The next id is **176** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
