@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:eac0c966b84f2ad301f4ddd9f46990f53ee0a8eb80258f208e0637848f20ea47",
+  "hash": "sha256:ea436e3f061006d9049b9b65b2ffccf118b6409182c41a2bb49961b233bfdcc9",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 155,
+  "count": 157,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -2413,18 +2413,18 @@
       "notes": "MSRP excludes the $1,800 destination fee. All-wheel drive adds a second motor to the RS. Seats are synthetic leather. Ventilated front seats and heated rear seats are options. Super Cruise is an option, and includes three years of service before the monthly fee. The 1,500 lb tow rating needs an accessory hitch. The 0-60 time is Car and Driver's test. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
     },
     {
-      "id": "chevrolet-silverado-ev-2026-wt-standard-range",
-      "url": "https://evcompare.org/2026/silverado-ev/wt-standard-range/",
-      "catalogId": 32,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "chevrolet-silverado-ev-2027-lt-standard-range",
+      "url": "https://evcompare.org/2027/silverado-ev/lt-standard-range/",
+      "catalogId": 199,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Chevrolet",
       "model": "Silverado EV",
-      "trim": "WT (Standard Range)",
-      "modelYear": 2026,
+      "trim": "LT (Standard Range)",
+      "modelYear": 2027,
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 54895,
+      "msrp": 61900,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -2441,25 +2441,107 @@
       },
       "range": {
         "epaMiles": 286,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49642"
+        "source": "https://www.chevrolet.com/electric/silverado-ev"
       },
       "performance": {
         "zeroTo60Sec": null,
-        "horsepowerHp": 510,
-        "topSpeedMph": 112
+        "horsepowerHp": 605,
+        "topSpeedMph": null
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 350,
-        "level2Kw": 11,
+        "maxDcKw": 220,
+        "level2Kw": 11.5,
         "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 10.8
+      },
+      "towCapacityLbs": 8500,
+      "groundClearanceIn": 8.2,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/silverado-ev",
+        "review": "https://www.edmunds.com/chevrolet/silverado-ev/"
+      },
+      "notes": "MSRP excludes the $2,595 destination fee. The cheapest Silverado EV you can order now that the Work Truck is sold only to fleets. Super Cruise and ventilated seats need the Extended Range. No 0-60 time is listed because Chevrolet doesn't publish one for this version. Horsepower is in Wide Open Watts mode. Seats are synthetic leather."
+    },
+    {
+      "id": "chevrolet-silverado-ev-2027-lt-extended-range",
+      "url": "https://evcompare.org/2027/silverado-ev/lt-extended-range/",
+      "catalogId": 200,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Silverado EV",
+      "trim": "LT (Extended Range)",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 70100,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 170,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 410,
+        "source": "https://news.gm.com/home.detail.html/Pages/news/us/en/2025/may/0521-Trail-Boss-joins-2026-Chevrolet-Silverado-EV.html"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 645,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -2473,41 +2555,121 @@
       },
       "wheelSizesIn": [
         18,
-        20
+        22
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": false,
-        "heatedSteeringWheel": null,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
         "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 10.7
+        "frunkCubicFeet": 10.8
       },
-      "towCapacityLbs": 8000,
-      "groundClearanceIn": 8,
+      "towCapacityLbs": 12500,
+      "groundClearanceIn": 8.2,
       "links": {
         "manufacturerSpec": "https://www.chevrolet.com/electric/silverado-ev",
-        "review": "https://www.edmunds.com/chevrolet/silverado-ev/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49642"
+        "review": "https://www.edmunds.com/chevrolet/silverado-ev/"
       },
-      "notes": "Pickup truck with no enclosed rear cargo hold — storage is a 10.7 cu ft front 'e-trunk' plus a 5'11\" composite bed. WT Standard Range is the base configuration. Super Cruise (hands-free highway driver-assist, not full self-driving) is offered. GM's Ultium DC fast-charge ceiling is 350 kW platform-wide; WT's standard onboard AC charger is 11 kW."
+      "notes": "MSRP excludes the $2,595 destination fee. The LT with a bigger battery, faster charging and the highest tow rating. The 410-mile range is GM's figure for the same truck in 2026; Chevrolet hasn't posted one for 2027. Super Cruise, ventilated front seats, heated rear seats and faster 19.2 kW home charging are options. Super Cruise includes three years of service before the monthly fee. No 0-60 time is listed because Chevrolet doesn't publish one for this version. Horsepower is in Wide Open Watts mode. Seats are synthetic leather."
     },
     {
-      "id": "chevrolet-silverado-ev-2026-rst-max-range",
-      "url": "https://evcompare.org/2026/silverado-ev/rst-max-range/",
-      "catalogId": 33,
-      "lastVerifiedDate": "2026-09-01",
+      "id": "chevrolet-silverado-ev-2027-trail-boss-extended-range",
+      "url": "https://evcompare.org/2027/silverado-ev/trail-boss-extended-range/",
+      "catalogId": 201,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Chevrolet",
       "model": "Silverado EV",
-      "trim": "RST (Max Range)",
-      "modelYear": 2026,
+      "trim": "Trail Boss (Extended Range)",
+      "modelYear": 2027,
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 98695,
+      "msrp": 71000,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 170,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 410,
+        "source": "https://news.gm.com/home.detail.html/Pages/news/us/en/2025/may/0521-Trail-Boss-joins-2026-Chevrolet-Silverado-EV.html"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 625,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 10.8
+      },
+      "towCapacityLbs": 12500,
+      "groundClearanceIn": 10.1,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/silverado-ev",
+        "review": "https://www.edmunds.com/chevrolet/silverado-ev/"
+      },
+      "notes": "MSRP excludes the $2,595 destination fee. The off-road version, with a 2-inch lift, 35-inch all-terrain tires and four-wheel steering. The 410-mile range is GM's figure for the same truck in 2026; Chevrolet hasn't posted one for 2027. Super Cruise, ventilated front seats, heated rear seats and faster 19.2 kW home charging are options. Super Cruise includes three years of service before the monthly fee. No 0-60 time is listed because Chevrolet doesn't publish one for this version. Horsepower is in Wide Open Watts mode. Seats are synthetic leather."
+    },
+    {
+      "id": "chevrolet-silverado-ev-2027-trail-boss-max-range",
+      "url": "https://evcompare.org/2027/silverado-ev/trail-boss-max-range/",
+      "catalogId": 202,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Silverado EV",
+      "trim": "Trail Boss (Max Range)",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 87800,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -2523,13 +2685,13 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 460,
-        "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2026&year2=2026&make=Chevrolet&baseModel=Silverado&srchtyp=ymm&pageno=1&rowLimit=50"
+        "epaMiles": 478,
+        "source": "https://www.chevrolet.com/electric/silverado-ev"
       },
       "performance": {
-        "zeroTo60Sec": 4.5,
-        "horsepowerHp": 754,
-        "topSpeedMph": 112
+        "zeroTo60Sec": null,
+        "horsepowerHp": 750,
+        "topSpeedMph": null
       },
       "charging": {
         "portType": "NACS",
@@ -2540,8 +2702,8 @@
         "heatPump": true
       },
       "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
+        "appleCarPlay": false,
+        "androidAuto": false,
         "wirelessPhoneCharging": true
       },
       "driverAssist": {
@@ -2555,10 +2717,10 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        24
+        18
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -2566,15 +2728,15 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 10.7
+        "frunkCubicFeet": 10.8
       },
-      "towCapacityLbs": 10000,
-      "groundClearanceIn": "N/A",
+      "towCapacityLbs": 10200,
+      "groundClearanceIn": 10.1,
       "links": {
         "manufacturerSpec": "https://www.chevrolet.com/electric/silverado-ev",
-        "review": "https://www.caranddriver.com/chevrolet/silverado-ev"
+        "review": "https://www.edmunds.com/chevrolet/silverado-ev/"
       },
-      "notes": "Pickup truck with no enclosed rear cargo hold — storage is a 10.7 cu ft front 'e-trunk' plus bed. RST is the range-topping trim with the 205 kWh Max Range Ultium pack. The 460-mile range figure is GM's own advertised estimate for RST (no RST-specific EPA-certified rating has been published). 754 hp / 785 lb-ft and the 4.5s 0-60 reflect RST's 'Wide Open Watts' launch-control peak; sustained output is lower. Super Cruise (hands-free highway driver-assist, not full self-driving) is available. RST rides on adjustable Adaptive Air Ride suspension, so no single ground-clearance figure is published. epaSizeClass is taken from EPA's 2026 Silverado EV Max Range WT entry (id 49639, Standard Pickup Trucks 4WD): EPA certifies the Max Range pack only in WT trim (493mi), not RST, and size class is a property of the vehicle rather than of its trim. No epaWindowSticker link, since no EPA entry describes this RST record and its 460mi figure."
+      "notes": "MSRP excludes the $2,595 destination fee. The Trail Boss with the biggest battery, and Super Cruise, ventilated front seats, heated rear seats and a pass-through midgate as standard. Super Cruise includes three years of service before the monthly fee. The 478-mile range is GM's own estimate, not an EPA rating. Chevrolet says only that 0-60 takes \"under 4.2\" seconds, so no time is listed. Horsepower is in Wide Open Watts mode. Seats are synthetic leather."
     },
     {
       "id": "dodge-charger-daytona-2025-scat-pack-awd",

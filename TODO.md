@@ -3180,6 +3180,22 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## Silverado EV batch (2026-12-28)
+
+Chevrolet Silverado EV rebased to MY2027: LT (Standard and Extended Range) and Trail Boss (Extended and
+Max Range), the four trims in Chevrolet's builder. Neither 2026 trim survived, so both are retired.
+
+- **Work Truck left out.** GM Authority reports the Standard Range one closed to orders in October 2026
+  (a few were still in Chevrolet's dealer inventory on 2026-12-28). The Extended and Max Range ones are
+  fleet-only, at $69,300 and $84,400 on gmfleet.com. Re-add if Chevrolet reopens the $53,500 one.
+- **Old errors fixed**: Apple CarPlay and Android Auto were "yes" (Edmunds: neither), fast charging was
+  350 kW on every battery (Chevrolet: 220, 300 or 350), and leather was "yes" (it's synthetic).
+- Horsepower is GM Authority's 2027 table; Chevrolet publishes only the 750 hp maximum. Tow ratings for the
+  Standard and Max Range come from trucks in Chevrolet's inventory.
+- Trail Boss Max range: the model page says 478 miles (GM estimate); the builder's 493 is the Work Truck's.
+- [ ] CarPlay is "yes" on the 2026 Sierra EV, 2025 Hummer EVs and most Cadillacs: recheck each at its rebase
+- [ ] 410 miles for both Extended Range trims is GM's 2026 figure; check it against EPA's 2027 entries, and add EPA links
+
 ## Chevy batch (2026-12-28)
 
 Chevrolet Blazer EV (LT and RS, FWD and AWD, plus SS) and Equinox EV (LT 1, LT 2 and RS, FWD and AWD)
@@ -3271,7 +3287,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Cadillac Vistiq** MY2026 → MY2027: $80,395 with destination
 - [x] **Chevrolet Blazer EV** MY2026 → MY2027: done 2026-12-28, five trims (see "Chevy batch" above)
 - [x] **Chevrolet Equinox EV** MY2026 → MY2027: done 2026-12-28, six trims (see "Chevy batch" above)
-- [ ] **Chevrolet Silverado EV** MY2026 → MY2027: production from October 2026; three configurations dropped, so check ours survive
+- [x] **Chevrolet Silverado EV** MY2026 → MY2027: done 2026-12-28, four trims; both 2026 trims retired (see "Silverado EV batch" above)
 - [ ] **Dodge Charger Daytona** MY2025 → MY2027: Scat Pack $72,495, native NACS. **R/T is gone since MY2026: retire that trim in the rebase**
 - [ ] **Fiat 500e** MY2025 → MY2026: Pop $35,700, NACS; no 2027 announced
 - [ ] **Ford Mustang Mach-E** MY2026 → MY2027: 88 kWh pack now standard, from about $40,000; standard-range trim gone
@@ -3353,6 +3369,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **199** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Chevys). The audit now flags reuse.
+  have reused it. The next id is **203** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
