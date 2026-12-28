@@ -18,7 +18,7 @@
 //     Volvo EX60's Plus/Ultra, both of which were real missing trims. Where B says we are short we
 //     are definitely short; where B is quiet we may still be.
 //   * A newer EPA year is evidence of staleness, not proof, and the same year is not proof of
-//     currency. EPA lags brand-new cars (the 2027 EX60 has no entry at all) and sometimes disagrees
+//     currency. EPA lags brand-new cars (the 2027 EX60 had no entry for months after orders opened) and sometimes disagrees
 //     with the maker outright — Lexus designates the electric ES as MY2027 while EPA certified it
 //     as 2026, already investigated and cleared.
 //   * C is "our matcher could not assess this", NOT "EPA has nothing". Model naming diverges wildly

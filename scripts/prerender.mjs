@@ -24,7 +24,7 @@ import { findSimilarCars } from "../js/similar.js";
 import { buildHubs, hubCars, hubsForCar } from "../js/hubs.js";
 import { hubPath } from "../js/router.js";
 import { datasetWrapper, WARRANTY_HTML, DISCLAIMER_TEXT } from "./dataset-meta.mjs";
-import { FIELDS, GROUP_ORDER, carSummarySentence, fmtVal, fieldByKey, isRealValue } from "../js/fields.js";
+import { FIELDS, GROUP_ORDER, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks } from "../js/fields.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -200,13 +200,8 @@ function staticLinksBlock(car) {
   const rangeSourceHref = safeHref(car.range?.source);
   if (manufacturerSpecHref) links.push(`<a href="${esc(manufacturerSpecHref)}" target="_blank" rel="noopener">Manufacturer specs ↗</a>`);
   if (reviewHref) links.push(`<a href="${esc(reviewHref)}" target="_blank" rel="noopener">Review ↗</a>`);
-  if (epaStickerHref) links.push(`<a href="${esc(epaStickerHref)}" target="_blank" rel="noopener">EPA window sticker ↗</a>`);
-  // Not every range comes from EPA: some records cite the maker or the press. Name the link for
-  // where it goes, and drop it when it repeats one already shown above.
-  if (rangeSourceHref && rangeSourceHref !== manufacturerSpecHref && rangeSourceHref !== reviewHref) {
-    const label = /^https?:\/\/(www\.)?fueleconomy\.gov\//.test(rangeSourceHref) ? "fueleconomy.gov" : "Range source";
-    links.push(`<a href="${esc(rangeSourceHref)}" target="_blank" rel="noopener">${label} ↗</a>`);
-  }
+  for (const l of epaAndRangeLinks(epaStickerHref, rangeSourceHref, [manufacturerSpecHref, reviewHref]))
+    links.push(`<a href="${esc(l.href)}" target="_blank" rel="noopener">${l.label} ↗</a>`);
   return links.length ? `<div class="modal-section"><h4>Links</h4><div class="modal-links">${links.join("")}</div></div>` : "";
 }
 

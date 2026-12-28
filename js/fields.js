@@ -257,3 +257,29 @@ export function carSummarySentence(car) {
   if (details.length) sentence += ` with ${details.join(" and ")}`;
   return sentence + ".";
 }
+
+// fueleconomy.gov went down in mid-December 2026 with no return date, so EPA links open the same
+// record on Energy Star's copy instead (it uses the same ids). The data keeps the fueleconomy.gov
+// URLs: set this to false when the site is back and every link reverts.
+const FUELECONOMY_DOWN = true;
+const FUELECONOMY = /^https?:\/\/(www\.)?fueleconomy\.gov\//;
+const ENERGY_STAR = "https://www.energystar.gov/products/ev_chargers/electric-vehicles-and-hybrids/details/";
+
+// The EPA and range-source links for a car, shared by the app and the prerendered pages.
+// Takes already-validated hrefs; `shown` lists links displayed above, so none repeats.
+export function epaAndRangeLinks(stickerHref, rangeHref, shown) {
+  const out = [];
+  const add = (href, label) => {
+    if (!href) return;
+    if (FUELECONOMY_DOWN && FUELECONOMY.test(href)) {
+      const id = href.match(/[?&]id=(\d+)/)?.[1];
+      if (!id) return; // a list page, which Energy Star has no copy of
+      [href, label] = [ENERGY_STAR + id, "EPA ratings (Energy Star)"];
+    }
+    if (!shown.includes(href) && !out.some(l => l.href === href)) out.push({ href, label });
+  };
+  add(stickerHref, "EPA window sticker");
+  // Not every range comes from EPA: some records cite the maker or the press.
+  add(rangeHref, FUELECONOMY.test(rangeHref || "") ? "fueleconomy.gov" : "Range source");
+  return out;
+}

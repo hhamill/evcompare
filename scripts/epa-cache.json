@@ -615,6 +615,14 @@
     "range": 335,
     "fetchedOn": "2026-08-28"
   },
+  "49662": {
+    "year": 2026,
+    "make": "Hyundai",
+    "model": "Ioniq 9 AWD",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 320,
+    "fetchedOn": "2026-12-28"
+  },
   "49663": {
     "year": 2026,
     "make": "Hyundai",
@@ -898,6 +906,14 @@
     "range": 277,
     "fetchedOn": "2026-08-28"
   },
+  "50199": {
+    "year": 2026,
+    "make": "Fiat",
+    "model": "500e All Season",
+    "vclass": "Minicompact Cars",
+    "range": 141,
+    "fetchedOn": "2026-12-28"
+  },
   "50201": {
     "year": 2026,
     "make": "Ford",
@@ -1090,6 +1106,118 @@
     "range": 325,
     "fetchedOn": "2026-08-28"
   },
+  "50612": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "LYRIQ 11kW Charger",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 326,
+    "fetchedOn": "2026-12-28"
+  },
+  "50614": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "LYRIQ AWD 11kW Charger",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 319,
+    "fetchedOn": "2026-12-28"
+  },
+  "50616": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "LYRIQ AWD V SERIES 11kW Charger",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 285,
+    "fetchedOn": "2026-12-28"
+  },
+  "50617": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "LYRIQ AWD V SERIES 19kW Charger",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 285,
+    "fetchedOn": "2026-12-28"
+  },
+  "50618": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "OPTIQ AWD 11kW Charger",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 303,
+    "fetchedOn": "2026-12-28"
+  },
+  "50620": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "OPTIQ AWD V SERIES 11kW Charger",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 278,
+    "fetchedOn": "2026-12-28"
+  },
+  "50622": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "OPTIQ RWD 11kW Charger",
+    "vclass": "Standard Sport Utility Vehicle 2WD",
+    "range": 317,
+    "fetchedOn": "2026-12-28"
+  },
+  "50624": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "VISTIQ 11kW Charger",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 305,
+    "fetchedOn": "2026-12-28"
+  },
+  "50625": {
+    "year": 2027,
+    "make": "Cadillac",
+    "model": "VISTIQ 19kW Charger",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 300,
+    "fetchedOn": "2026-12-28"
+  },
+  "50626": {
+    "year": 2027,
+    "make": "Chevrolet",
+    "model": "Blazer EV AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 283,
+    "fetchedOn": "2026-12-28"
+  },
+  "50627": {
+    "year": 2027,
+    "make": "Chevrolet",
+    "model": "Blazer EV AWD SS",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 302,
+    "fetchedOn": "2026-12-28"
+  },
+  "50628": {
+    "year": 2027,
+    "make": "Chevrolet",
+    "model": "Blazer EV FWD",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 312,
+    "fetchedOn": "2026-12-28"
+  },
+  "50630": {
+    "year": 2027,
+    "make": "Chevrolet",
+    "model": "Equinox EV AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 307,
+    "fetchedOn": "2026-12-28"
+  },
+  "50631": {
+    "year": 2027,
+    "make": "Dodge",
+    "model": "Charger Daytona Scat Pack AWD 305/35ZR20",
+    "vclass": "Large Cars",
+    "range": 267,
+    "fetchedOn": "2026-12-28"
+  },
   "50634": {
     "year": 2027,
     "make": "Genesis",
@@ -1130,6 +1258,134 @@
     "range": 306,
     "fetchedOn": "2026-12-28"
   },
+  "50642": {
+    "year": 2027,
+    "make": "Hyundai",
+    "model": "Ioniq 5 AWD (19inch Wheels)",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 290,
+    "fetchedOn": "2026-12-28"
+  },
+  "50643": {
+    "year": 2027,
+    "make": "Hyundai",
+    "model": "Ioniq 5 AWD (20inch Wheels)",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 269,
+    "fetchedOn": "2026-12-28"
+  },
+  "50644": {
+    "year": 2027,
+    "make": "Hyundai",
+    "model": "Ioniq 5 AWD XRT",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 259,
+    "fetchedOn": "2026-12-28"
+  },
+  "50645": {
+    "year": 2027,
+    "make": "Hyundai",
+    "model": "Ioniq 5 RWD",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 318,
+    "fetchedOn": "2026-12-28"
+  },
+  "50646": {
+    "year": 2027,
+    "make": "Hyundai",
+    "model": "Ioniq 5 Standard range",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 245,
+    "fetchedOn": "2026-12-28"
+  },
+  "50648": {
+    "year": 2027,
+    "make": "Kia",
+    "model": "EV3 Long Range AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 280,
+    "fetchedOn": "2026-12-28"
+  },
+  "50649": {
+    "year": 2027,
+    "make": "Kia",
+    "model": "EV3 Long Range FWD",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 321,
+    "fetchedOn": "2026-12-28"
+  },
+  "50650": {
+    "year": 2027,
+    "make": "Kia",
+    "model": "EV3 Long Range GT AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 280,
+    "fetchedOn": "2026-12-28"
+  },
+  "50651": {
+    "year": 2027,
+    "make": "Kia",
+    "model": "EV3 Standard Range FWD",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 221,
+    "fetchedOn": "2026-12-28"
+  },
+  "50689": {
+    "year": 2027,
+    "make": "Subaru",
+    "model": "Solterra 20 AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 278,
+    "fetchedOn": "2026-12-28"
+  },
+  "50690": {
+    "year": 2027,
+    "make": "Subaru",
+    "model": "Solterra AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 288,
+    "fetchedOn": "2026-12-28"
+  },
+  "50691": {
+    "year": 2027,
+    "make": "Subaru",
+    "model": "Trailseeker 20 inch AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 274,
+    "fetchedOn": "2026-12-28"
+  },
+  "50692": {
+    "year": 2027,
+    "make": "Subaru",
+    "model": "Trailseeker AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 281,
+    "fetchedOn": "2026-12-28"
+  },
+  "50693": {
+    "year": 2027,
+    "make": "Subaru",
+    "model": "Uncharted",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 308,
+    "fetchedOn": "2026-12-28"
+  },
+  "50694": {
+    "year": 2027,
+    "make": "Subaru",
+    "model": "Uncharted 20 inch AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 273,
+    "fetchedOn": "2026-12-28"
+  },
+  "50695": {
+    "year": 2027,
+    "make": "Subaru",
+    "model": "Uncharted AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 287,
+    "fetchedOn": "2026-12-28"
+  },
   "50696": {
     "year": 2027,
     "make": "Volvo",
@@ -1145,5 +1401,77 @@
     "vclass": "Standard Sport Utility Vehicle 2WD",
     "range": 295,
     "fetchedOn": "2026-08-28"
+  },
+  "50841": {
+    "year": 2027,
+    "make": "Chevrolet",
+    "model": "Equinox EV FWD",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 319,
+    "fetchedOn": "2026-12-28"
+  },
+  "50863": {
+    "year": 2027,
+    "make": "Toyota",
+    "model": "bZ (energy capacity 200 Ah)",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 236,
+    "fetchedOn": "2026-12-28"
+  },
+  "50864": {
+    "year": 2027,
+    "make": "Toyota",
+    "model": "bZ (energy capacity 191 Ah)",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 314,
+    "fetchedOn": "2026-12-28"
+  },
+  "50865": {
+    "year": 2027,
+    "make": "Toyota",
+    "model": "bZ AWD",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 288,
+    "fetchedOn": "2026-12-28"
+  },
+  "50866": {
+    "year": 2027,
+    "make": "Toyota",
+    "model": "bZ AWD LIMITED",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 278,
+    "fetchedOn": "2026-12-28"
+  },
+  "50867": {
+    "year": 2027,
+    "make": "Toyota",
+    "model": "bZ LIMITED",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 299,
+    "fetchedOn": "2026-12-28"
+  },
+  "50868": {
+    "year": 2027,
+    "make": "Toyota",
+    "model": "bZ Woodland AWD 235/60R18",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 281,
+    "fetchedOn": "2026-12-28"
+  },
+  "50870": {
+    "year": 2027,
+    "make": "Toyota",
+    "model": "C-HR AWD 18inch",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 287,
+    "fetchedOn": "2026-12-28"
+  },
+  "50874": {
+    "year": 2027,
+    "make": "Volvo",
+    "model": "EX60 P6 electric",
+    "vclass": "Standard Sport Utility Vehicle 2WD",
+    "range": 307,
+    "fetchedOn": "2026-12-28"
   }
 }

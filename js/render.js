@@ -1,4 +1,4 @@
-import { FIELDS, GROUP_ORDER, bodyIcon, carSummarySentence, fmtVal, fieldByKey, isRealValue } from "./fields.js";
+import { FIELDS, GROUP_ORDER, bodyIcon, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks } from "./fields.js";
 import { findSimilarCars } from "./similar.js";
 import { carPath, hubPath } from "./router.js";
 import { hubsForCar } from "./hubs.js";
@@ -396,13 +396,8 @@ export function renderDetailModal(body, car, { inCompare, onToggleCompare, allCa
   const rangeSourceHref = safeHref(car.range?.source);
   if (manufacturerSpecHref) links.push(`<a href="${esc(manufacturerSpecHref)}" target="_blank" rel="noopener">Manufacturer specs ↗</a>`);
   if (reviewHref) links.push(`<a href="${esc(reviewHref)}" target="_blank" rel="noopener">Review ↗</a>`);
-  if (epaStickerHref) links.push(`<a href="${esc(epaStickerHref)}" target="_blank" rel="noopener">EPA window sticker ↗</a>`);
-  // Not every range comes from EPA: some records cite the maker or the press. Name the link for
-  // where it goes, and drop it when it repeats one already shown above.
-  if (rangeSourceHref && rangeSourceHref !== manufacturerSpecHref && rangeSourceHref !== reviewHref) {
-    const label = /^https?:\/\/(www\.)?fueleconomy\.gov\//.test(rangeSourceHref) ? "fueleconomy.gov" : "Range source";
-    links.push(`<a href="${esc(rangeSourceHref)}" target="_blank" rel="noopener">${label} ↗</a>`);
-  }
+  for (const l of epaAndRangeLinks(epaStickerHref, rangeSourceHref, [manufacturerSpecHref, reviewHref]))
+    links.push(`<a href="${esc(l.href)}" target="_blank" rel="noopener">${l.label} ↗</a>`);
 
   body.innerHTML = `
     ${/* Pinned to the top of the scrolling body so the car you are reading about stays on

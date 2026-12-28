@@ -3143,12 +3143,13 @@ specification, features and pricing pages plus kia.com's trim comparison.
 - **Links said "fueleconomy.gov" whatever they opened.** 29 records cite the maker or the press for
   range. Those now read "Range source", or are dropped when they repeat a link already shown.
 - [ ] EV6 frunk volumes (1.8 RWD, 0.7 AWD) are carried over from MY2026; not found in Kia's 2027 pages
-- [ ] EV3 needs EPA links and `epaSizeClass` once fueleconomy.gov is back; EV6 needs 2027 EPA links
+- [x] EV3 EPA links and `epaSizeClass`: done 2026-12-28 from Energy Star (see "EPA links" above)
+- [ ] EV6 needs 2027 EPA links; Energy Star has none yet
 - [ ] EV3 peak DC kW: Kia publishes only charging times
 - **EV9 Light and Wind claimed features they lack.** Light had a heat pump, heated steering wheel and
   heated rear seats, and Wind had heated rear seats; Kia's 2027 sheets say otherwise. Level 2 is
   10.9 kW, not 11. Their "Review" link was Kia's own spec sheet; it is now Edmunds.
-- [ ] EV9 needs 2027 EPA links once fueleconomy.gov is back
+- [ ] EV9 needs 2027 EPA links; Energy Star has none yet
 - [ ] Lexus ES (2) and RZ (2) also use a maker press release as their "Review" link
 
 ## Ioniq 5 batch (2026-12-28)
@@ -3162,7 +3163,7 @@ Rebased to MY2027, 2 trims became 8, from hyundaiusa.com's trim comparison and H
   base car's 8.5s had no source and is blank, as are the other trims.
 - **Ioniq 5 N** (still MY2026): Hyundai's list has no heated rear seats, and rear cargo is 26.1, not 26.3.
 - [ ] Find a tested or published peak DC kW and 0-60 for the other Ioniq 5 trims
-- [ ] Ioniq 5 needs 2027 EPA links once fueleconomy.gov is back
+- [x] Ioniq 5 2027 EPA links: done 2026-12-28 from Energy Star (see "EPA links" above)
 - [x] Ioniq 9's 350 kW peak was the same charger-rating mix-up (see "Ioniq 9 batch" below)
 
 ## Ioniq 9 batch (2026-12-28)
@@ -3178,7 +3179,24 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Tow**: the 2026 trim pages say 3,500 lb RWD and 5,000 lb AWD with trailer brakes. The 2027 media
   page says a 3,500 lb maximum, so check this again in the rebase.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
-- [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
+- [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
+
+## EPA links (2026-12-28)
+
+fueleconomy.gov has been down since between December 11 and 14, per archived copies (The Autopian), with no reason or
+return date given. Energy Star's EV finder copies the same records under the same ids and still works.
+
+- **Visitors now go to Energy Star.** `FUELECONOMY_DOWN` in `js/fields.js` sends every EPA link to the matching Energy
+  Star page. The data still holds fueleconomy.gov URLs, so set it to `false` when the site returns.
+  All 64 records already linked were checked: each has an Energy Star page with the range we show.
+- **71 entries gained an EPA link** and 13 a size class, each checked for make, year, drive and range.
+- **To list a year**: `.../electric-vehicles-and-hybrids/results?vehicle_type_filter=Electric+Vehicle&year_filter=2027&page_number=0`
+  (20 a page; `make_filter=` narrows it). Loads with `curl`; keep 1.5 s or more between requests.
+- **EX60**: EPA now rates the 22-inch wheels separately (295 mi P6, 312 mi P10), so 50874 and 50696 are the cars we list.
+  The four EX60 notes were written for us, not visitors, and are rewritten.
+- `npm run fetch-epa` and `find-epa-id` still call fueleconomy.gov, so they won't work until it is back.
+- [ ] Not on Energy Star: EV6, EV9, Leaf, Silverado EV, all GMCs, Escalade IQ and IQL, C-HR XSE, R2 Premium (EPA lists only
+  the Performance), R1S Quad Max 2025, Cyberbeast, Model Y L, Cayenne Electric, E-Transit
 
 ## GV60 and Mach-E batch (2026-12-28)
 
@@ -3225,8 +3243,7 @@ Fiat 500e to MY2026 (Pop and Icona). The electric Charger R/T is retired.
   records on 2026-12-28, so it may be able to fill the 2027 EPA links listed in the batches below.
 - [ ] Charger Scat Pack Plus front trunk size: standard on the Plus, no volume published
 - [ ] 500e: heated steering wheel, front trunk, cargo with the seats down
-- [ ] 2027 Charger and 2026 500e EPA links: neither turned up in Energy Star's search, but that search also missed the
-  2026 Chargers, whose record pages exist, so a miss there proves nothing
+- [x] 2027 Charger and 2026 500e EPA links: done 2026-12-28 from Energy Star (see "EPA links" above)
 
 ## GMC batch (2026-12-28)
 
@@ -3250,7 +3267,7 @@ power, range, 0-60 and price; it is a $9,995 option on the 3X.
 - [ ] Hummer 3X towing with the 24-module battery
 - [ ] What "Luxury Seating" is made of (Sierra Denali, Hummers); leather is unknown there, not "yes" as before
 - [ ] Hummer 3X pickup 0-60 on the standard battery; Sierra 0-60 for the Elevation Standard, both AT4s and Denali Extended
-- [ ] All eleven need their 2027 EPA links once fueleconomy.gov is back
+- [ ] All eleven need their 2027 EPA links; Energy Star has none yet
 
 ## Second Cadillac batch (2026-12-28)
 
@@ -3263,7 +3280,7 @@ builder, and the longer Escalade IQL added as its own model (3). Luxury and Spor
 - Vistiq front trunk is 0: Electrek and AAA both say it has none.
 - 0-60 stays on Cadillac's figures, with the measured time in the note, so the IQ and IQL compare fairly.
 - [ ] Escalade IQ and IQL range is Cadillac's estimate; EPA had no entry for either in 2025 or 2026
-- [ ] Vistiq needs its 2027 EPA links once fueleconomy.gov is back
+- [x] Vistiq 2027 EPA links: done 2026-12-28 from Energy Star (see "EPA links" above). Escalade IQ and IQL are not listed
 
 ## Cadillac batch (2026-12-28)
 
@@ -3279,7 +3296,7 @@ builder's `/compare` page, which needs `&trim=` in the address to load.
 - [ ] Lyriq RWD towing is blank: Cadillac's spec page says 3,500 lbs, GM Authority says GM rates it at zero. The owner's manual or GM's trailering guide would settle it
 - [ ] No 0-60 test found for the regular 2026-27 Optiq (315 or 440 hp); front trunk also unconfirmed
 - [ ] Lyriq RWD 0-60 is blank: Car and Driver's 5.7 is reported against 340 hp in one place and 365 hp in our own older notes. Find the original test
-- [ ] Needs 2027 EPA links once fueleconomy.gov is back
+- [x] 2027 EPA links: done 2026-12-28 from Energy Star (see "EPA links" above)
 
 ## Silverado EV batch (2026-12-28)
 
@@ -3314,7 +3331,7 @@ marks every feature Standard, Available or Not Available per trim, and `/summary
 - Super Cruise is $39.99 a month on chevrolet.com, after three years included. Also filled in on the
   Bolt RS and both Silverado EVs, which that page names.
 - [x] GMC Super Cruise price: gmc.com says $39.99 too, done 2026-12-28
-- [ ] Needs 2027 EPA links once fueleconomy.gov is back
+- [x] 2027 EPA links: done 2026-12-28 from Energy Star (see "EPA links" above)
 
 ## Leaf batch (2026-12-28)
 
@@ -3326,7 +3343,7 @@ table): SV+ kept, Platinum+ added, S+ retired because Nissan dropped it for 2027
 - nissanusa.com still showed only the 2026 on 2026-12-28, S+ included, so the links go to the press kit.
 - [ ] Nissan gave no on-sale date, so `onSaleDate` is blank and the page reads "Available now"; check it has reached dealers
 - [ ] Point `manufacturerSpec` at nissanusa.com once it shows the 2027
-- [ ] Needs 2027 EPA links once fueleconomy.gov is back
+- [ ] Needs 2027 EPA links; Energy Star has none for the Leaf yet
 
 ## Toyota batch (2026-12-28)
 
@@ -3345,7 +3362,7 @@ Toyota's August 2026 releases, which say both are unchanged from 2026.
 - **C-HR** added with both trims. Its V2L outlet is in Toyota's release but missing from the spec page,
   so absence from that page is not a "no". XSE heated rear seats are an option, so not "standard".
 - [ ] C-HR: heat pump and top speed not confirmed
-- [ ] All three need 2027 EPA links, and the C-HR its `epaSizeClass`, once fueleconomy.gov is back
+- [x] 2027 EPA links and the C-HR's `epaSizeClass`: done 2026-12-28 from Energy Star (see "EPA links" above), except the C-HR XSE (273 mi), which is not listed
 
 ## Subaru batch (2026-12-28)
 
@@ -3367,7 +3384,7 @@ Subaru's June 2026 price releases.
 - **Trailseeker** added with 3 trims. Subaru lists a "Touring Leather" at $300 more; that is an
   upholstery option, so it is `leatherAvailable` on the Touring and not a trim.
 - [ ] Trailseeker: heat pump, front trunk and top speed not confirmed (two aggregators say 112 mph)
-- [ ] All three need 2027 EPA links, and the Trailseeker its `epaSizeClass`, once fueleconomy.gov is back
+- [x] 2027 EPA links and the Trailseeker's `epaSizeClass`: done 2026-12-28 from Energy Star (see "EPA links" above)
 
 **Similar-vehicles bug, fixed the same day:** the panel treated unknown values as "no", so a third of
 its feature differences (821 of 2,407) had no data behind them. `js/similar.js` now compares only
