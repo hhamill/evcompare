@@ -3092,3 +3092,141 @@ confirm the trim is real before it is written.
 - [ ] **BMW i4 M60 horsepower disagreement.** We record 593 hp; BMW's own FAQ says 591. Small, but
       it is the vendor contradicting us on a headline spec, so it wants one check rather than a
       shrug. Found incidentally while sourcing the xDrive40.
+
+---
+
+# TODO: Lineup review (2026-12-28)
+
+Every model checked for whether it is still made for the US and which model year is current. Sources
+are maker statements via the trade press unless noted. EPA figures here come from the September cache:
+fueleconomy.gov was down for maintenance (HTTP 503) on the day.
+
+## Retired: 42 trims, 22 models
+
+Removed from `data/evs.json` (now 112 trims, 61 models). Reasons and sources are in
+`scripts/retired.json`; the full records are in git at `8bc57ba`. Dealers may still hold new stock
+of some of these. Rule applied: the US version is no longer made or allocated.
+
+- **Acura ZDX** (2), 2025-09: Discontinued by Acura after MY2024
+- **Audi Q4 e-tron** (2), 2026-12: Audi of America confirmed no MY2027
+- **Audi Q8 e-tron** (1), 2025-02: Production ended
+- **BMW i4** (3), 2026-12: BMW confirmed production ended; MY2026 was the last
+- **BMW iX** (2), 2026-04: BMW ended US allocation; MY2026 was the last
+- **Ford F-150 Lightning** (2), 2025-12: Ford ended production
+- **Genesis Electrified G80** (1), 2025-08: Genesis dropped it from North America
+- **Honda Prologue** (2), 2026-12: Honda confirmed the end after MY2026; line closes this month
+- **Hyundai Ioniq 6** (2), 2026-03: Standard car dropped from the US; only the Ioniq 6 N continues
+- **Kia Niro EV** (2), 2026: EV powertrain discontinued; 2027 Niro is hybrid only
+- **Mercedes-Benz EQB** (2), 2025-09: Mercedes confirmed not offered in the US after MY2025
+- **Mercedes-Benz EQE Sedan** (2), 2026-10: Mercedes confirmed no MY2027 for the US
+- **Nissan Ariya** (2), 2025: Dropped from the US for MY2026
+- **Polestar 2** (2), 2025: Dropped from the US
+- **Polestar 3** (2), 2026-06: Denied US authorization from MY2027; selling remaining stock
+- **Polestar 4** (2), 2026-06: Denied US authorization from MY2027; selling remaining stock
+- **Tesla Model X** (2), 2026-04: Discontinued by Tesla
+- **Volkswagen ID.4** (2), 2026-04: Chattanooga production ended; no MY2027; ID. Tiguan is the successor
+- **Volvo EC40** (2), 2026: No longer sold in the US
+- **Volvo EX30** (2), 2026-03: Volvo Car USA confirmed the end after MY2026; dealer orders closed 2026-03-20
+- **Mercedes-Maybach EQS SUV** (1), 2026-10: Mercedes confirmed no MY2027 for the US
+- **Tesla Model S** (2), 2026-04: Discontinued by Tesla
+
+## New model year out: rebase 45 models
+
+Prices are leads from news coverage, not vendor-verified. Confirm each with the maker before writing.
+
+- [ ] **Audi Q6 e-tron** MY2025 → MY2027: from $64,500. EPA lists it, so the older claim here that EPA has no 2027 Q6 is wrong
+- [ ] **Audi SQ6 e-tron** MY2025 → MY2027: EPA lists it
+- [ ] **Audi e-tron GT** MY2025 → MY2027: EPA lists S e-tron GT and RS performance
+- [ ] **BMW i5** MY2026 → MY2027: EPA lists it, plus an xDrive40 we lack
+- [ ] **BMW i7** MY2026 → MY2027: xDrive50 / xDrive60; half-sourced already (see the ranked list)
+- [ ] **Cadillac Escalade IQ** MY2026 → MY2027: native NACS; pricing not found yet
+- [ ] **Cadillac Lyriq** MY2025 → MY2027: about $61,995 with destination; sources differ by $300
+- [ ] **Cadillac Optiq** MY2025 → MY2027: price cut in October 2026
+- [ ] **Cadillac Vistiq** MY2026 → MY2027: $80,395 with destination
+- [ ] **Chevrolet Blazer EV** MY2026 → MY2027: $46,495 FWD / $49,495 AWD; now native NACS
+- [ ] **Chevrolet Equinox EV** MY2026 → MY2027: EPA lists it
+- [ ] **Chevrolet Silverado EV** MY2026 → MY2027: production from October 2026; three configurations dropped, so check ours survive
+- [ ] **Dodge Charger Daytona** MY2025 → MY2027: Scat Pack $72,495, native NACS. **R/T is gone since MY2026: retire that trim in the rebase**
+- [ ] **Fiat 500e** MY2025 → MY2026: Pop $35,700, NACS; no 2027 announced
+- [ ] **Ford Mustang Mach-E** MY2026 → MY2027: 88 kWh pack now standard, from about $40,000; standard-range trim gone
+- [ ] **GMC Hummer EV Pickup** MY2025 → MY2027: production from 2026-11-30; native NACS. Unparks the 2026 Hummer item: skip to 2027
+- [ ] **GMC Hummer EV SUV** MY2025 → MY2027: as the pickup
+- [ ] **GMC Sierra EV** MY2026 → MY2027: production from October 2026
+- [ ] **Genesis GV60** MY2025 → MY2027: from $46,250 on genesis.com
+- [ ] **Hyundai Ioniq 5** MY2026 → MY2027: from $35,250
+- [ ] **Hyundai Ioniq 5 N** MY2026 → MY2027: unchanged carryover
+- [ ] **Hyundai Ioniq 9** MY2026 → MY2027: new Calligraphy Black Ink; pricing was still pending 2026-11-11
+- [ ] **Kia EV6** MY2026 → MY2027: from $37,900
+- [ ] **Kia EV9** MY2026 → MY2027: $54,990 to $71,990
+- [ ] **Lexus RZ** MY2026 → MY2027: 350e $47,495 with delivery; dealers early 2027
+- [ ] **Lucid Air** MY2025 → MY2027: prices unchanged
+- [ ] **Lucid Gravity** MY2026 → MY2027: Touring $79,900, Grand Touring $98,900
+- [ ] **MINI Countryman Electric** MY2025 → MY2027: SE ALL4 from $45,200, 216 mi
+- [ ] **Mercedes-Benz CLA** MY2026 → MY2027: EPA lists it
+- [ ] **Mercedes-Benz EQE SUV** MY2025 → MY2027: from $64,950; EPA lists 320+, not our 350+/500
+- [ ] **Mercedes-Benz EQS SUV** MY2025 → MY2027: from $89,950; EPA lists 400 and 550 4MATIC, not our 450+/580
+- [ ] **Mercedes-Benz EQS Sedan** MY2025 → MY2027: 450+ $101,450, 580 $123,900; new 800V platform, so re-source everything
+- [ ] **Nissan Leaf** MY2026 → MY2027: SV+ $35,190, Platinum+ $39,990. **S+ is dropped: retire that trim in the rebase**
+- [ ] **Porsche Cayenne Electric** MY2026 → MY2027: S $126,300, Turbo $163,000; deliveries Q1 2027
+- [ ] **Porsche Macan Electric** MY2025 → MY2027: base $80,300, 4 $84,000 (dealer listing, verify)
+- [ ] **Porsche Taycan** MY2025 → MY2027: from $111,900
+- [ ] **Rivian R1S** MY2025 → MY2027: from $83,990; trims renamed Premium / Performance / Quad
+- [ ] **Rivian R1T** MY2025 → MY2027: from $79,990; same renaming
+- [ ] **Subaru Solterra** MY2025 → MY2027: Premium $38,495
+- [ ] **Subaru Uncharted** MY2026 → MY2027: Premium $34,995, Sport $39,795, GT $43,795
+- [ ] **Toyota bZ** MY2026 → MY2027: from about $34,980
+- [ ] **Toyota bZ Woodland** MY2026 → MY2027: $45,380 / $47,480
+- [ ] **VinFast VF8** MY2025 → MY2027: Eco $40,400, Plus $45,600
+- [ ] **VinFast VF9** MY2025 → MY2027: EPA lists VF 9 Plus
+- [ ] **Volvo EX90** MY2026 → MY2027: EPA lists it
+
+No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electrified GV70, Lexus ES, Rivian R2, Volvo EX60, Tesla Model 3, Tesla Model Y.
+
+## Watch: ending, paused or unclear
+
+- [ ] **Chevrolet Bolt**: production reported to end 2027-01-15; GM will not confirm the date. Retire once it does
+- [ ] **Tesla Cybertruck**: production due to end mid-2027. Only the Cyberbeast ($109,990) could be ordered in mid-November; the AWD was greyed out. Check whether to retire the AWD trim and update the price
+- [ ] **Hyundai Kona Electric**: skipped MY2026 on 2025 stock. A 2027 return is reported, but EPA lists none yet
+- [ ] **Jeep Wagoneer S**: skipped MY2026; Jeep promised a 2027 with NACS, no date found
+- [ ] **Volkswagen ID. Buzz**: US return slipped from 2027 to 2028, so nothing new is being shipped here. VW says it is coming back, so it stays for now
+- [ ] **Jeep Recon**: only the Moab so far; a cheaper Overland is reported for early 2027. Confirm it has reached dealers
+- [ ] **Ford E-Transit**: Ford says no successor, but no end date. 2027 status not found
+- [ ] **Mercedes-Benz G-Class**: 2027 status of the G 580 not found; EPA lists only the gas G63
+
+## New EVs to add
+
+On sale in the US, or reported as arriving at dealers:
+
+- [ ] **Kia EV3** (2027): from $29,890, 221 to 321 mi. EPA lists four versions
+- [ ] **Subaru Trailseeker** (2027): from $39,995. On sale since the 2026 model, so we missed it earlier
+- [ ] **Toyota C-HR** (2027): SE $37,080, XSE $39,080, up to 287 mi
+- [ ] **Lexus TZ** (2027), three-row: from $64,050 with destination, up to 315 mi
+- [ ] **Mercedes-Benz GLC Electric** (2027): GLC 400 4MATIC $63,500, 350 mi. Deliveries were due late 2026; confirm they began
+- [ ] **Mitsubishi Eclipse Sportback EV** (2027), Leaf-based: $37,745, 282 mi. Confirm it has reached dealers
+- [ ] **Genesis GV60 Magma** (2027): $69,950, first in CA, NY and NJ. A trim of the GV60
+- [ ] **Volvo EX40**: $56,545, 296 mi. Low priority: Volvo drops it after MY2027
+
+Priced and orderable, deliveries about to start:
+
+- [ ] **Slate Truck**: $24,950 plus $1,450 destination. Production has started; no confirmed customer delivery yet
+- [ ] **BMW i3** 50 xDrive (2027): $61,500, up to 468 mi, deliveries Q1 2027. Replaces the i4
+- [ ] **BMW iX5** 60 xDrive (2027): $79,800, Q1 2027. Replaces the iX
+- [ ] **Hyundai Ioniq 6 N** (2027): 641 hp, 245 mi, spring 2027, limited numbers, no US price yet
+
+Watch, don't add yet (supersedes the August watch list at the top of this file): Mercedes-Benz GLB
+Electric (due fall 2026, no US price found), Toyota Highlander EV and Subaru Getaway (both delayed),
+VW ID. Tiguan, Volvo EX50, Ford Fathom, Lucid Cosmos, Jaguar Type 01, Scout Traveler/Terra, VinFast VF 7
+(EPA-certified, no US price), Volvo ES90, Kia EV4 (on hold), Tesla Cybercab (invite-only).
+Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 won't come to the US.
+
+## Found along the way
+
+- **The September "EPA throttled us" diagnosis is unproven.** Today's failures looked identical but
+  were a 503 maintenance page; `epa.mjs` threw the status away and guessed. It now prints the status.
+  Still go slowly.
+- [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
+  September cache was restored.
+- **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
+  have reused it. The next id is **155**. The audit now flags reuse.
+- [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
+  deploy uses its own Node 20 and is unaffected.

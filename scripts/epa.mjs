@@ -39,7 +39,7 @@ export const save = kind => writeFileSync(FILES[kind], JSON.stringify(caches[kin
 let lastCall = 0;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-// Resolves { ok, json }. ok:false means the request failed — an empty body, a non-2xx, or
+// Resolves { ok, json, status }. ok:false means the request failed — an empty body, a non-2xx, or
 // unparseable JSON — and must not be cached.
 function request(url) {
   return new Promise(async res => {
@@ -50,10 +50,10 @@ function request(url) {
       let d = "";
       r.on("data", c => d += c);
       r.on("end", () => {
-        if (r.statusCode < 200 || r.statusCode >= 300 || !d.trim()) return res({ ok: false, json: null });
-        try { res({ ok: true, json: JSON.parse(d) }); } catch { res({ ok: false, json: null }); }
+        if (r.statusCode < 200 || r.statusCode >= 300 || !d.trim()) return res({ ok: false, json: null, status: r.statusCode });
+        try { res({ ok: true, json: JSON.parse(d) }); } catch { res({ ok: false, json: null, status: `${r.statusCode}, not JSON` }); }
       });
-    }).on("error", () => res({ ok: false, json: null }));
+    }).on("error", e => res({ ok: false, json: null, status: e.code }));
   });
 }
 
@@ -65,8 +65,8 @@ const list = j => {
 export const failures = [];
 async function cached(kind, key, url, shape) {
   if (key in caches[kind]) return caches[kind][key];
-  const { ok, json } = await request(url);
-  if (!ok) { failures.push(`${kind} ${key}`); return null; }   // deliberately not cached
+  const { ok, json, status } = await request(url);
+  if (!ok) { failures.push(`${kind} ${key} (${status})`); return null; }   // deliberately not cached
   caches[kind][key] = shape(json);
   return caches[kind][key];
 }
@@ -102,7 +102,7 @@ export function report() {
   console.log(`\n${failures.length} request(s) FAILED and were deliberately not cached:`);
   for (const f of failures.slice(0, 10)) console.log(`  · ${f}`);
   if (failures.length > 10) console.log(`  · ...and ${failures.length - 10} more`);
-  console.log(`fueleconomy.gov returns an empty body rather than an error code, so this is most`);
-  console.log(`likely throttling. Wait and re-run — cached entries won't be re-fetched.`);
+  console.log(`The status is in brackets: 503 is EPA down for maintenance, 200 is an empty body.`);
+  console.log(`Wait and re-run — cached entries won't be re-fetched.`);
   return false;
 }

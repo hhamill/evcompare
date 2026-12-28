@@ -192,6 +192,15 @@ for (const m of M) {
   seen.set(k, m);
 }
 
+// 12. catalogId reuse, against live records AND retired ones. The highest id ever issued can belong
+// to a retired car (154 did, on the first retirement), so "max in evs.json + 1" is not safe.
+const usedIds = new Map(JSON.parse(readFileSync(path.join(ROOT, "scripts", "retired.json"), "utf8"))
+  .map(r => [r.catalogId, `retired ${r.id}`]));
+for (const c of M) {
+  if (usedIds.has(c.catalogId)) flag("catalog-id", `${c.catalogId}: ${c.id} and ${usedIds.get(c.catalogId)}`);
+  usedIds.set(c.catalogId, c.id);
+}
+
 const byCheck = {};
 for (const f of flags) (byCheck[f.check] ??= []).push(f.msg);
 const LABELS = {
@@ -202,6 +211,7 @@ const LABELS = {
   "bad-link": "links.epaWindowSticker isn't a usable EPA vehicle link",
   efficiency: "Efficiency outside the plausible band — range or battery suspect",
   duplicate: "Duplicate record identity",
+  "catalog-id": "catalogId reused — an old shared compare link would open the wrong car",
   "unit-tell": "Number looks converted from metric rather than taken from a US source",
   impossible: "Structurally impossible value",
 };
