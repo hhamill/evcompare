@@ -3180,6 +3180,22 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## Cadillac batch (2026-12-28)
+
+Cadillac Lyriq (2 trims to 8) and Optiq (2 to 5) rebased to MY2027 from cadillac.com's spec pages and its
+builder's `/compare` page, which needs `&trim=` in the address to load.
+
+- **Luxury and Sport share an entry.** The builder shows them differing only in styling and $500 to $605, so
+  each pair is one record at the Luxury price. That dropped the Optiq Sport AWD (id 23), which is still sold.
+- **Old errors fixed**: Super Cruise was $25 a month (cadillac.com: $39.99, now on the Vistiq and Escalade IQ
+  too), the Lyriq Luxury and Sport had ventilated and heated rear seats they don't offer, the Optiq's
+  clearance was 7.78 inches (Cadillac: 6), and both now have a native NACS port.
+- Lyriq-V Premium's 285 miles with the 19.2 kW charger matches Energy Star's listing.
+- [ ] Lyriq RWD towing is blank: Cadillac's spec page says 3,500 lbs, GM Authority says GM rates it at zero. The owner's manual or GM's trailering guide would settle it
+- [ ] No 0-60 test found for the regular 2026-27 Optiq (315 or 440 hp); front trunk also unconfirmed
+- [ ] Lyriq RWD 0-60 is blank: Car and Driver's 5.7 is reported against 340 hp in one place and 365 hp in our own older notes. Find the original test
+- [ ] Needs 2027 EPA links once fueleconomy.gov is back
+
 ## Silverado EV batch (2026-12-28)
 
 Chevrolet Silverado EV rebased to MY2027: LT (Standard and Extended Range) and Trail Boss (Extended and
@@ -3193,7 +3209,7 @@ Max Range), the four trims in Chevrolet's builder. Neither 2026 trim survived, s
 - Horsepower is GM Authority's 2027 table; Chevrolet publishes only the 750 hp maximum. Tow ratings for the
   Standard and Max Range come from trucks in Chevrolet's inventory.
 - Trail Boss Max range: the model page says 478 miles (GM estimate); the builder's 493 is the Work Truck's.
-- [ ] CarPlay is "yes" on the 2026 Sierra EV, 2025 Hummer EVs and most Cadillacs: recheck each at its rebase
+- [ ] CarPlay is "yes" on the 2026 Sierra EV, 2025 Hummer EVs, Vistiq and Escalade IQ: recheck each at its rebase (the Lyriq does have it)
 - [ ] 410 miles for both Extended Range trims is GM's 2026 figure; check it against EPA's 2027 entries, and add EPA links
 
 ## Chevy batch (2026-12-28)
@@ -3212,7 +3228,7 @@ marks every feature Standard, Available or Not Available per trim, and `/summary
 - Towing by trim is from GM Authority; it matches where the builder offers a hitch.
 - Super Cruise is $39.99 a month on chevrolet.com, after three years included. Also filled in on the
   Bolt RS and both Silverado EVs, which that page names.
-- [ ] Cadillac Lyriq and Optiq still say $25 a month for Super Cruise, and other Cadillac and GMC records are blank: check each brand's page
+- [ ] GMC records have no Super Cruise price: check gmc.com (Cadillacs done 2026-12-28, $39.99)
 - [ ] Needs 2027 EPA links once fueleconomy.gov is back
 
 ## Leaf batch (2026-12-28)
@@ -3282,8 +3298,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **BMW i5** MY2026 → MY2027: EPA lists it, plus an xDrive40 we lack
 - [ ] **BMW i7** MY2026 → MY2027: xDrive50 / xDrive60; half-sourced already (see the ranked list)
 - [ ] **Cadillac Escalade IQ** MY2026 → MY2027: native NACS; pricing not found yet
-- [ ] **Cadillac Lyriq** MY2025 → MY2027: about $61,995 with destination; sources differ by $300
-- [ ] **Cadillac Optiq** MY2025 → MY2027: price cut in October 2026
+- [x] **Cadillac Lyriq** MY2025 → MY2027: done 2026-12-28, eight entries (see "Cadillac batch" above)
+- [x] **Cadillac Optiq** MY2025 → MY2027: done 2026-12-28, five entries (see "Cadillac batch" above)
 - [ ] **Cadillac Vistiq** MY2026 → MY2027: $80,395 with destination
 - [x] **Chevrolet Blazer EV** MY2026 → MY2027: done 2026-12-28, five trims (see "Chevy batch" above)
 - [x] **Chevrolet Equinox EV** MY2026 → MY2027: done 2026-12-28, six trims (see "Chevy batch" above)
@@ -3369,6 +3385,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **203** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV). The audit now flags reuse.
+  have reused it. The next id is **213** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

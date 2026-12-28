@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:ea436e3f061006d9049b9b65b2ffccf118b6409182c41a2bb49961b233bfdcc9",
+  "hash": "sha256:81dc761f5b8579ccf23e2544ff062c5eecef22753ca0e6869b1888dda05dbf1a",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 157,
+  "count": 166,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -736,7 +736,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -819,7 +819,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -849,18 +849,18 @@
       "notes": "Premium Sport adds power-opening front/rear doors, 24-inch wheels (up from 22-inch standard), and dual power captain's chairs over Luxury. Super Cruise (hands-free highway driver-assist, not full self-driving) is standard."
     },
     {
-      "id": "cadillac-lyriq-2025-luxury-rwd",
-      "url": "https://evcompare.org/2025/lyriq/luxury-rwd/",
+      "id": "cadillac-lyriq-2027-luxury-sport-rwd",
+      "url": "https://evcompare.org/2027/lyriq/luxury-sport-rwd/",
       "catalogId": 20,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
       "model": "Lyriq",
-      "trim": "Luxury RWD",
-      "modelYear": 2025,
+      "trim": "Luxury / Sport RWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 58590,
+      "msrp": 60100,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -877,21 +877,20 @@
       },
       "range": {
         "epaMiles": 326,
-        "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&year1=2025&year2=2025&make=Cadillac&baseModel=LYRIQ&srchtyp=ymm&pageno=1"
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
       },
       "performance": {
-        "zeroTo60Sec": 5.7,
+        "zeroTo60Sec": null,
         "horsepowerHp": 365,
         "topSpeedMph": 118
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 190,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -902,7 +901,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": 25
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -913,38 +912,37 @@
         22
       ],
       "seats": {
-        "leatherAvailable": true,
-        "ventilatedAvailable": true,
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": true
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 28,
         "maxCubicFeet": 60.8,
         "frunkCubicFeet": 0
       },
-      "towCapacityLbs": 0,
+      "towCapacityLbs": null,
       "groundClearanceIn": 7,
       "links": {
         "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
-        "review": "https://www.caranddriver.com/cadillac/lyriq",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48691"
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
       },
-      "notes": "102 kWh is Cadillac's published total pack rating; usable capacity is somewhat lower. RWD Lyriq isn't tow-rated; AWD adds a 3,500 lb tow rating. No frunk. Super Cruise (hands-free highway driver-assist, not full self-driving) is offered, $25/month after the trial period."
+      "notes": "MSRP excludes the $1,895 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $600 more. Seats are synthetic leather. No tow rating is listed because sources disagree: Cadillac's site says 3,500 lbs, but GM Authority reports that GM rates rear-wheel-drive versions at zero. No 0-60 time is listed: the 5.7 seconds often quoted appears to come from an earlier version with less power. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices. Super Cruise is standard, with three years of service before the monthly fee."
     },
     {
-      "id": "cadillac-lyriq-2025-sport-awd",
-      "url": "https://evcompare.org/2025/lyriq/sport-awd/",
+      "id": "cadillac-lyriq-2027-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/lyriq/luxury-sport-awd/",
       "catalogId": 21,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
       "model": "Lyriq",
-      "trim": "Sport AWD",
-      "modelYear": 2025,
+      "trim": "Luxury / Sport AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 62590,
+      "msrp": 63600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -961,21 +959,20 @@
       },
       "range": {
         "epaMiles": 319,
-        "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&year1=2025&year2=2025&make=Cadillac&baseModel=LYRIQ&srchtyp=ymm&pageno=1"
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
       },
       "performance": {
-        "zeroTo60Sec": 5.1,
+        "zeroTo60Sec": 5.2,
         "horsepowerHp": 515,
         "topSpeedMph": 130
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 190,
-        "level2Kw": 19.2,
+        "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -986,7 +983,334 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": 25
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28,
+        "maxCubicFeet": 60.8,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
+      },
+      "notes": "MSRP excludes the $1,895 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $600 more. All-wheel drive adds a second motor. Seats are synthetic leather. The 0-60 time is Edmunds' test of an all-wheel-drive Lyriq. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-lyriq-2027-premium-luxury-sport-rwd",
+      "url": "https://evcompare.org/2027/lyriq/premium-luxury-sport-rwd/",
+      "catalogId": 203,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "trim": "Premium Luxury / Sport RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 64100,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 326,
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 365,
+        "topSpeedMph": 118
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28,
+        "maxCubicFeet": 60.8,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": 7,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
+      },
+      "notes": "MSRP excludes the $1,895 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $600 more. Adds ventilated front seats, a 23-speaker stereo and a power liftgate to the base car. Seats are synthetic leather. Faster 19.2 kW home charging is an option. No tow rating is listed because sources disagree: Cadillac's site says 3,500 lbs, but GM Authority reports that GM rates rear-wheel-drive versions at zero. No 0-60 time is listed: the 5.7 seconds often quoted appears to come from an earlier version with less power. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-lyriq-2027-premium-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/lyriq/premium-luxury-sport-awd/",
+      "catalogId": 204,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "trim": "Premium Luxury / Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 67600,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 319,
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.2,
+        "horsepowerHp": 515,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28,
+        "maxCubicFeet": 60.8,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
+      },
+      "notes": "MSRP excludes the $1,895 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $600 more. Adds ventilated front seats, a 23-speaker stereo and a power liftgate to the base car. Seats are synthetic leather. An optional 19.2 kW home charger cuts range to 303 miles. The 0-60 time is Edmunds' test of an all-wheel-drive Lyriq. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-lyriq-2027-signature-luxury-sport-rwd",
+      "url": "https://evcompare.org/2027/lyriq/signature-luxury-sport-rwd/",
+      "catalogId": 205,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "trim": "Signature Luxury / Sport RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 67500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 326,
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 365,
+        "topSpeedMph": 118
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 28,
+        "maxCubicFeet": 60.8,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": 7,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
+      },
+      "notes": "MSRP excludes the $1,895 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $600 more. Adds 22-inch wheels, heated rear seats and three-zone climate control to the Premium. Seats are synthetic leather, with real leather as an option. Faster 19.2 kW home charging is an option. No tow rating is listed because sources disagree: Cadillac's site says 3,500 lbs, but GM Authority reports that GM rates rear-wheel-drive versions at zero. No 0-60 time is listed: the 5.7 seconds often quoted appears to come from an earlier version with less power. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-lyriq-2027-signature-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/lyriq/signature-luxury-sport-awd/",
+      "catalogId": 206,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "trim": "Signature Luxury / Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 71000,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 319,
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.2,
+        "horsepowerHp": 515,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1010,24 +1334,23 @@
       "groundClearanceIn": 7,
       "links": {
         "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
-        "review": "https://www.caranddriver.com/cadillac/lyriq",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48692"
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
       },
-      "notes": "Dual-motor AWD, 515 hp / 450 lb-ft, with 22-inch 'After Midnight' finish wheels standard on Sport. MSRP is approximate (~$62,590) — sources vary $62k-$65k. Super Cruise (hands-free highway driver-assist, not full self-driving) is offered, $25/month after the trial period."
+      "notes": "MSRP excludes the $1,895 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $600 more. Adds 22-inch wheels, heated rear seats and three-zone climate control to the Premium. Seats are synthetic leather, with real leather as an option. An optional 19.2 kW home charger cuts range to 303 miles. The 0-60 time is Edmunds' test of an all-wheel-drive Lyriq. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
     },
     {
-      "id": "cadillac-optiq-2025-luxury-awd",
-      "url": "https://evcompare.org/2025/optiq/luxury-awd/",
-      "catalogId": 22,
-      "lastVerifiedDate": "2026-09-01",
+      "id": "cadillac-lyriq-2027-v-series-awd",
+      "url": "https://evcompare.org/2027/lyriq/v-series-awd/",
+      "catalogId": 207,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
-      "model": "Optiq",
-      "trim": "Luxury AWD",
-      "modelYear": 2025,
+      "model": "Lyriq",
+      "trim": "V-Series AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
-      "epaSizeClass": "Standard SUV",
+      "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 52895,
+      "msrp": 79400,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -1038,27 +1361,188 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 285,
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.6,
+        "horsepowerHp": 615,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 28,
+        "maxCubicFeet": 60.8,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
+      },
+      "notes": "MSRP excludes the $1,895 destination fee. The performance Lyriq, also called the Lyriq-V, with Brembo brakes and a lower ride. Seats are synthetic leather. Horsepower is in Velocity Max mode. The 0-60 time is Edmunds' test; Cadillac claims 3.3 seconds. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-lyriq-2027-v-series-premium-awd",
+      "url": "https://evcompare.org/2027/lyriq/v-series-premium-awd/",
+      "catalogId": 208,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "trim": "V-Series Premium AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 84600,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 285,
+        "source": "https://www.cadillac.com/electric/lyriq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.6,
+        "horsepowerHp": 615,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 28,
+        "maxCubicFeet": 60.8,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 6.1,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/lyriq",
+        "review": "https://www.edmunds.com/cadillac/lyriq/"
+      },
+      "notes": "MSRP excludes the $1,895 destination fee. Adds real leather, a power-opening glass roof and faster 19.2 kW home charging to the V-Series. Horsepower is in Velocity Max mode. The 0-60 time is Edmunds' test of a Lyriq-V; Cadillac claims 3.3 seconds. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-optiq-2027-luxury-sport-rwd",
+      "url": "https://evcompare.org/2027/optiq/luxury-sport-rwd/",
+      "catalogId": 209,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Optiq",
+      "trim": "Luxury / Sport RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 49995,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
         "usableKwh": 85,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 302,
-        "source": "https://www.edmunds.com/cadillac/optiq/2025/mpg/"
+        "epaMiles": 317,
+        "source": "https://www.cadillac.com/electric/optiq/specs"
       },
       "performance": {
-        "zeroTo60Sec": 5.9,
-        "horsepowerHp": 300,
-        "topSpeedMph": 110
+        "zeroTo60Sec": null,
+        "horsepowerHp": 315,
+        "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": false,
@@ -1069,7 +1553,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": 25
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1080,10 +1564,10 @@
         21
       ],
       "seats": {
-        "leatherAvailable": null,
+        "leatherAvailable": false,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 26,
@@ -1091,22 +1575,22 @@
         "frunkCubicFeet": null
       },
       "towCapacityLbs": 1500,
-      "groundClearanceIn": 7.78,
+      "groundClearanceIn": 6,
       "links": {
         "manufacturerSpec": "https://www.cadillac.com/electric/optiq",
-        "review": "https://insideevs.com/reviews/754331/2025-cadillac-optiq-ev-review/"
+        "review": "https://www.edmunds.com/cadillac/optiq/"
       },
-      "notes": "Optiq is AWD-only in the US — every trim gets standard dual-motor AWD (front motor primary, rear engages as needed). No Apple CarPlay/Android Auto — Cadillac EVs use Google built-in instead. Super Cruise (hands-free highway driver-assist, not full self-driving) comes with a complimentary 3-year trial, then $25/month (or $15/month bundled with OnStar Connected Services). epaSizeClass is taken from EPA's 2026 OPTIQ AWD entry (id 49952, Standard Sport Utility Vehicle 4WD): EPA has no 2025 Optiq entry at all, and size class is a property of the vehicle rather than of its model year. Deliberately no epaWindowSticker link - pointing this MY2025 record at a 2026 entry is what the 2026-08-28 reconciliation removed, and it would re-raise the model-year audit flag."
+      "notes": "MSRP excludes the $1,795 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $605 more. Seats are synthetic leather. The 21-inch wheels are a Sport option. Faster 19.2 kW home charging is an option. No 0-60 time is listed because we found no test of this version. No Apple CarPlay or Android Auto. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
     },
     {
-      "id": "cadillac-optiq-2025-sport-awd",
-      "url": "https://evcompare.org/2025/optiq/sport-awd/",
-      "catalogId": 23,
-      "lastVerifiedDate": "2026-09-01",
+      "id": "cadillac-optiq-2027-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/optiq/luxury-sport-awd/",
+      "catalogId": 22,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Cadillac",
       "model": "Optiq",
-      "trim": "Sport AWD",
-      "modelYear": 2025,
+      "trim": "Luxury / Sport AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
@@ -1126,22 +1610,21 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 302,
-        "source": "https://www.edmunds.com/cadillac/optiq/2025/mpg/"
+        "epaMiles": 303,
+        "source": "https://www.cadillac.com/electric/optiq/specs"
       },
       "performance": {
-        "zeroTo60Sec": 5.9,
-        "horsepowerHp": 300,
-        "topSpeedMph": 110
+        "zeroTo60Sec": null,
+        "horsepowerHp": 440,
+        "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": false,
@@ -1152,7 +1635,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": 25
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1163,10 +1646,10 @@
         21
       ],
       "seats": {
-        "leatherAvailable": null,
+        "leatherAvailable": false,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 26,
@@ -1174,12 +1657,257 @@
         "frunkCubicFeet": null
       },
       "towCapacityLbs": 1500,
-      "groundClearanceIn": 7.78,
+      "groundClearanceIn": 6,
       "links": {
         "manufacturerSpec": "https://www.cadillac.com/electric/optiq",
-        "review": "https://insideevs.com/reviews/754331/2025-cadillac-optiq-ev-review/"
+        "review": "https://www.edmunds.com/cadillac/optiq/"
       },
-      "notes": "Mechanically identical to Luxury AWD; Sport differs mainly in styling (gloss-black exterior accents and dark badging vs. Luxury's Galvano Chrome trim). No Apple CarPlay/Android Auto — Google built-in only. Super Cruise (hands-free highway driver-assist, not full self-driving) is offered, $25/month after the trial period. epaSizeClass is taken from EPA's 2026 OPTIQ AWD entry (id 49952, Standard Sport Utility Vehicle 4WD): EPA has no 2025 Optiq entry at all, and size class is a property of the vehicle rather than of its model year. Deliberately no epaWindowSticker link - pointing this MY2025 record at a 2026 entry is what the 2026-08-28 reconciliation removed, and it would re-raise the model-year audit flag."
+      "notes": "MSRP excludes the $1,795 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $605 more. All-wheel drive adds a second motor. Seats are synthetic leather. The 21-inch wheels are a Sport option. Faster 19.2 kW home charging is an option. No 0-60 time is listed because we found no test of this version. No Apple CarPlay or Android Auto. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-optiq-2027-premium-luxury-sport-rwd",
+      "url": "https://evcompare.org/2027/optiq/premium-luxury-sport-rwd/",
+      "catalogId": 210,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Optiq",
+      "trim": "Premium Luxury / Sport RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 53200,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 317,
+        "source": "https://www.cadillac.com/electric/optiq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 315,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26,
+        "maxCubicFeet": 57,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 6,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/optiq",
+        "review": "https://www.edmunds.com/cadillac/optiq/"
+      },
+      "notes": "MSRP excludes the $1,795 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $500 more. Adds a head-up display, ventilated front seats and heated rear seats to the base car. Seats are synthetic leather. Faster 19.2 kW home charging is an option. No 0-60 time is listed because we found no test of this version. No Apple CarPlay or Android Auto. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-optiq-2027-premium-luxury-sport-awd",
+      "url": "https://evcompare.org/2027/optiq/premium-luxury-sport-awd/",
+      "catalogId": 211,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Optiq",
+      "trim": "Premium Luxury / Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 56700,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 303,
+        "source": "https://www.cadillac.com/electric/optiq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 440,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26,
+        "maxCubicFeet": 57,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 6,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/optiq",
+        "review": "https://www.edmunds.com/cadillac/optiq/"
+      },
+      "notes": "MSRP excludes the $1,795 destination fee. Luxury and Sport are the same car with different styling; the price is for the Luxury, and the Sport is $500 more. Adds a head-up display, ventilated front seats and heated rear seats to the base car. Seats are synthetic leather. Faster 19.2 kW home charging is an option. No 0-60 time is listed because we found no test of this version. No Apple CarPlay or Android Auto. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
+    },
+    {
+      "id": "cadillac-optiq-2027-v-series-awd",
+      "url": "https://evcompare.org/2027/optiq/v-series-awd/",
+      "catalogId": 212,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Cadillac",
+      "model": "Optiq",
+      "trim": "V-Series AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 67500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 278,
+        "source": "https://www.cadillac.com/electric/optiq/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.7,
+        "horsepowerHp": 519,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26,
+        "maxCubicFeet": 57,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6,
+      "links": {
+        "manufacturerSpec": "https://www.cadillac.com/electric/optiq",
+        "review": "https://www.edmunds.com/cadillac/optiq/"
+      },
+      "notes": "MSRP excludes the $1,795 destination fee. The performance Optiq, also called the Optiq-V, with Brembo front brakes and adaptive dampers. Seats are synthetic leather. An optional 19.2 kW home charger cuts range to 250 miles. Horsepower is in Velocity Max mode. The 0-60 time is Edmunds' test; Cadillac claims 3.5 seconds. It isn't rated to tow. No Apple CarPlay or Android Auto. It can power a home (V2H) with GM's home equipment. A 110-volt cabin outlet is standard, but Cadillac doesn't say how much power it gives, so we don't count it as V2L. Super Cruise is standard, with three years of service before the monthly fee."
     },
     {
       "id": "cadillac-vistiq-2026-luxury-awd",
@@ -1235,7 +1963,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1318,7 +2046,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
