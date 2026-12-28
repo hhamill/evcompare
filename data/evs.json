@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:fe4f51eb373beb017396f3d4140bb120e3ced5a21ed670ba4a0a36c77d1fec3d",
+  "hash": "sha256:5c96b6895528b89715c1aabd480df5f190c225e36ce38f0e9fc0bf3aa86198b6",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 140,
+  "count": 143,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -8583,6 +8583,249 @@
         "review": "https://www.edmunds.com/subaru/solterra/"
       },
       "notes": "MSRP excludes the $1,525 destination fee. Adds a panoramic glass roof, ventilated front seats and leather-trimmed upholstery to the Limited XT. The 0-60 time is Edmunds' test result for the XT; Subaru says under 5 seconds. A 120V/1500W outlet is built into the cargo area. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
+    },
+    {
+      "id": "subaru-trailseeker-2027-premium-awd",
+      "url": "https://evcompare.org/2027/trailseeker/premium-awd/",
+      "catalogId": 183,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Subaru",
+      "model": "Trailseeker",
+      "trim": "Premium AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 39995,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 281,
+        "source": "https://www.subaru.com/vehicles/trailseeker/2027/specs-trim.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 375,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 31.3,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 8.5,
+      "links": {
+        "manufacturerSpec": "https://www.subaru.com/vehicles/trailseeker/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/trailseeker/"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. Subaru's largest EV, about 6 inches longer than the Solterra, with more cargo room. Every Trailseeker has the same 375 hp motors and all-wheel drive. Seats are StarTex synthetic leather. The 0-60 time is Subaru's; Edmunds measured 4.7 seconds. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
+    },
+    {
+      "id": "subaru-trailseeker-2027-limited-awd",
+      "url": "https://evcompare.org/2027/trailseeker/limited-awd/",
+      "catalogId": 184,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Subaru",
+      "model": "Trailseeker",
+      "trim": "Limited AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 43995,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 274,
+        "source": "https://www.subaru.com/vehicles/trailseeker/2027/specs-trim.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 375,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 31.3,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 8.5,
+      "links": {
+        "manufacturerSpec": "https://www.subaru.com/vehicles/trailseeker/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/trailseeker/"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. Adds 20-inch wheels, a heated steering wheel and heated rear seats to the Premium. Seats are StarTex synthetic leather. A 120V/1500W outlet is built into the cargo area. The 0-60 time is Subaru's; Edmunds measured 4.7 seconds. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
+    },
+    {
+      "id": "subaru-trailseeker-2027-touring-awd",
+      "url": "https://evcompare.org/2027/trailseeker/touring-awd/",
+      "catalogId": 185,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Subaru",
+      "model": "Trailseeker",
+      "trim": "Touring AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 46555,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 274,
+        "source": "https://www.subaru.com/vehicles/trailseeker/2027/specs-trim.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 375,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 30.4,
+        "maxCubicFeet": 71.8,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 8.5,
+      "links": {
+        "manufacturerSpec": "https://www.subaru.com/vehicles/trailseeker/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/trailseeker/"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. Adds a panoramic glass roof and ventilated front seats to the Limited. Seats are StarTex synthetic leather; leather-trimmed seats are a $300 option. A 120V/1500W outlet is built into the cargo area. The 0-60 time is Subaru's; Edmunds measured 4.7 seconds. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
     },
     {
       "id": "tesla-cybertruck-2026-awd",

@@ -3197,7 +3197,14 @@ Subaru's June 2026 price releases.
 - [ ] Solterra heat pump: was "no" on the 2025, not confirmed for the redesigned car, so blank
 - [ ] Uncharted: no source for a V2L outlet either way; Sport needs a 0-60 and top speed
 - [ ] Solterra Premium and Limited (233 hp) need a 0-60 and top speed
-- [ ] Both need 2027 EPA links once fueleconomy.gov is back
+- **Trailseeker** added with 3 trims. Subaru lists a "Touring Leather" at $300 more; that is an
+  upholstery option, so it is `leatherAvailable` on the Touring and not a trim.
+- [ ] Trailseeker: heat pump, front trunk and top speed not confirmed (two aggregators say 112 mph)
+- [ ] All three need 2027 EPA links, and the Trailseeker its `epaSizeClass`, once fueleconomy.gov is back
+
+**Similar-vehicles bug, fixed the same day:** the panel treated unknown values as "no", so a third of
+its feature differences (821 of 2,407) had no data behind them. `js/similar.js` now compares only
+known yes against known no.
 
 ## New model year out: rebase 45 models
 
@@ -3267,7 +3274,7 @@ No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electr
 On sale in the US, or reported as arriving at dealers:
 
 - [x] **Kia EV3** (2027): done 2026-12-28, all 7 trims (see "Kia batch" above)
-- [ ] **Subaru Trailseeker** (2027): from $39,995. On sale since the 2026 model, so we missed it earlier
+- [x] **Subaru Trailseeker** (2027): done 2026-12-28, all 3 trims (see "Subaru batch" above)
 - [ ] **Toyota C-HR** (2027): SE $37,080, XSE $39,080, up to 287 mi
 - [ ] **Lexus TZ** (2027), three-row: from $64,050 with destination, up to 315 mi
 - [ ] **Mercedes-Benz GLC Electric** (2027): GLC 400 4MATIC $63,500, 350 mi. Deliveries were due late 2026; confirm they began
@@ -3296,6 +3303,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **183** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 182 to Subaru). The audit now flags reuse.
+  have reused it. The next id is **186** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
