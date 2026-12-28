@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:3f3b29099f91180dff6ebae9955b7a9d89058bfca350075ef0c6e71c8a5efe80",
+  "hash": "sha256:fe4f51eb373beb017396f3d4140bb120e3ced5a21ed670ba4a0a36c77d1fec3d",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 137,
+  "count": 140,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -8261,14 +8261,14 @@
       "notes": "Deliveries with the Launch Package began June 9, 2026. Rivian's optional Autonomy+ hands-free highway driving system costs $2,500 one-time or $49.99/month. No Apple CarPlay/Android Auto on any Rivian model. Tow rating requires the Tow Package (standard in Launch Package)."
     },
     {
-      "id": "subaru-solterra-2025-premium-awd",
-      "url": "https://evcompare.org/2025/solterra/premium-awd/",
+      "id": "subaru-solterra-2027-premium-awd",
+      "url": "https://evcompare.org/2027/solterra/premium-awd/",
       "catalogId": 104,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Subaru",
       "model": "Solterra",
       "trim": "Premium AWD",
-      "modelYear": 2025,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -8283,27 +8283,26 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 72.8,
+        "usableKwh": 74.7,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 227,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48762"
+        "epaMiles": 288,
+        "source": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html"
       },
       "performance": {
-        "zeroTo60Sec": 6.7,
-        "horsepowerHp": 215,
-        "topSpeedMph": 99
+        "zeroTo60Sec": null,
+        "horsepowerHp": 233,
+        "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 100,
-        "level2Kw": 6.6,
+        "maxDcKw": 150,
+        "level2Kw": 11,
         "vehicleToLoad": false,
-        "heatPump": false,
-        "nacsAdapter": { "available": true, "costUsd": null }
+        "heatPump": null
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -8312,9 +8311,9 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -8326,36 +8325,35 @@
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": true,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 23.8,
         "maxCubicFeet": 63.5,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 8.3,
       "links": {
-        "manufacturerSpec": "https://www.subaru.com/vehicles/solterra/2025/specs-trim.html",
-        "review": "https://www.edmunds.com/subaru/solterra/2025/st-402062515/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48762"
+        "manufacturerSpec": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/solterra/"
       },
-      "notes": "Solterra is AWD-only across the entire US lineup (no FWD variant), unlike its mechanical twin the Toyota bZ4X. Uses StarTex synthetic upholstery, not genuine leather."
+      "notes": "MSRP excludes the $1,525 destination fee. The entry Solterra, and the longest-range one. Every Solterra has all-wheel drive. Seats are StarTex synthetic leather. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
     },
     {
-      "id": "subaru-solterra-2025-touring-awd",
-      "url": "https://evcompare.org/2025/solterra/touring-awd/",
-      "catalogId": 105,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "subaru-solterra-2027-limited-awd",
+      "url": "https://evcompare.org/2027/solterra/limited-awd/",
+      "catalogId": 180,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Subaru",
       "model": "Solterra",
-      "trim": "Touring AWD",
-      "modelYear": 2025,
+      "trim": "Limited AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 44995,
+      "msrp": 41395,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -8366,27 +8364,26 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 72.8,
+        "usableKwh": 74.7,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 222,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48763"
+        "epaMiles": 278,
+        "source": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html"
       },
       "performance": {
-        "zeroTo60Sec": 6.7,
-        "horsepowerHp": 215,
-        "topSpeedMph": 99
+        "zeroTo60Sec": null,
+        "horsepowerHp": 233,
+        "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 100,
-        "level2Kw": 6.6,
-        "vehicleToLoad": false,
-        "heatPump": false,
-        "nacsAdapter": { "available": true, "costUsd": null }
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -8395,9 +8392,9 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -8408,23 +8405,184 @@
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": true,
+        "ventilatedAvailable": false,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": false
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 23.8,
         "maxCubicFeet": 63.5,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 8.3,
       "links": {
-        "manufacturerSpec": "https://www.subaru.com/vehicles/solterra/2025/specs-trim.html",
-        "review": "https://www.edmunds.com/subaru/solterra/2025/st-402062514/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48763"
+        "manufacturerSpec": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/solterra/"
       },
-      "notes": "Touring adds a panoramic moonroof, heated and ventilated front seats, a digital rearview mirror, and smart key access on all five doors over Premium. AWD-only, no FWD option in the US."
+      "notes": "MSRP excludes the $1,525 destination fee. Adds 20-inch wheels, a heated steering wheel and heated rear seats to the Premium. Seats are StarTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
+    },
+    {
+      "id": "subaru-solterra-2027-limited-xt-awd",
+      "url": "https://evcompare.org/2027/solterra/limited-xt-awd/",
+      "catalogId": 181,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Subaru",
+      "model": "Solterra",
+      "trim": "Limited XT AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 42895,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 278,
+        "source": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.8,
+        "horsepowerHp": 338,
+        "topSpeedMph": 101
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 23.8,
+        "maxCubicFeet": 63.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8.3,
+      "links": {
+        "manufacturerSpec": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/solterra/"
+      },
+      "notes": "MSRP excludes the $1,525 destination fee. The Limited with the stronger 338 hp motors, at the same range. Seats are StarTex synthetic leather. The 0-60 time is Edmunds' test result for the XT; Subaru says under 5 seconds. A 120V/1500W outlet is built into the cargo area. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
+    },
+    {
+      "id": "subaru-solterra-2027-touring-xt-awd",
+      "url": "https://evcompare.org/2027/solterra/touring-xt-awd/",
+      "catalogId": 105,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Subaru",
+      "model": "Solterra",
+      "trim": "Touring XT AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 45855,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 278,
+        "source": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.8,
+        "horsepowerHp": 338,
+        "topSpeedMph": 101
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 23.8,
+        "maxCubicFeet": 63.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8.3,
+      "links": {
+        "manufacturerSpec": "https://www.subaru.com/vehicles/solterra/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/solterra/"
+      },
+      "notes": "MSRP excludes the $1,525 destination fee. Adds a panoramic glass roof, ventilated front seats and leather-trimmed upholstery to the Limited XT. The 0-60 time is Edmunds' test result for the XT; Subaru says under 5 seconds. A 120V/1500W outlet is built into the cargo area. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
     },
     {
       "id": "tesla-cybertruck-2026-awd",
@@ -10820,14 +10978,14 @@
       "notes": "New full-size electric SUV body style for Porsche (larger than the Macan Electric), on sale since March 2026. EPA range isn't yet certified — Porsche and reviewers cite WLTP-based estimates in the 300-340 mile range, but no official EPA figure has been published yet. All trims are dual-motor AWD, no RWD option. Ground clearance varies 6.9-9.6 in across the adaptive air suspension's four ride-height modes; 7.5 in ('Normal' mode) is shown here. First Porsche with a native NACS DC fast-charging port (paired with a separate J1772 port for AC) — comes standard with an included NACS-to-CCS1 adapter for accessing non-Tesla CCS networks too."
     },
     {
-      "id": "subaru-uncharted-2026-premium",
-      "url": "https://evcompare.org/2026/uncharted/premium/",
+      "id": "subaru-uncharted-2027-premium-fwd",
+      "url": "https://evcompare.org/2027/uncharted/premium-fwd/",
       "catalogId": 141,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Subaru",
       "model": "Uncharted",
-      "trim": "Premium",
-      "modelYear": 2026,
+      "trim": "Premium FWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -10840,7 +10998,7 @@
       "maxPassengers": 5,
       "builtInBoosterSeats": false,
       "drivetrain": "FWD",
-      "allWheelDriveAvailable": true,
+      "allWheelDriveAvailable": false,
       "battery": {
         "usableKwh": 74.7,
         "warrantyYears": 8,
@@ -10848,7 +11006,7 @@
       },
       "range": {
         "epaMiles": 308,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50301"
+        "source": "https://www.subaru.com/vehicles/uncharted/2027/specs-trim.html"
       },
       "performance": {
         "zeroTo60Sec": null,
@@ -10895,21 +11053,101 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": 8.2,
       "links": {
-        "manufacturerSpec": "https://www.subaru.com/vehicles/uncharted/2026.html",
-        "review": "https://www.edmunds.com/subaru/uncharted/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50301"
+        "manufacturerSpec": "https://www.subaru.com/vehicles/uncharted/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/uncharted/"
       },
-      "notes": "Third Subaru EV model alongside Solterra and Trailseeker (subcompact, below both in size/price) — Subaru's first FWD-based EV, on a different platform than the Toyota-shared Solterra. Base Premium trim is single-motor FWD only; AWD (dual-motor, 338 hp combined) is exclusive to Sport/GT trims. Not rated to tow on any trim. No frunk. Heat pump is standard on Sport/GT but not on this base Premium trim. Public sources for this model are limited on top speed: Subaru does not publish one and the spec databases do not yet carry the Uncharted at all, so it is left blank rather than estimated."
+      "notes": "MSRP excludes the $1,525 destination fee. The entry Uncharted, and the only one with front-wheel drive. Seats are cloth. Subaru hasn't published a 0-60 time or top speed for it. Not rated to tow in the US. No front trunk."
     },
     {
-      "id": "subaru-uncharted-2026-gt",
-      "url": "https://evcompare.org/2026/uncharted/gt/",
-      "catalogId": 142,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "subaru-uncharted-2027-sport-awd",
+      "url": "https://evcompare.org/2027/uncharted/sport-awd/",
+      "catalogId": 182,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Subaru",
       "model": "Uncharted",
-      "trim": "GT",
-      "modelYear": 2026,
+      "trim": "Sport AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 39795,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 287,
+        "source": "https://www.subaru.com/vehicles/uncharted/2027/specs-trim.html"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 338,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 23,
+        "maxCubicFeet": 59.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 8.2,
+      "links": {
+        "manufacturerSpec": "https://www.subaru.com/vehicles/uncharted/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/uncharted/"
+      },
+      "notes": "MSRP excludes the $1,525 destination fee. Adds a second motor, all-wheel drive and a heated steering wheel to the Premium. Seats are StarTex synthetic leather. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
+    },
+    {
+      "id": "subaru-uncharted-2027-gt-awd",
+      "url": "https://evcompare.org/2027/uncharted/gt-awd/",
+      "catalogId": 142,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Subaru",
+      "model": "Uncharted",
+      "trim": "GT AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -10930,10 +11168,10 @@
       },
       "range": {
         "epaMiles": 273,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50302"
+        "source": "https://www.subaru.com/vehicles/uncharted/2027/specs-trim.html"
       },
       "performance": {
-        "zeroTo60Sec": 4.7,
+        "zeroTo60Sec": 4.2,
         "horsepowerHp": 338,
         "topSpeedMph": 101
       },
@@ -10952,9 +11190,9 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": 15
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -10977,11 +11215,10 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": 8.2,
       "links": {
-        "manufacturerSpec": "https://www.subaru.com/vehicles/uncharted/2026.html",
-        "review": "https://www.edmunds.com/subaru/uncharted/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50302"
+        "manufacturerSpec": "https://www.subaru.com/vehicles/uncharted/2027/specs-trim.html",
+        "review": "https://www.edmunds.com/subaru/uncharted/"
       },
-      "notes": "Third Subaru EV model alongside Solterra and Trailseeker (subcompact, below both in size/price) — Subaru's first FWD-based EV, on a different platform than the Toyota-shared Solterra. GT is the AWD (dual-motor, 338 hp combined) performance trim; base Premium is single-motor FWD only. Not rated to tow on any trim. No frunk. Heat pump is standard on Sport/GT trims."
+      "notes": "MSRP excludes the $1,525 destination fee. Adds a panoramic glass roof, ventilated front seats, heated rear seats and 20-inch wheels to the Sport. Seats are StarTex synthetic leather. The 0-60 time is Edmunds' test result. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
     },
     {
       "id": "lucid-gravity-2026-touring-awd",
