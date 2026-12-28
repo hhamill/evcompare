@@ -3180,6 +3180,29 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## Dodge and Fiat batch (2026-12-28)
+
+Charger Daytona rebased to MY2027 (Scat Pack and Scat Pack Plus, each as a two-door and a four-door) and
+Fiat 500e to MY2026 (Pop and Icona). The electric Charger R/T is retired.
+
+- **Charger source**: Stellantis's own MY2027 spec sheet (`view-spec.do?id=27791`) and feature-availability sheet
+  (`id=27792`) on media.stellantisnorthamerica.com. dodge.com's 2027 Charger pages list only the gas cars, so
+  they can't confirm the electric one. Prices are from Dodge's 2026-06-02 press release.
+- **Two- and four-door are separate entries** because door count, price and ground clearance (5.5 / 5.6 in) differ.
+- **Charger range**: 267 is Dodge's "Range (EPA)" for MY2027, labelled "top range". The only standard tire is the
+  305/35ZR20 all-season, so it is taken as the standard-tire figure. 241 belongs to the Track Package's 325 rear tires
+  (EPA MY2026, id 49650). The old 279 was EPA's MY2025 figure.
+- **500e range**: 141 is EPA's all-season figure (MY2025 id 48704; Edmunds lists the same for MY2026), and
+  all-season tires are standard. 149 is the summer-tire figure we held before.
+- **500e 0-60** is 8.5 s from Fiat's page, replacing 7.8. Edmunds measured 8.1.
+- **Energy Star's EV finder mirrors fueleconomy.gov** (same record ids) and was up while fueleconomy.gov returned
+  503: `energystar.gov/products/ev_chargers/electric-vehicles-and-hybrids/results?search_text=...`. It had 173 MY2027
+  records on 2026-12-28, so it may be able to fill the 2027 EPA links listed in the batches below.
+- [ ] Charger Scat Pack Plus front trunk size: standard on the Plus, no volume published
+- [ ] 500e: heated steering wheel, front trunk, cargo with the seats down
+- [ ] 2027 Charger and 2026 500e EPA links: neither turned up in Energy Star's search, but that search also missed the
+  2026 Chargers, whose record pages exist, so a miss there proves nothing
+
 ## GMC batch (2026-12-28)
 
 Sierra EV (2 trims to 6), Hummer EV Pickup (1 to 3) and Hummer EV SUV (1 to 2) rebased to MY2027 from
@@ -3341,8 +3364,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Chevrolet Blazer EV** MY2026 → MY2027: done 2026-12-28, five trims (see "Chevy batch" above)
 - [x] **Chevrolet Equinox EV** MY2026 → MY2027: done 2026-12-28, six trims (see "Chevy batch" above)
 - [x] **Chevrolet Silverado EV** MY2026 → MY2027: done 2026-12-28, four trims; both 2026 trims retired (see "Silverado EV batch" above)
-- [ ] **Dodge Charger Daytona** MY2025 → MY2027: Scat Pack $72,495, native NACS. **R/T is gone since MY2026: retire that trim in the rebase**
-- [ ] **Fiat 500e** MY2025 → MY2026: Pop $35,700, NACS; no 2027 announced
+- [x] **Dodge Charger Daytona** MY2025 → MY2027: done 2026-12-28, four entries; R/T retired (see "Dodge and Fiat batch" above)
+- [x] **Fiat 500e** MY2025 → MY2026: done 2026-12-28, two trims (see "Dodge and Fiat batch" above). The "NACS" noted here was wrong: it is still CCS1
 - [ ] **Ford Mustang Mach-E** MY2026 → MY2027: 88 kWh pack now standard, from about $40,000; standard-range trim gone
 - [x] **GMC Hummer EV Pickup** MY2025 → MY2027: done 2026-12-28, three entries (see "GMC batch" above)
 - [x] **GMC Hummer EV SUV** MY2025 → MY2027: done 2026-12-28, two trims (see "GMC batch" above)
@@ -3422,6 +3445,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **225** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs). The audit now flags reuse.
+  have reused it. The next id is **229** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

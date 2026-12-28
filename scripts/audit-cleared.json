@@ -38,9 +38,5 @@
   "unit-tell/vinfast-vf9-2025-plus-awd/tow3968": {
     "why": "Not a converted European figure smuggled in \u2014 3,968 lb is VinFast's published US spec, carried consistently by KBB across model years and trims, Carweek and Edmunds. VinFast is a Vietnamese maker and its US material is metric-derived throughout, so round-in-kg is the house style rather than a sourcing error. Same pattern as the Porsche and MINI entries.",
     "clearedOn": "2026-08-28"
-  },
-  "topspeed-inverted/dodge-charger-daytona-2025-rt-awd+dodge-charger-daytona-2025-scat-pack-awd/496hp@137-vs-670hp@134": {
-    "why": "Real and published, not drift. Dodge's own Charger Daytona specification sheet lists the two trims side by side: R/T 137mph, Scat Pack 134mph, alongside 0-60 of 4.7s and 3.3s and EPA range of 317mi and 260mi. The more powerful car is limited slightly lower \u2014 a tyre-rating ceiling, not a transposed figure. Same document already used for these records' ground clearance.",
-    "clearedOn": "2026-08-28"
   }
 }

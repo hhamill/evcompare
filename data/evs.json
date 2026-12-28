@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:a8e24516ccd86c7ce83447fa9b8c12cab74bb7f2089e986c786516fd11a3f7c4",
+  "hash": "sha256:25b944b2109dd2fcabff4a52ba5ea21c7ab1303bf996ae5a16d527c3c20c70d4",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 178,
+  "count": 181,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -3868,18 +3868,18 @@
       "notes": "MSRP excludes the $2,595 destination fee. The Trail Boss with the biggest battery, and Super Cruise, ventilated front seats, heated rear seats and a pass-through midgate as standard. Super Cruise includes three years of service before the monthly fee. The 478-mile range is GM's own estimate, not an EPA rating. Chevrolet says only that 0-60 takes \"under 4.2\" seconds, so no time is listed. Horsepower is in Wide Open Watts mode. Seats are synthetic leather."
     },
     {
-      "id": "dodge-charger-daytona-2025-scat-pack-awd",
-      "url": "https://evcompare.org/2025/charger-daytona/scat-pack-awd/",
+      "id": "dodge-charger-daytona-2027-scat-pack-2-door",
+      "url": "https://evcompare.org/2027/charger-daytona/scat-pack-2-door/",
       "catalogId": 34,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Dodge",
       "model": "Charger Daytona",
-      "trim": "Scat Pack AWD",
-      "modelYear": 2025,
+      "trim": "Scat Pack (2-Door)",
+      "modelYear": 2027,
       "bodyStyle": "Hatchback",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
-      "msrp": 57995,
+      "msrp": 72495,
       "doors": 2,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -3895,27 +3895,26 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 279,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49075"
+        "epaMiles": 267,
+        "source": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791"
       },
       "performance": {
         "zeroTo60Sec": 3.3,
         "horsepowerHp": 670,
-        "topSpeedMph": 134
+        "topSpeedMph": 135
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 183,
         "level2Kw": 11,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 230 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
         "androidAuto": true,
-        "wirelessPhoneCharging": true
+        "wirelessPhoneCharging": false
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -3931,38 +3930,118 @@
         20
       ],
       "seats": {
-        "leatherAvailable": true,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 22.75,
-        "maxCubicFeet": null,
-        "frunkCubicFeet": null
+        "maxCubicFeet": 37.39,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.5,
+      "links": {
+        "manufacturerSpec": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791",
+        "review": "https://www.edmunds.com/dodge/charger/"
+      },
+      "notes": "MSRP excludes the $1,995 destination fee. The four-door is $500 more. Seats are cloth and synthetic leather. Ventilated front seats come only with the Track Package. There is no front trunk or wireless phone charging. It makes 630 hp, or 670 hp for 10 seconds at a time with PowerShot. The 267-mile range is with the standard tires. The optional Track Package fits wider rear tires that cut range; EPA rated the 2026 car at 241 miles with the all-season version of them."
+    },
+    {
+      "id": "dodge-charger-daytona-2027-scat-pack-4-door",
+      "url": "https://evcompare.org/2027/charger-daytona/scat-pack-4-door/",
+      "catalogId": 225,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Dodge",
+      "model": "Charger Daytona",
+      "trim": "Scat Pack (4-Door)",
+      "modelYear": 2027,
+      "bodyStyle": "Hatchback",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 72995,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 93.9,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 267,
+        "source": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.3,
+        "horsepowerHp": 670,
+        "topSpeedMph": 135
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 183,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 22.75,
+        "maxCubicFeet": 37.39,
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 5.6,
       "links": {
-        "manufacturerSpec": "https://www.dodge.com/charger.html",
-        "review": "https://cars.usnews.com/cars-trucks/dodge/charger-daytona",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49075"
+        "manufacturerSpec": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791",
+        "review": "https://www.edmunds.com/dodge/charger/"
       },
-      "notes": "2-door liftback body with hatchback-style cargo access. 630 hp continuous, up to 670 hp for ~15 seconds via PowerShot mode (627 lb-ft). Range varies by wheel/tire package (216-279 mi across configurations); figures shown are for the highest-range 305/35ZR20 setup."
+      "notes": "MSRP excludes the $1,995 destination fee. The two-door is $500 less. Seats are cloth and synthetic leather. Ventilated front seats come only with the Track Package. There is no front trunk or wireless phone charging. It makes 630 hp, or 670 hp for 10 seconds at a time with PowerShot. The 267-mile range is with the standard tires. The optional Track Package fits wider rear tires that cut range; EPA rated the 2026 car at 241 miles with the all-season version of them."
     },
     {
-      "id": "dodge-charger-daytona-2025-rt-awd",
-      "url": "https://evcompare.org/2025/charger-daytona/r-t-awd/",
-      "catalogId": 35,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "dodge-charger-daytona-2027-scat-pack-plus-2-door",
+      "url": "https://evcompare.org/2027/charger-daytona/scat-pack-plus-2-door/",
+      "catalogId": 226,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Dodge",
       "model": "Charger Daytona",
-      "trim": "R/T AWD",
-      "modelYear": 2025,
+      "trim": "Scat Pack Plus (2-Door)",
+      "modelYear": 2027,
       "bodyStyle": "Hatchback",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
-      "msrp": 61590,
+      "msrp": 77490,
       "doors": 2,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -3978,22 +4057,21 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 308,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48994"
+        "epaMiles": 267,
+        "source": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791"
       },
       "performance": {
-        "zeroTo60Sec": 4.7,
-        "horsepowerHp": 496,
-        "topSpeedMph": 137
+        "zeroTo60Sec": 3.3,
+        "horsepowerHp": 670,
+        "topSpeedMph": 135
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 183,
         "level2Kw": 11,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 230 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -4015,37 +4093,117 @@
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 22.75,
-        "maxCubicFeet": null,
+        "maxCubicFeet": 37.39,
         "frunkCubicFeet": null
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 5.5,
       "links": {
-        "manufacturerSpec": "https://www.dodge.com/charger.html",
-        "review": "https://cars.usnews.com/cars-trucks/dodge/charger-daytona",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48994"
+        "manufacturerSpec": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791",
+        "review": "https://www.edmunds.com/dodge/charger/"
       },
-      "notes": "2-door liftback body with hatchback-style cargo access. 496 hp includes the factory Direct Connection Stage 1 upgrade (404 lb-ft base). Dodge discontinued the R/T trim for 2026 — the electric Charger Daytona lineup is now Scat Pack/Scat Pack Plus only; this reflects the last MY2025 R/T AWD specs. Range varies by wheel/tire package (268-308 mi); figures shown are for the highest-range 255/45R20 setup."
+      "notes": "MSRP excludes the $1,995 destination fee. The four-door is $500 more. Adds leather, ventilated front seats, wireless phone charging, a power liftgate, a 360-degree camera and a front trunk, whose size Dodge doesn't publish. It makes 630 hp, or 670 hp for 10 seconds at a time with PowerShot. The 267-mile range is with the standard tires. The optional Track Package fits wider rear tires that cut range; EPA rated the 2026 car at 241 miles with the all-season version of them."
     },
     {
-      "id": "fiat-500e-2025-red",
-      "url": "https://evcompare.org/2025/500e/500e-red/",
+      "id": "dodge-charger-daytona-2027-scat-pack-plus-4-door",
+      "url": "https://evcompare.org/2027/charger-daytona/scat-pack-plus-4-door/",
+      "catalogId": 227,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Dodge",
+      "model": "Charger Daytona",
+      "trim": "Scat Pack Plus (4-Door)",
+      "modelYear": 2027,
+      "bodyStyle": "Hatchback",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 77990,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 93.9,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 267,
+        "source": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.3,
+        "horsepowerHp": 670,
+        "topSpeedMph": 135
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 183,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 22.75,
+        "maxCubicFeet": 37.39,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.6,
+      "links": {
+        "manufacturerSpec": "https://media.stellantisnorthamerica.com/view-spec.do?id=27791",
+        "review": "https://www.edmunds.com/dodge/charger/"
+      },
+      "notes": "MSRP excludes the $1,995 destination fee. The two-door is $500 less. Adds leather, ventilated front seats, wireless phone charging, a power liftgate, a 360-degree camera and a front trunk, whose size Dodge doesn't publish. It makes 630 hp, or 670 hp for 10 seconds at a time with PowerShot. The 267-mile range is with the standard tires. The optional Track Package fits wider rear tires that cut range; EPA rated the 2026 car at 241 miles with the all-season version of them."
+    },
+    {
+      "id": "fiat-500e-2026-pop",
+      "url": "https://evcompare.org/2026/500e/pop/",
       "catalogId": 36,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Fiat",
       "model": "500e",
-      "trim": "(500e)RED",
-      "modelYear": 2025,
+      "trim": "Pop",
+      "modelYear": 2026,
       "bodyStyle": "Hatchback",
       "epaSizeClass": "Minicompact Car",
       "onSaleDate": null,
-      "msrp": 30500,
+      "msrp": 35700,
       "doors": 2,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4061,22 +4219,110 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 149,
-        "source": "https://www.fueleconomy.gov/feg/bymodel/2025_FIAT_500e.shtml"
+        "epaMiles": 141,
+        "source": "https://www.edmunds.com/fiat/500e/2026/features-specs/"
       },
       "performance": {
-        "zeroTo60Sec": 7.8,
+        "zeroTo60Sec": 8.5,
         "horsepowerHp": 117,
         "topSpeedMph": 94
       },
       "charging": {
         "portType": "CCS1",
         "superchargerAccess": true,
-        "maxDcKw": null,
-        "level2Kw": null,
+        "maxDcKw": 85,
+        "level2Kw": 11.5,
         "vehicleToLoad": false,
         "heatPump": false,
-        "nacsAdapter": { "available": true, "costUsd": 230 }
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 230
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        17
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": null,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 7.51,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.48,
+      "links": {
+        "manufacturerSpec": "https://www.fiatusa.com/models/500e",
+        "review": "https://www.edmunds.com/fiat/500e/"
+      },
+      "notes": "MSRP excludes the $1,995 destination fee. The base trim, with cloth seats and regular cruise control. Heated front seats are an option. The 141-mile range is with the standard all-season tires. No-cost summer tires raise it to 149 miles, the figure Fiat advertises. The port is CCS, so Tesla Superchargers need the adapter Fiat sells separately. It has no heat pump."
+    },
+    {
+      "id": "fiat-500e-2026-icona",
+      "url": "https://evcompare.org/2026/500e/icona/",
+      "catalogId": 228,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Fiat",
+      "model": "500e",
+      "trim": "Icona",
+      "modelYear": 2026,
+      "bodyStyle": "Hatchback",
+      "epaSizeClass": "Minicompact Car",
+      "onSaleDate": null,
+      "msrp": 37700,
+      "doors": 2,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 42,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 141,
+        "source": "https://www.edmunds.com/fiat/500e/2026/features-specs/"
+      },
+      "performance": {
+        "zeroTo60Sec": 8.5,
+        "horsepowerHp": 117,
+        "topSpeedMph": 94
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 85,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": false,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 230
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -4110,11 +4356,10 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": 4.48,
       "links": {
-        "manufacturerSpec": "https://www.fiatusa.com/models/500e-red",
-        "review": "https://www.edmunds.com/fiat/500e/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48703"
+        "manufacturerSpec": "https://www.fiatusa.com/models/500e",
+        "review": "https://www.edmunds.com/fiat/500e/"
       },
-      "notes": "Base (500e)RED trim; four higher-priced special-edition trims (Inspired By Music, Inspired By Beauty, Inspired By Los Angeles, Giorgio Armani Edition) are also offered. Small 2-door/4-passenger city car with 7.5 cu ft of cargo space. US sales have been very low (roughly 1,141 units in 2025), and the model's future in the US market is uncertain. Lane Keeping Assist and Adaptive Cruise Control are optional, not standard, on this trim. No heat pump: Stellantis describes the 500e as heating the cabin with a high-voltage air PTC element, with a separate coolant heater for the battery — which is less efficient in the cold than a heat pump."
+      "notes": "MSRP excludes the $1,995 destination fee. Adds synthetic leather seats, heated front seats, a heated windshield, blind-spot monitoring and front and side parking sensors. Adaptive cruise control is an option, not standard. The 141-mile range is with the standard all-season tires. No-cost summer tires raise it to 149 miles, the figure Fiat advertises. The port is CCS, so Tesla Superchargers need the adapter Fiat sells separately. It has no heat pump."
     },
     {
       "id": "ford-mustang-mach-e-2026-select-rwd",
