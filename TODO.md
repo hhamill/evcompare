@@ -3180,6 +3180,25 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## Chevy batch (2026-12-28)
+
+Chevrolet Blazer EV (LT and RS, FWD and AWD, plus SS) and Equinox EV (LT 1, LT 2 and RS, FWD and AWD)
+rebased to MY2027 from chevrolet.com's model pages and its builder. The builder's `/compare` page
+marks every feature Standard, Available or Not Available per trim, and `/summary` splits out destination.
+
+- **Advertised price you can't buy**: the Equinox LT 1 AWD is listed at $38,695, but the builder adds
+  Comfort ($1,455) and Active Safety 2 ($545) and puts them back when removed. We store $40,695.
+  Check `/summary` for forced options on other GM models.
+- **Old errors fixed**: LT heated steering wheels were marked standard (optional on the Blazer LT and
+  Equinox LT 1 FWD), the Equinox RS had "leather" that is synthetic, the Equinox LT 1 had a tow rating
+  it doesn't have, and the Blazer LT had no Super Cruise when it is optional.
+- Blazer FWD 0-60 is now blank: the old 8.0 had no source and no published test was found.
+- Towing by trim is from GM Authority; it matches where the builder offers a hitch.
+- Super Cruise is $39.99 a month on chevrolet.com, after three years included. Also filled in on the
+  Bolt RS and both Silverado EVs, which that page names.
+- [ ] Cadillac Lyriq and Optiq still say $25 a month for Super Cruise, and other Cadillac and GMC records are blank: check each brand's page
+- [ ] Needs 2027 EPA links once fueleconomy.gov is back
+
 ## Leaf batch (2026-12-28)
 
 Nissan Leaf rebased to MY2027 from Nissan's 2026-12-17 US press kit (price sheet and trim-by-trim spec
@@ -3250,8 +3269,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Cadillac Lyriq** MY2025 → MY2027: about $61,995 with destination; sources differ by $300
 - [ ] **Cadillac Optiq** MY2025 → MY2027: price cut in October 2026
 - [ ] **Cadillac Vistiq** MY2026 → MY2027: $80,395 with destination
-- [ ] **Chevrolet Blazer EV** MY2026 → MY2027: $46,495 FWD / $49,495 AWD; now native NACS
-- [ ] **Chevrolet Equinox EV** MY2026 → MY2027: EPA lists it
+- [x] **Chevrolet Blazer EV** MY2026 → MY2027: done 2026-12-28, five trims (see "Chevy batch" above)
+- [x] **Chevrolet Equinox EV** MY2026 → MY2027: done 2026-12-28, six trims (see "Chevy batch" above)
 - [ ] **Chevrolet Silverado EV** MY2026 → MY2027: production from October 2026; three configurations dropped, so check ours survive
 - [ ] **Dodge Charger Daytona** MY2025 → MY2027: Scat Pack $72,495, native NACS. **R/T is gone since MY2026: retire that trim in the rebase**
 - [ ] **Fiat 500e** MY2025 → MY2026: Pop $35,700, NACS; no 2027 announced
@@ -3334,6 +3353,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **192** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf). The audit now flags reuse.
+  have reused it. The next id is **199** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Chevys). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

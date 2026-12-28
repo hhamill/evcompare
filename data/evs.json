@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:7bc173cb6429284543b48e92322e69804c543fed56af1e91859375b95904c92f",
+  "hash": "sha256:eac0c966b84f2ad301f4ddd9f46990f53ee0a8eb80258f208e0637848f20ea47",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 148,
+  "count": 155,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -1348,18 +1348,18 @@
       "notes": "The optional 19.2 kW onboard charger trims EPA range slightly vs. the 11.5 kW unit on Luxury/Sport (300 vs. 305 mi). Adds Brembo front brakes, 22-inch Reverse Rim wheels, and a black-painted roof. Super Cruise (hands-free highway driver-assist, not full self-driving) is standard."
     },
     {
-      "id": "chevrolet-blazer-ev-2026-lt-fwd",
-      "url": "https://evcompare.org/2026/blazer-ev/lt-fwd/",
+      "id": "chevrolet-blazer-ev-2027-lt-fwd",
+      "url": "https://evcompare.org/2027/blazer-ev/lt-fwd/",
       "catalogId": 26,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Chevrolet",
       "model": "Blazer EV",
       "trim": "LT FWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 44600,
+      "msrp": 45600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -1376,21 +1376,20 @@
       },
       "range": {
         "epaMiles": 312,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49644"
+        "source": "https://www.chevrolet.com/electric/blazer-ev"
       },
       "performance": {
-        "zeroTo60Sec": 8,
+        "zeroTo60Sec": null,
         "horsepowerHp": 220,
         "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": false,
@@ -1399,9 +1398,9 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1409,41 +1408,41 @@
       },
       "wheelSizesIn": [
         19,
-        21
+        21,
+        22
       ],
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": true,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 25.5,
         "maxCubicFeet": 59.1,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 1500,
-      "groundClearanceIn": 7.5,
+      "groundClearanceIn": 8.0,
       "links": {
-        "manufacturerSpec": "https://www.chevrolet.com/electric/previous-year/blazer-ev",
-        "review": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49644"
+        "manufacturerSpec": "https://www.chevrolet.com/electric/blazer-ev",
+        "review": "https://www.edmunds.com/chevrolet/blazer-ev/"
       },
-      "notes": "Native CCS1 charge port for 2026, with an optional NACS Level 2 (AC-only) adapter — DC fast charging remains CCS1. Tow capacity of 1,500 lb requires the optional Trailering Provisions package."
+      "notes": "MSRP excludes the $1,795 destination fee. Seats are cloth. Heated front seats, a heated steering wheel and wireless phone charging are options. Super Cruise is an option, and includes three years of service before the monthly fee. The 1,500 lb tow rating needs the optional Trailering Provisions package; without it Chevrolet gives no rating. No 0-60 time is listed: Chevrolet gives one only for the SS, and we found no published test of the front-wheel-drive version. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
     },
     {
-      "id": "chevrolet-blazer-ev-2026-lt-awd",
-      "url": "https://evcompare.org/2026/blazer-ev/lt-awd/",
+      "id": "chevrolet-blazer-ev-2027-lt-awd",
+      "url": "https://evcompare.org/2027/blazer-ev/lt-awd/",
       "catalogId": 27,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Chevrolet",
       "model": "Blazer EV",
       "trim": "LT AWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 47700,
+      "msrp": 48600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -1460,21 +1459,20 @@
       },
       "range": {
         "epaMiles": 283,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49646"
+        "source": "https://www.chevrolet.com/electric/blazer-ev"
       },
       "performance": {
-        "zeroTo60Sec": 6,
+        "zeroTo60Sec": 6.2,
         "horsepowerHp": 300,
         "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": false,
@@ -1483,9 +1481,9 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1493,27 +1491,272 @@
       },
       "wheelSizesIn": [
         19,
-        21
+        21,
+        22
       ],
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 25.5,
+        "maxCubicFeet": 59.1,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/blazer-ev",
+        "review": "https://www.edmunds.com/chevrolet/blazer-ev/"
+      },
+      "notes": "MSRP excludes the $1,795 destination fee. All-wheel drive adds a second motor to the LT. Seats are cloth. Heated front seats, a heated steering wheel and wireless phone charging are options. Super Cruise is an option, and includes three years of service before the monthly fee. The 1,500 lb tow rating needs the optional Trailering Provisions package; without it Chevrolet gives no rating. The 0-60 time is Edmunds' test of the all-wheel-drive RS. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
+    },
+    {
+      "id": "chevrolet-blazer-ev-2027-rs-fwd",
+      "url": "https://evcompare.org/2027/blazer-ev/rs-fwd/",
+      "catalogId": 192,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Blazer EV",
+      "trim": "RS FWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 51400,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 312,
+        "source": "https://www.chevrolet.com/electric/blazer-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 220,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 25.5,
         "maxCubicFeet": 59.1,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 1500,
+      "groundClearanceIn": 8.0,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/blazer-ev",
+        "review": "https://www.edmunds.com/chevrolet/blazer-ev/"
+      },
+      "notes": "MSRP excludes the $1,795 destination fee. Adds 21-inch wheels, ventilated and heated front seats in synthetic leather and suede, a heated steering wheel and wireless phone charging to the LT. Heated rear seats are an option. Super Cruise is an option, and includes three years of service before the monthly fee. No 0-60 time is listed: Chevrolet gives one only for the SS, and we found no published test of the front-wheel-drive version. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
+    },
+    {
+      "id": "chevrolet-blazer-ev-2027-rs-awd",
+      "url": "https://evcompare.org/2027/blazer-ev/rs-awd/",
+      "catalogId": 193,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Blazer EV",
+      "trim": "RS AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 54400,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 283,
+        "source": "https://www.chevrolet.com/electric/blazer-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.2,
+        "horsepowerHp": 300,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 25.5,
+        "maxCubicFeet": 59.1,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/blazer-ev",
+        "review": "https://www.edmunds.com/chevrolet/blazer-ev/"
+      },
+      "notes": "MSRP excludes the $1,795 destination fee. All-wheel drive adds a second motor to the RS. Seats are synthetic leather and suede. Heated rear seats are an option. Super Cruise is an option, and includes three years of service before the monthly fee. The 0-60 time is Edmunds' test of the all-wheel-drive RS. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
+    },
+    {
+      "id": "chevrolet-blazer-ev-2027-ss-awd",
+      "url": "https://evcompare.org/2027/blazer-ev/ss-awd/",
+      "catalogId": 194,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Blazer EV",
+      "trim": "SS AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 61400,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 102,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 302,
+        "source": "https://www.chevrolet.com/electric/blazer-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.4,
+        "horsepowerHp": 615,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 190,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 25.5,
+        "maxCubicFeet": 59.1,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
       "groundClearanceIn": 7.5,
       "links": {
-        "manufacturerSpec": "https://www.chevrolet.com/electric/previous-year/blazer-ev",
-        "review": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49646"
+        "manufacturerSpec": "https://www.chevrolet.com/electric/blazer-ev",
+        "review": "https://www.edmunds.com/chevrolet/blazer-ev/"
       },
-      "notes": "Native CCS1 charge port for 2026; DC fast charging remains CCS1 (the optional NACS adapter is AC/Level 2 only)."
+      "notes": "MSRP excludes the $1,795 destination fee. The performance Blazer EV, with a bigger 102 kWh battery, faster charging and Brembo brakes. Super Cruise is standard, with three years of service before the monthly fee. The 615 hp and the 3.4-second 0-60 (GM's estimate) are in Wide Open Watts mode. Seats are synthetic leather and suede. Chevrolet gives it no tow rating. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
     },
     {
       "id": "chevrolet-bolt-2027-lt",
@@ -1650,7 +1893,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1680,18 +1923,18 @@
       "notes": "Mechanically identical to LT — RS is primarily an appearance package (gloss-black grille and roof rails, unique 17-inch gloss-black wheels), plus an optional Super Cruise hands-free highway driver-assist package. No Apple CarPlay/Android Auto — this generation uses built-in Google infotainment instead."
     },
     {
-      "id": "chevrolet-equinox-ev-2026-lt-fwd",
-      "url": "https://evcompare.org/2026/equinox-ev/lt-fwd/",
+      "id": "chevrolet-equinox-ev-2027-lt-1-fwd",
+      "url": "https://evcompare.org/2027/equinox-ev/lt-1-fwd/",
       "catalogId": 30,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Chevrolet",
       "model": "Equinox EV",
-      "trim": "LT FWD",
-      "modelYear": 2026,
+      "trim": "LT 1 FWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 34995,
+      "msrp": 35395,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -1708,7 +1951,7 @@
       },
       "range": {
         "epaMiles": 319,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49953"
+        "source": "https://www.chevrolet.com/electric/equinox-ev"
       },
       "performance": {
         "zeroTo60Sec": 7.7,
@@ -1716,13 +1959,94 @@
         "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.4,
+        "maxCubicFeet": 57.2,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.4,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/equinox-ev",
+        "review": "https://www.edmunds.com/chevrolet/equinox-ev/"
+      },
+      "notes": "MSRP excludes the $1,800 destination fee. Seats are cloth. Heated front seats and a heated steering wheel are options. Chevrolet offers no hitch on the LT 1, so it has no tow rating. The 0-60 time is Car and Driver's test. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
+    },
+    {
+      "id": "chevrolet-equinox-ev-2027-lt-1-awd",
+      "url": "https://evcompare.org/2027/equinox-ev/lt-1-awd/",
+      "catalogId": 195,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "trim": "LT 1 AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 40695,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 307,
+        "source": "https://www.chevrolet.com/electric/equinox-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.8,
+        "horsepowerHp": 300,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": false,
@@ -1752,30 +2076,111 @@
       "cargo": {
         "rearCubicFeet": 26.4,
         "maxCubicFeet": 57.2,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.4,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/equinox-ev",
+        "review": "https://www.edmunds.com/chevrolet/equinox-ev/"
+      },
+      "notes": "MSRP excludes the $1,800 destination fee. Chevrolet advertises $38,695, but its site adds two packages costing $2,000 that can't be removed: heated front seats, a heated steering wheel and a power driver's seat, plus a surround-view camera. Our price includes them. Seats are cloth. Chevrolet offers no hitch on the LT 1, so it has no tow rating. The 0-60 time is Car and Driver's test. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
+    },
+    {
+      "id": "chevrolet-equinox-ev-2027-lt-2-fwd",
+      "url": "https://evcompare.org/2027/equinox-ev/lt-2-fwd/",
+      "catalogId": 196,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "trim": "LT 2 FWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 42495,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 319,
+        "source": "https://www.chevrolet.com/electric/equinox-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.7,
+        "horsepowerHp": 220,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.4,
+        "maxCubicFeet": 57.2,
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 1500,
       "groundClearanceIn": 6.4,
       "links": {
-        "manufacturerSpec": "https://www.chevrolet.com/electric/previous-year/equinox-ev",
-        "review": "https://www.edmunds.com/chevrolet/equinox-ev/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49953"
+        "manufacturerSpec": "https://www.chevrolet.com/electric/equinox-ev",
+        "review": "https://www.edmunds.com/chevrolet/equinox-ev/"
       },
-      "notes": "Native CCS1 charge port for 2026 (GM has announced the 2027 Equinox EV switches to native NACS); an optional NACS AC adapter exists, but DC fast charging remains CCS1. Wireless phone charging is standard only on LT2/RS trims, not base LT1. No Apple CarPlay/Android Auto — Google built-in infotainment instead. Super Cruise is available on LT2/RS, not on base LT."
+      "notes": "MSRP excludes the $1,800 destination fee. Adds heated front seats, a heated steering wheel, synthetic leather, a power liftgate and wireless phone charging to the LT 1. Ventilated front seats and heated rear seats are options. Super Cruise is an option, and includes three years of service before the monthly fee. The 1,500 lb tow rating needs an accessory hitch. The 0-60 time is Car and Driver's test. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
     },
     {
-      "id": "chevrolet-equinox-ev-2026-rs-awd",
-      "url": "https://evcompare.org/2026/equinox-ev/rs-awd/",
-      "catalogId": 31,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "chevrolet-equinox-ev-2027-lt-2-awd",
+      "url": "https://evcompare.org/2027/equinox-ev/lt-2-awd/",
+      "catalogId": 197,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Chevrolet",
       "model": "Equinox EV",
-      "trim": "RS AWD",
-      "modelYear": 2026,
+      "trim": "LT 2 AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 44095,
+      "msrp": 45795,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -1792,7 +2197,7 @@
       },
       "range": {
         "epaMiles": 307,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49955"
+        "source": "https://www.chevrolet.com/electric/equinox-ev"
       },
       "performance": {
         "zeroTo60Sec": 5.8,
@@ -1800,13 +2205,12 @@
         "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 150,
         "level2Kw": 11.5,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 275 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": false,
@@ -1817,7 +2221,89 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.4,
+        "maxCubicFeet": 57.2,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 6.4,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/equinox-ev",
+        "review": "https://www.edmunds.com/chevrolet/equinox-ev/"
+      },
+      "notes": "MSRP excludes the $1,800 destination fee. All-wheel drive adds a second motor to the LT 2. Seats are synthetic leather. Ventilated front seats and heated rear seats are options. Super Cruise is an option, and includes three years of service before the monthly fee. The 1,500 lb tow rating needs an accessory hitch. The 0-60 time is Car and Driver's test. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
+    },
+    {
+      "id": "chevrolet-equinox-ev-2027-rs-fwd",
+      "url": "https://evcompare.org/2027/equinox-ev/rs-fwd/",
+      "catalogId": 198,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "trim": "RS FWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 44795,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 319,
+        "source": "https://www.chevrolet.com/electric/equinox-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.7,
+        "horsepowerHp": 220,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1827,7 +2313,7 @@
         21
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": false
@@ -1835,16 +2321,96 @@
       "cargo": {
         "rearCubicFeet": 26.4,
         "maxCubicFeet": 57.2,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 1500,
       "groundClearanceIn": 6.4,
       "links": {
-        "manufacturerSpec": "https://www.chevrolet.com/electric/previous-year/equinox-ev",
-        "review": "https://www.edmunds.com/chevrolet/equinox-ev/2026/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49955"
+        "manufacturerSpec": "https://www.chevrolet.com/electric/equinox-ev",
+        "review": "https://www.edmunds.com/chevrolet/equinox-ev/"
       },
-      "notes": "Super Cruise (hands-free highway driver-assist, not full self-driving) is available as part of an optional Active Safety Package (~$3,355) on RS, not standard. RS AWD is offered with either an 11kW or 19kW onboard charger, with slightly different EPA range (307 vs. 288 mi); this entry uses the 11kW/307-mile configuration."
+      "notes": "MSRP excludes the $1,800 destination fee. Adds 21-inch wheels and sportier styling to the LT 2. Seats are synthetic leather. Ventilated front seats and heated rear seats are options. Super Cruise is an option, and includes three years of service before the monthly fee. The 1,500 lb tow rating needs an accessory hitch. The 0-60 time is Car and Driver's test. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
+    },
+    {
+      "id": "chevrolet-equinox-ev-2027-rs-awd",
+      "url": "https://evcompare.org/2027/equinox-ev/rs-awd/",
+      "catalogId": 31,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "trim": "RS AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 48095,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 307,
+        "source": "https://www.chevrolet.com/electric/equinox-ev"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.8,
+        "horsepowerHp": 300,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11.5,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.4,
+        "maxCubicFeet": 57.2,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 6.4,
+      "links": {
+        "manufacturerSpec": "https://www.chevrolet.com/electric/equinox-ev",
+        "review": "https://www.edmunds.com/chevrolet/equinox-ev/"
+      },
+      "notes": "MSRP excludes the $1,800 destination fee. All-wheel drive adds a second motor to the RS. Seats are synthetic leather. Ventilated front seats and heated rear seats are options. Super Cruise is an option, and includes three years of service before the monthly fee. The 1,500 lb tow rating needs an accessory hitch. The 0-60 time is Car and Driver's test. It can power a home (V2H) with GM's home equipment, but has no outlets for running devices."
     },
     {
       "id": "chevrolet-silverado-ev-2026-wt-standard-range",
@@ -1899,7 +2465,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -1982,7 +2548,7 @@
         "handsFreeDriving": {
           "available": true,
           "name": "Super Cruise",
-          "subscriptionUsdPerMonth": null
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
