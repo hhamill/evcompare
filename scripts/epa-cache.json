@@ -1098,6 +1098,38 @@
     "range": 250,
     "fetchedOn": "2026-09-02"
   },
+  "50635": {
+    "year": 2027,
+    "make": "Genesis",
+    "model": "GV60 AWD Prestige (20 inch Wheels)",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 267,
+    "fetchedOn": "2026-12-28"
+  },
+  "50636": {
+    "year": 2027,
+    "make": "Genesis",
+    "model": "GV60 AWD (19 inch Wheels)",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 282,
+    "fetchedOn": "2026-12-28"
+  },
+  "50637": {
+    "year": 2027,
+    "make": "Genesis",
+    "model": "GV60 Magma",
+    "vclass": "Small Sport Utility Vehicle 4WD",
+    "range": 222,
+    "fetchedOn": "2026-12-28"
+  },
+  "50638": {
+    "year": 2027,
+    "make": "Genesis",
+    "model": "GV60 RWD",
+    "vclass": "Small Sport Utility Vehicle 2WD",
+    "range": 306,
+    "fetchedOn": "2026-12-28"
+  },
   "50696": {
     "year": 2027,
     "make": "Volvo",

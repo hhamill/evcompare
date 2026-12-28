@@ -1285,7 +1285,7 @@ adaptive/air suspension quotes a range, and off-road packages raise it.
 - [x] Kona Electric — SE FWD, Limited FWD — **5.9 in** both (all four trims read 5.9)
 - [x] Ioniq 5 N — N — **5.6 in** (single trim, read directly)
 - [x] Electrified G80 — Advanced AWD — **5.5 in** (2024 MY page, the last Edmunds carries; same car)
-- [ ] GV60 — Standard RWD, Performance AWD — **not published in US data**, confirmed
+- [x] GV60 — RWD, AWD, Prestige AWD — **6.3 in** on genesis.com for MY2027 (2026-12-28). The Magma sits lower and Genesis lists it as N/A
 
 **Resume here.** Edmunds began returning 403 partway through this batch, so it was stopped
 rather than pushed. The two "reads N in" figures above are for *adjacent trims we do not
@@ -3180,6 +3180,31 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [ ] SE and SEL need their EPA link ("Ioniq 9 AWD") once fueleconomy.gov is back
 
+## GV60 and Mach-E batch (2026-12-28)
+
+Genesis GV60 rebased to MY2027: RWD, AWD, Prestige AWD and Magma. Performance AWD is retired. The Mach-E stays
+at MY2026, with its three entries corrected against ford.com.
+
+- **GV60 sources**: genesis.com's model-compare page for RWD, AWD and Prestige; Genesis's Magma page and its 37-page
+  spec sheet (`gs-1782-2027-gv60-magma-spec-sheet-slidespdf` on s7d1.scene7.com) for the Magma.
+- **EPA links are filled in** (50635 to 50638). They were read on Energy Star's mirror because fueleconomy.gov still
+  returns 503; all four ranges match Genesis. The Magma sheet's "~230" is an estimate that predates EPA's 222.
+  Energy Star detail pages load with plain `curl` at `/details/<EPA id>`, one at a time.
+- **GV60 `maxDcKw` is now null**: the old 350 was the charger's rating, not the car's. The three Electrified GV70
+  entries still carry 350 and need the same look.
+- **GV60 `level2Kw` 10.9** is stated in the Magma sheet and was the 2025 figure for the others; Genesis doesn't state
+  it for the 2027 RWD, AWD or Prestige.
+- **Mach-E corrections**: usable battery 73 / 88 / 91 kWh for Select / Premium extended / GT (we had 68 / 91 / 88);
+  Premium AWD extended is 370 hp and 4.2 s (had 346 and 4.8); GT 0-60 is Ford's 3.8 (had Edmunds' 3.7); front
+  trunk 2.6 cu ft (had 4.8); GT max cargo 59.5 (had 59.7); standard wheels only. Premium AWD extended is $48,345 (had
+  $48,845): Edmunds lists $43,595 plus $4,750, and Ford Authority gives the same total.
+- **Mach-E MY2027 facts** (Ford, 2026-10-22): 88 kWh standard on Select and Premium, 91 on GT and Rally; from $39,995;
+  Trail is a $2,295 package on the Select eAWD, arriving Q1 2027. Ford Authority's prices before destination: Select RWD
+  $39,995, Select AWD $42,995, Trail $45,290, Premium RWD $42,995, Premium AWD $45,995, GT $50,995, Rally $55,290.
+- [ ] GV60: heat pump (Genesis listed one for 2025; nothing found for 2027)
+- [ ] GV60 RWD, AWD, Prestige: 0-60, top speed, front trunk size
+- [ ] Mach-E: add the missing trims at the 2027 rebase (Select AWD, Premium RWD, Rally, Trail)
+
 ## Dodge and Fiat batch (2026-12-28)
 
 Charger Daytona rebased to MY2027 (Scat Pack and Scat Pack Plus, each as a two-door and a four-door) and
@@ -3366,11 +3391,11 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Chevrolet Silverado EV** MY2026 → MY2027: done 2026-12-28, four trims; both 2026 trims retired (see "Silverado EV batch" above)
 - [x] **Dodge Charger Daytona** MY2025 → MY2027: done 2026-12-28, four entries; R/T retired (see "Dodge and Fiat batch" above)
 - [x] **Fiat 500e** MY2025 → MY2026: done 2026-12-28, two trims (see "Dodge and Fiat batch" above). The "NACS" noted here was wrong: it is still CCS1
-- [ ] **Ford Mustang Mach-E** MY2026 → MY2027: 88 kWh pack now standard, from about $40,000; standard-range trim gone
+- [ ] **Ford Mustang Mach-E** MY2026 → MY2027: on hold until Ford publishes 2027 EPA range and opens Build & Price ("early next year"). Facts so far are in "GV60 and Mach-E batch" above
 - [x] **GMC Hummer EV Pickup** MY2025 → MY2027: done 2026-12-28, three entries (see "GMC batch" above)
 - [x] **GMC Hummer EV SUV** MY2025 → MY2027: done 2026-12-28, two trims (see "GMC batch" above)
 - [x] **GMC Sierra EV** MY2026 → MY2027: done 2026-12-28, all six trims (see "GMC batch" above)
-- [ ] **Genesis GV60** MY2025 → MY2027: from $46,250 on genesis.com
+- [x] **Genesis GV60** MY2025 → MY2027: done 2026-12-28, RWD, AWD, Prestige AWD and Magma; Performance AWD retired (see "GV60 and Mach-E batch" above)
 - [x] **Hyundai Ioniq 5** MY2026 → MY2027: done 2026-12-28, now all 8 trims (see "Ioniq 5 batch" above)
 - [ ] **Hyundai Ioniq 5 N** MY2026 → MY2027: Hyundai calls it a carryover with no changes, but on 2026-12-28 its US site still sold the 2026 and gave no 2027 price. Rebase once it does
 - [ ] **Hyundai Ioniq 9** MY2026 → MY2027: waiting on Hyundai's price sheet. As of 2026-12-28 only press reports, for S $58,955, Calligraphy $74,990 and Black Ink $75,490 (replaces Calligraphy Design). The 2026 is now complete, see "Ioniq 9 batch" above
@@ -3421,7 +3446,7 @@ On sale in the US, or reported as arriving at dealers:
 - [ ] **Lexus TZ** (2027), three-row: from $64,050 with destination, up to 315 mi
 - [ ] **Mercedes-Benz GLC Electric** (2027): GLC 400 4MATIC $63,500, 350 mi. Deliveries were due late 2026; confirm they began
 - [ ] **Mitsubishi Eclipse Sportback EV** (2027), Leaf-based: $37,745, 282 mi. Confirm it has reached dealers
-- [ ] **Genesis GV60 Magma** (2027): $69,950, first in CA, NY and NJ. A trim of the GV60
+- [x] **Genesis GV60 Magma** (2027): done 2026-12-28 with the GV60 rebase
 - [ ] **Volvo EX40**: $56,545, 296 mi. Low priority: Volvo drops it after MY2027
 
 Priced and orderable, deliveries about to start:
@@ -3445,6 +3470,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **229** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e). The audit now flags reuse.
+  have reused it. The next id is **232** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

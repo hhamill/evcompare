@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:25b944b2109dd2fcabff4a52ba5ea21c7ab1303bf996ae5a16d527c3c20c70d4",
+  "hash": "sha256:0b5eabd5156fb4e9e71645a5c92200fdb29d73a900b1d2e96379427551ced2cf",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 181,
+  "count": 183,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -4365,7 +4365,7 @@
       "id": "ford-mustang-mach-e-2026-select-rwd",
       "url": "https://evcompare.org/2026/mustang-mach-e/select-rwd/",
       "catalogId": 39,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Ford",
       "model": "Mustang Mach-E",
       "trim": "Select RWD",
@@ -4384,7 +4384,7 @@
       "drivetrain": "RWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 68,
+        "usableKwh": 73,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
@@ -4422,9 +4422,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        18,
-        19,
-        20
+        19
       ],
       "seats": {
         "leatherAvailable": false,
@@ -4435,7 +4433,7 @@
       "cargo": {
         "rearCubicFeet": 29.7,
         "maxCubicFeet": 59.7,
-        "frunkCubicFeet": 4.8
+        "frunkCubicFeet": 2.6
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 5.7,
@@ -4444,13 +4442,13 @@
         "review": "https://www.edmunds.com/ford/mustang-mach-e/2026/trims/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50204"
       },
-      "notes": "Select RWD uses the Standard Range 75.7 kWh (68 kWh usable) pack. The Mach-E uses a native CCS1 port (not NACS); a NACS-to-CCS1 adapter is a separate ~$200 accessory. For 2026, the frunk (4.8 cu ft) became a $495 option rather than standard equipment, and BlueCruise, the wireless charging pad, and the 360-degree camera moved from standard to optional on Select. Top speed is 112 mph. Seats are Ford's synthetic 'ActiveX' leatherette — no genuine leather is offered on any Mach-E trim."
+      "notes": "MSRP excludes destination. The entry Mach-E, with the smaller Standard Range battery. All-wheel drive is $3,000 more, and with it a larger 88 kWh battery is an option. Heated front seats, a heated steering wheel, BlueCruise, wireless phone charging and a 360-degree camera are options. Seats are synthetic leather. The 2.6 cu ft front trunk is an option. The port is CCS, so Tesla Superchargers need Ford's optional adapter. Ford is taking orders for the 2027 model, from $39,995 with the larger battery standard, but hasn't published its EPA range yet."
     },
     {
       "id": "ford-mustang-mach-e-2026-premium-awd",
       "url": "https://evcompare.org/2026/mustang-mach-e/premium-awd-extended-range/",
       "catalogId": 40,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Ford",
       "model": "Mustang Mach-E",
       "trim": "Premium AWD Extended Range",
@@ -4458,7 +4456,7 @@
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 48845,
+      "msrp": 48345,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4469,7 +4467,7 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 91,
+        "usableKwh": 88,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
@@ -4478,8 +4476,8 @@
         "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50201"
       },
       "performance": {
-        "zeroTo60Sec": 4.8,
-        "horsepowerHp": 346,
+        "zeroTo60Sec": 4.2,
+        "horsepowerHp": 370,
         "topSpeedMph": 112
       },
       "charging": {
@@ -4518,7 +4516,7 @@
       "cargo": {
         "rearCubicFeet": 29.7,
         "maxCubicFeet": 59.1,
-        "frunkCubicFeet": 4.8
+        "frunkCubicFeet": 2.6
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 5.7,
@@ -4527,13 +4525,13 @@
         "review": "https://www.edmunds.com/ford/mustang-mach-e/2026/trims/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50201"
       },
-      "notes": "Premium sits between Select and GT, available RWD or AWD; this entry is the AWD + Extended Range (91 kWh usable) configuration. 346 hp / 428 lb-ft. DC fast charging is 150 kW on the Extended Range pack (Select's smaller Standard Range pack is limited to 115 kW). The wireless charging pad lost standard-equipment status for 2026 and is now bundled only in the optional Technology Package. Heated steering wheel, heated/ventilated front seats, and a 10-speaker Bang & Olufsen system are standard on Premium. Limited to 19-inch wheels (no 20/21-inch option, unlike Select and GT). Native CCS1 charge port."
+      "notes": "MSRP excludes destination. The price is the Premium with all-wheel drive ($43,595) plus the Extended Range battery ($4,750). Heated and ventilated front seats, a heated steering wheel and Bang & Olufsen audio are standard. Wireless phone charging and BlueCruise are options. Seats are synthetic leather. The 2.6 cu ft front trunk is an option. The port is CCS, so Tesla Superchargers need Ford's optional adapter. Ford is taking orders for the 2027 model but hasn't published its EPA range yet."
     },
     {
       "id": "ford-mustang-mach-e-2026-gt-awd",
       "url": "https://evcompare.org/2026/mustang-mach-e/gt-awd/",
       "catalogId": 41,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Ford",
       "model": "Mustang Mach-E",
       "trim": "GT AWD",
@@ -4552,7 +4550,7 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 88,
+        "usableKwh": 91,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
@@ -4561,7 +4559,7 @@
         "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50202"
       },
       "performance": {
-        "zeroTo60Sec": 3.7,
+        "zeroTo60Sec": 3.8,
         "horsepowerHp": 480,
         "topSpeedMph": 124
       },
@@ -4590,8 +4588,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": false,
@@ -4601,8 +4598,8 @@
       },
       "cargo": {
         "rearCubicFeet": 29.7,
-        "maxCubicFeet": 59.7,
-        "frunkCubicFeet": 4.8
+        "maxCubicFeet": 59.5,
+        "frunkCubicFeet": 2.6
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 5.2,
@@ -4611,7 +4608,7 @@
         "review": "https://www.edmunds.com/ford/mustang-mach-e/2026/gt/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50202"
       },
-      "notes": "GT is standard AWD with the Extended Range 98.8 kWh pack (88 kWh usable): 480 hp / 600 lb-ft. Edmunds' own test track measured 3.7s 0-60; Ford's claim with the optional GT Performance Upgrade (+100 lb-ft to 700 lb-ft) is 3.3s. Native CCS1 charge port; NACS Supercharger access requires Ford's separate ~$200 adapter. Ventilated seats are notably not offered on GT — only on Premium, despite GT being the top trim. Top speed is 124 mph."
+      "notes": "MSRP excludes destination. The high-performance Mach-E, with 480 hp. The 0-60 time is Ford's claim for the standard GT; Edmunds measured 3.7 seconds, and Ford claims 3.3 with the optional GT Performance Upgrade. Ventilated seats are offered on the Premium but not here. Seats are synthetic leather. The 2.6 cu ft front trunk is an option. The port is CCS, so Tesla Superchargers need Ford's optional adapter. Ford is taking orders for the 2027 model but hasn't published its EPA range yet."
     },
     {
       "id": "gmc-hummer-ev-2027-pickup-2x",
@@ -5592,19 +5589,19 @@
       "notes": "Rebased from MY2025 to MY2027 on 2026-09-02: Genesis no longer sells the 2025 car, and almost every headline figure changed - the battery went 77.4 to 84 kWh, EPA range 236 to 250 mi, and the lineup was restructured. In MY2025 'Prestige' was a $6,800 option package on a single Advanced trim; for MY2027 Genesis sells three distinct trims (AWD / Advanced AWD / Prestige AWD) and the base price dropped to $58,500. All three share one powertrain: 320 kW / 429 hp (a 10-second Boost Mode allows 360 kW / ~483 hp), 516 lb-ft, dual 160 kW motors. Range is EPA's single 2027 certification (id 50634, 250 mi) which does not split by wheel, so all three trims carry it; Genesis's own product guide separately advertises 'up to 263 miles', an unqualified best-case claim rather than the certified figure, and is not used here. Specs sourced from Genesis's 2027 Electrified GV70 product guide PDF: 84 kWh (published as 'Battery System Capacity' - Genesis does not state a usable figure), 350 kW DC / 10.9 kW onboard AC, 3,500 lb tow with brakes, 6.9 in minimum ground clearance, 28.7 / 56.5 cu ft cargo behind 2nd / 1st row. NOT re-verified for MY2027 and therefore left null rather than carried over from the 2025 record: 0-60 (Genesis says only 'approximately five seconds'), top speed, charge port type and heat pump - Hyundai Motor Group has been moving models to native NACS, so the 2025 record's CCS1 must not be assumed to still hold. Prestige adds Nappa leather with quilting, a head-up display, 3-zone climate control and heated 2nd-row seats over Advanced; it shares Advanced's 20-inch wheels."
     },
     {
-      "id": "genesis-gv60-2025-standard-rwd",
-      "url": "https://evcompare.org/2025/gv60/standard-rwd/",
+      "id": "genesis-gv60-2027-rwd",
+      "url": "https://evcompare.org/2027/gv60/rwd/",
       "catalogId": 47,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Genesis",
       "model": "GV60",
-      "trim": "Standard RWD",
-      "modelYear": 2025,
+      "trim": "RWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 52350,
-      "doors": 4,
+      "msrp": 46250,
+      "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
       "isThreeRow": false,
@@ -5614,27 +5611,26 @@
       "drivetrain": "RWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 77.4,
+        "usableKwh": 84,
         "warrantyYears": 10,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 294,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48352"
+        "epaMiles": 306,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50638"
       },
       "performance": {
-        "zeroTo60Sec": 7.8,
+        "zeroTo60Sec": null,
         "horsepowerHp": 225,
-        "topSpeedMph": 115
+        "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 350,
+        "maxDcKw": null,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "heatPump": null
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -5656,8 +5652,8 @@
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": false
       },
       "cargo": {
@@ -5666,28 +5662,28 @@
         "frunkCubicFeet": null
       },
       "towCapacityLbs": 2000,
-      "groundClearanceIn": null,
+      "groundClearanceIn": 6.3,
       "links": {
-        "manufacturerSpec": "https://www.genesis.com/us/en/gv60/",
-        "review": "https://www.carsdirect.com/genesis/gv60/2025",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48352"
+        "manufacturerSpec": "https://www.genesis.com/us/en/gv60/model-compare",
+        "review": "https://www.edmunds.com/genesis/gv60/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50638"
       },
-      "notes": "For 2025, Genesis's RWD entry trim is named 'Standard' — 'Advanced' trim is AWD-only. Base seats are synthetic (vegan) leather, not genuine. Uses CCS1 with a complimentary NACS adapter available from Genesis; 2026+ GV60 switches to a native NACS port."
+      "notes": "MSRP excludes the $1,545 destination fee. The entry GV60 and the only rear-wheel-drive one. Seats are synthetic leather. Powering external devices (V2L) needs an adapter for the charge port, sold separately. Genesis doesn't publish a 0-60 time, top speed or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
     },
     {
-      "id": "genesis-gv60-2025-performance-awd",
-      "url": "https://evcompare.org/2025/gv60/performance-awd/",
-      "catalogId": 48,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "genesis-gv60-2027-awd",
+      "url": "https://evcompare.org/2027/gv60/awd/",
+      "catalogId": 229,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Genesis",
       "model": "GV60",
-      "trim": "Performance AWD",
-      "modelYear": 2025,
+      "trim": "AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 69900,
-      "doors": 4,
+      "msrp": 49950,
+      "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
       "isThreeRow": false,
@@ -5697,27 +5693,190 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 77.4,
+        "usableKwh": 84,
         "warrantyYears": 10,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 235,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48355"
+        "epaMiles": 282,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50636"
       },
       "performance": {
-        "zeroTo60Sec": 4,
-        "horsepowerHp": 429,
-        "topSpeedMph": 146
+        "zeroTo60Sec": null,
+        "horsepowerHp": 314,
+        "topSpeedMph": null
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 350,
+        "maxDcKw": null,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 24,
+        "maxCubicFeet": 54.7,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 2000,
+      "groundClearanceIn": 6.3,
+      "links": {
+        "manufacturerSpec": "https://www.genesis.com/us/en/gv60/model-compare",
+        "review": "https://www.edmunds.com/genesis/gv60/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50636"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. Adds a second motor, all-wheel drive and a heated steering wheel to the RWD. Seats are synthetic leather. Powering external devices (V2L) needs an adapter for the charge port, sold separately. Genesis doesn't publish a 0-60 time, top speed or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
+    },
+    {
+      "id": "genesis-gv60-2027-prestige-awd",
+      "url": "https://evcompare.org/2027/gv60/prestige-awd/",
+      "catalogId": 230,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Genesis",
+      "model": "GV60",
+      "trim": "Prestige AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 57500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 267,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50635"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 314,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 24,
+        "maxCubicFeet": 54.7,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 2000,
+      "groundClearanceIn": 6.3,
+      "links": {
+        "manufacturerSpec": "https://www.genesis.com/us/en/gv60/model-compare",
+        "review": "https://www.edmunds.com/genesis/gv60/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50635"
+      },
+      "notes": "MSRP excludes the $1,545 destination fee. Adds leather, ventilated front seats, heated rear seats, a cabin outlet for powering devices, a 360-degree camera and Bang & Olufsen audio to the AWD. Genesis doesn't publish a 0-60 time, top speed or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
+    },
+    {
+      "id": "genesis-gv60-2027-magma-awd",
+      "url": "https://evcompare.org/2027/gv60/magma-awd/",
+      "catalogId": 231,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Genesis",
+      "model": "GV60",
+      "trim": "Magma AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 69950,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 84,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 222,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50637"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.4,
+        "horsepowerHp": 600,
+        "topSpeedMph": 164
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 10.9,
+        "vehicleToLoad": true,
+        "heatPump": null
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -5738,24 +5897,24 @@
         21
       ],
       "seats": {
-        "leatherAvailable": true,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": true
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 24,
         "maxCubicFeet": 54.7,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0.71
       },
       "towCapacityLbs": 2000,
       "groundClearanceIn": null,
       "links": {
-        "manufacturerSpec": "https://www.genesis.com/us/en/gv60/",
-        "review": "https://www.carsdirect.com/genesis/gv60/2025",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48355"
+        "manufacturerSpec": "https://www.genesis.com/us/en/gv60-magma",
+        "review": "https://www.edmunds.com/genesis/gv60/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50637"
       },
-      "notes": "A temporary 'Boost' mode raises output to 483 hp / 516 lb-ft for 10-second bursts; 429 hp is the steady-state rating shown here. Nappa leather and heated rear seats are standard. Uses CCS1; 2026+ GV60 switches to native NACS."
+      "notes": "MSRP excludes the $1,545 destination fee. The high-performance GV60, with a wider body, a lower ride and adaptive suspension. Genesis calls it a highly limited release. It makes 600 hp, or 641 hp for short bursts in Boost Mode. The 0-60 time is Genesis's claim; Edmunds measured 3.3 seconds. Seats are suede. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
     },
     {
       "id": "hyundai-ioniq-5-2027-se-standard-range-rwd",
