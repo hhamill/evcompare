@@ -3179,6 +3179,18 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Tesla Cybertruck (2026-12-29)
+
+- **Prices**: Cyberbeast $114,990 (was $99,990), AWD $82,490 (was $69,990)
+- **AWD can't be ordered.** Tesla's configurator shows it greyed out, with the Premium AWD ($97,490), which we never listed.
+  Kept for now because shoppers still look for it and inventory remains; the notes say so
+- **AWD towing is 7,500 lb**, per Tesla's manual and compare tool. An earlier pass had "corrected" it to 11,000, which is the
+  Premium AWD and Cyberbeast figure. Clearance 9.8 in (was 8), and the seat and front trunk blanks filled on both
+- Stays MY2026: Edmunds and EPA have no 2027. KBB has a 2027 page but no specs on it
+- **No expiration dates or "ending" marker** (decided 2026-12-29). Cars going off sale are handled in the periodic data check,
+  the same way as old model years: see "Watch: ending, paused or unclear". Until then the AWD's row says "Available now" and
+  its notes say orders are closed
+
 ## Tesla Model 3 (2026-12-29)
 
 - **Now the four versions Tesla sells**, all MY2027: RWD, Premium RWD (new), Premium AWD (new), Performance. Price, range, 0-60,
@@ -3652,7 +3664,7 @@ No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electr
 ## Watch: ending, paused or unclear
 
 - [ ] **Chevrolet Bolt**: production reported to end 2027-01-15; GM will not confirm the date. Retire once it does
-- [ ] **Tesla Cybertruck**: production due to end mid-2027. Only the Cyberbeast ($109,990) could be ordered in mid-November; the AWD was greyed out. Check whether to retire the AWD trim and update the price
+- [ ] **Tesla Cybertruck**: production due to run through the end of summer 2027 (Musk; first said mid-2027). Only the Cyberbeast can be ordered. At the next data check, retire the AWD if inventory is gone, and the Cyberbeast once orders close
 - [ ] **Hyundai Kona Electric**: skipped MY2026 on 2025 stock. A 2027 return is reported, but EPA lists none yet
 - [ ] **Jeep Wagoneer S**: skipped MY2026; Jeep promised a 2027 with NACS, no date found
 - [ ] **Volkswagen ID. Buzz**: US return slipped from 2027 to 2028, so nothing new is being shipped here. VW says it is coming back, so it stays for now

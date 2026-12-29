@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:591d81e86af076fb378e530f665814b1d43b06bf0ac17e2149ac621dc664e63a",
+  "hash": "sha256:e27a1660e3adc26420d64b6c32592b7dc39bd9b643b0d15144acd2e6d98536c7",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -14275,7 +14275,7 @@
       "id": "tesla-cybertruck-2026-awd",
       "url": "https://evcompare.org/2026/cybertruck/awd/",
       "catalogId": 106,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Tesla",
       "model": "Cybertruck",
       "trim": "AWD",
@@ -14283,7 +14283,7 @@
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 69990,
+      "msrp": 82490,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -14335,29 +14335,29 @@
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 7.1
       },
-      "towCapacityLbs": 11000,
-      "groundClearanceIn": 8,
+      "towCapacityLbs": 7500,
+      "groundClearanceIn": 9.8,
       "links": {
-        "manufacturerSpec": "https://www.tesla.com/cybertruck",
+        "manufacturerSpec": "https://www.tesla.com/cybertruck/design",
         "review": "https://www.edmunds.com/tesla/cybertruck/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50460"
       },
-      "notes": "Base tier of Tesla's current 3-tier trim naming (AWD / Premium AWD / Cyberbeast). Priced at $69,990. Tow capacity is 11,000 lb. No enclosed rear cargo hold — storage is a composite bed with a lockable tonneau cover; Tesla hasn't published an official frunk cubic-foot figure despite the Cybertruck having front trunk storage. Rides on 18-inch wheels with textile (non-leather) seats and coil-spring suspension (no adaptive air suspension, unlike Premium/Cyberbeast). Full Self-Driving (Supervised) is subscription-only at $99/month (no one-time purchase option). Battery warranty for the structural battery pack is 8 years/150,000 miles. DC fast charge ceiling is 350 kW, Level 2 AC is 11.5 kW; Vehicle-to-Load ('Powershare') supports continuous 9.6 kW output."
+      "notes": "Tesla has stopped taking new orders for this version, so expect to find one only in existing inventory, where prices may differ from the last list price shown here. Elon Musk says production will run through the end of summer 2027 and then stop. MSRP excludes Tesla's destination and order fees. The simplest Cybertruck, with coil springs instead of air suspension, textile seats, and no ventilated front or heated rear seats. It tows 7,500 lb, against 11,000 lb for the Cyberbeast. The bed, listed at 56.1 cu ft with its cover closed, isn't counted as cargo space here. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
       "id": "tesla-cybertruck-2026-cyberbeast",
       "url": "https://evcompare.org/2026/cybertruck/cyberbeast/",
       "catalogId": 107,
-      "lastVerifiedDate": "2026-09-01",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Tesla",
       "model": "Cybertruck",
       "trim": "Cyberbeast",
@@ -14365,7 +14365,7 @@
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 99990,
+      "msrp": 114990,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -14383,7 +14383,7 @@
       "range": {
         "epaMiles": 320,
         "estimated": true,
-        "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2022&year2=2026&make=Tesla&baseModel=Cybertruck&srchtyp=ymm&pageno=1&rowLimit=100"
+        "source": "https://www.tesla.com/cybertruck/design"
       },
       "performance": {
         "zeroTo60Sec": 2.6,
@@ -14417,23 +14417,24 @@
         20
       ],
       "seats": {
-        "leatherAvailable": null,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 7.1
       },
       "towCapacityLbs": 11000,
       "groundClearanceIn": 8,
       "links": {
-        "manufacturerSpec": "https://www.tesla.com/cybertruck",
-        "review": "https://www.caranddriver.com/tesla/cybertruck"
+        "manufacturerSpec": "https://www.tesla.com/cybertruck/design",
+        "review": "https://www.caranddriver.com/tesla/cybertruck",
+        "epaWindowSticker": null
       },
-      "notes": "No enclosed rear cargo hold; Tesla hasn't published an official frunk cubic-foot figure. Cyberbeast is the tri-motor performance flagship: 845 hp / ~1,030 lb-ft, 2.6s 0-60, standard on 20-inch wheels with adaptive air suspension (so ground clearance varies and no single figure is published). Full Self-Driving (Supervised) is subscription-only at $99/month, available on Cyberbeast. epaSizeClass is taken from EPA's 2026 Cybertruck AWD entry (id 50039, Standard Pickup Trucks 4WD): EPA has never certified a Cyberbeast in any model year, and size class is a property of the vehicle rather than of its motor count. No epaWindowSticker link, since no EPA entry describes this trim. Range isn't an EPA rating, since EPA doesn't list this version."
+      "notes": "The only Cybertruck still open to new orders. Elon Musk says production will run through the end of summer 2027 and then stop. MSRP excludes Tesla's destination and order fees. Tesla has raised the price several times in 2026. The 320-mile range is Tesla's own estimate; EPA has never rated the Cyberbeast. Three motors and adjustable air suspension: ground clearance is shown at its lowest setting and rises to 16 inches at its highest. The bed, listed at 56.1 cu ft with its cover closed, isn't counted as cargo space here. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
       "id": "tesla-model-3-2027-rwd",
