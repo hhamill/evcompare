@@ -1530,6 +1530,22 @@
     "range": 434,
     "fetchedOn": "2026-12-28"
   },
+  "50854": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "G 580 with EQ Technology",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 249,
+    "fetchedOn": "2026-12-29"
+  },
+  "50855": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "GLC400 4matic electric",
+    "vclass": "Midsize Station Wagons",
+    "range": 331,
+    "fetchedOn": "2026-12-29"
+  },
   "50863": {
     "year": 2027,
     "make": "Toyota",

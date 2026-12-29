@@ -3179,6 +3179,26 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Mercedes G-Class and GLC batch (2026-12-29)
+
+G 580 rebased to MY2027 (one trim, keeps its id) and the new electric GLC added in the four trims Mercedes sells: standard,
+Exclusive, Pinnacle and Pinnacle Plus. Sources are mbusa.com's model and configurator pages, the GLC quick reference guide on
+media.mbusa.com and the MY2027 EV warranty booklet (marked draft). EPA ids and ranges were read from Energy Star.
+
+- **G 580 charging** is now NACS plus J1772, with a CCS adapter included. Level 2 is 9.6 kW, not 11.
+- **G 580 wheels** are 20-inch, not 18. Mercedes's 2025 guide says 20 as well, so the 18 was wrong all along.
+- **G 580 battery warranty** is 8 years/100,000 miles in the booklet, not 10/155,000. TrueCar still says 10/155,000.
+- **G 580 battery** stays at 116 kWh, the only figure Mercedes labels usable (2025 guide). mbusa.com now says 117 without
+  saying which kind. Folded cargo (70.3) and V2L (unknown) are carried over.
+- **GLC range** has two EPA entries: 331 mi on all-season tires (50855) and 350 on summer tires (50856, code ST). mbusa.com
+  lists all-season as standard, so we show 331.
+- **GLC is on sale**: Edmunds counted 1,685 in stock on 2026-12-22.
+- **GLC battery warranty** (8/100,000) is from Edmunds; the draft booklet doesn't name the GLC.
+- [ ] GLC wheels: the configurator adds $200 for every 20-inch wheel it shows, while the guide calls 20-inch wheels standard and
+  Edmunds lists one at no charge. We price it without the $200. Recheck
+- [ ] GLC ground clearance and V2L: not published by Mercedes or Edmunds
+- [ ] GLC hands-free: same spring 2027 recheck as the CLA (see the next section)
+
 ## Mercedes EQS batch (2026-12-28)
 
 EQS SUV and EQS Sedan rebased to MY2027 and split by trim: SUV 2 trims to 6 (400 and 550 4MATIC), Sedan 2 to 9 (450+, 500
@@ -3552,7 +3572,7 @@ No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electr
 - [ ] **Volkswagen ID. Buzz**: US return slipped from 2027 to 2028, so nothing new is being shipped here. VW says it is coming back, so it stays for now
 - [ ] **Jeep Recon**: only the Moab so far; a cheaper Overland is reported for early 2027. Confirm it has reached dealers
 - [ ] **Ford E-Transit**: Ford says no successor, but no end date. 2027 status not found
-- [ ] **Mercedes-Benz G-Class**: 2027 status of the G 580 not found; EPA lists only the gas G63
+- [x] **Mercedes-Benz G-Class**: done 2026-12-29, rebased to the 2027 G 580 Electric (see "Mercedes G-Class and GLC batch" above)
 
 ## New EVs to add
 
@@ -3562,7 +3582,9 @@ On sale in the US, or reported as arriving at dealers:
 - [x] **Subaru Trailseeker** (2027): done 2026-12-28, all 3 trims (see "Subaru batch" above)
 - [x] **Toyota C-HR** (2027): done 2026-12-28, both trims (see "Toyota batch" above)
 - [x] **Lexus TZ** (2027), three-row: done 2026-12-28, all 3 trims (see "Lexus batch" above)
-- [ ] **Mercedes-Benz GLC Electric** (2027): GLC 400 4MATIC $63,500, 350 mi. Deliveries were due late 2026; confirm they began
+- [x] **Mercedes-Benz GLC Electric** (2027): done 2026-12-29, all 4 trims (see "Mercedes G-Class and GLC batch" above)
+- [ ] **Mercedes-Benz GLB Electric** (2027): GLB 250+ $49,900 and GLB 350 4MATIC $52,600 have order pages on mbusa.com, but no
+  EPA range yet and no sign of dealer stock (checked 2026-12-29). Add it once EPA lists a range
 - [ ] **Mitsubishi Eclipse Sportback EV** (2027), Leaf-based: $37,745, 282 mi. Confirm it has reached dealers
 - [x] **Genesis GV60 Magma** (2027): done 2026-12-28 with the GV60 rebase
 - [ ] **Volvo EX40**: $56,545, 296 mi. Low priority: Volvo drops it after MY2027
@@ -3574,8 +3596,7 @@ Priced and orderable, deliveries about to start:
 - [ ] **BMW iX5** 60 xDrive (2027): $79,800, Q1 2027. Replaces the iX
 - [ ] **Hyundai Ioniq 6 N** (2027): 641 hp, 245 mi, spring 2027, limited numbers, no US price yet
 
-Watch, don't add yet (supersedes the August watch list at the top of this file): Mercedes-Benz GLB
-Electric (due fall 2026, no US price found), Toyota Highlander EV and Subaru Getaway (both delayed),
+Watch, don't add yet (supersedes the August watch list at the top of this file): Toyota Highlander EV and Subaru Getaway (both delayed),
 VW ID. Tiguan, Volvo EX50, Ford Fathom, Lucid Cosmos, Jaguar Type 01, Scout Traveler/Terra, VinFast VF 7
 (EPA-certified, no US price), Volvo ES90, Kia EV4 (on hold), Tesla Cybercab (invite-only).
 Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 won't come to the US.
@@ -3588,6 +3609,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **264** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan). The audit now flags reuse.
+  have reused it. The next id is **268** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

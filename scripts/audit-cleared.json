@@ -50,5 +50,21 @@
   "unit-tell/vinfast-vf9-2025-plus-awd/tow3968": {
     "why": "Not a converted European figure smuggled in \u2014 3,968 lb is VinFast's published US spec, carried consistently by KBB across model years and trims, Carweek and Edmunds. VinFast is a Vietnamese maker and its US material is metric-derived throughout, so round-in-kg is the house style rather than a sourcing error. Same pattern as the Porsche and MINI entries.",
     "clearedOn": "2026-08-28"
+  },
+  "unit-tell/mercedes-benz-glc-2027-400-4matic/tow5291": {
+    "why": "Not a converted European figure we took by mistake: mbusa.com's own GLC 400 4MATIC Electric page lists a towing capacity of 5,291 lbs with the optional trailer hitch.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/mercedes-benz-glc-2027-400-4matic-exclusive/tow5291": {
+    "why": "Not a converted European figure we took by mistake: mbusa.com's own GLC 400 4MATIC Electric page lists a towing capacity of 5,291 lbs with the optional trailer hitch.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/mercedes-benz-glc-2027-400-4matic-pinnacle/tow5291": {
+    "why": "Not a converted European figure we took by mistake: mbusa.com's own GLC 400 4MATIC Electric page lists a towing capacity of 5,291 lbs with the optional trailer hitch.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/mercedes-benz-glc-2027-400-4matic-pinnacle-plus/tow5291": {
+    "why": "Not a converted European figure we took by mistake: mbusa.com's own GLC 400 4MATIC Electric page lists a towing capacity of 5,291 lbs with the optional trailer hitch.",
+    "clearedOn": "2026-12-29"
   }
 }

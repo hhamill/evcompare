@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:043ae7f2d79682f104523404981fb15a040e8cda7c22e259d9051aa857f32935",
+  "hash": "sha256:3f50c6d54b19715b41b29a7a14c3155032fe0424b8efa76aa9a53278eb1767b1",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 213,
+  "count": 217,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -16237,18 +16237,18 @@
       "notes": "New sedan nameplate on Audi's PPE platform (shared with Q6 e-tron/Porsche Macan Electric), sold in the US as the A6 Sportback e-tron (fastback body). Level 2 charging is 11 kW. Cargo figure (39.9 cu ft) is with the rear seats folded."
     },
     {
-      "id": "mercedes-benz-g-class-2026-g580-eq-technology",
-      "url": "https://evcompare.org/2026/g-class/g-580-w-eq-technology/",
+      "id": "mercedes-benz-g-class-2027-g580-electric",
+      "url": "https://evcompare.org/2027/g-class/g-580-electric/",
       "catalogId": 135,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Mercedes-Benz",
       "model": "G-Class",
-      "trim": "G 580 w/EQ Technology",
-      "modelYear": 2026,
+      "trim": "G 580 Electric",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 163200,
+      "msrp": 163750,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -16260,12 +16260,12 @@
       "allWheelDriveAvailable": true,
       "battery": {
         "usableKwh": 116,
-        "warrantyYears": 10,
-        "warrantyMiles": 155000
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 239,
-        "source": "https://www.edmunds.com/car-news/2025-mercedes-benz-g-580-ev-track-range-tested.html"
+        "epaMiles": 249,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50854"
       },
       "performance": {
         "zeroTo60Sec": 4.6,
@@ -16273,13 +16273,12 @@
         "topSpeedMph": 112
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 200,
-        "level2Kw": 11,
+        "level2Kw": 9.6,
         "vehicleToLoad": null,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 185 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -16297,7 +16296,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        18
+        20
       ],
       "seats": {
         "leatherAvailable": true,
@@ -16315,9 +16314,337 @@
       "links": {
         "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/g-class/suv/g580w4e",
         "review": "https://www.edmunds.com/car-news/2025-mercedes-benz-g-580-ev-track-range-tested.html",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49687"
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50854"
       },
-      "notes": "Electric G-Wagen: four individually-controlled motors (one per wheel), retains the ladder-frame chassis, three locking differentials, and real off-road hardware (G-Turn tank-turn maneuver on loose surfaces, G-Steering reduced turning radius). Not available with a tow hitch in the US. No usable frunk — the space under the hood isn't configured as cargo, consistent with the gas G-Class. Single US configuration (no separate lower trim)."
+      "notes": "MSRP excludes destination ($1,450). The electric G-Class has four motors, one for each wheel, on a ladder frame, with a selectable low range for off-road driving. It can rotate in place on loose surfaces (G-Turn). New for 2027: 10 more miles of range, and a NACS port for fast charging in place of the 2026 car's CCS port. It also has a J1772 port for home charging and an included CCS adapter. Nappa leather, a heated steering wheel and heated front and rear seats are standard; ventilated front seats are optional. The standard tires are summer tires. Mercedes gives no US towing rating. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-glc-2027-400-4matic",
+      "url": "https://evcompare.org/2027/glc/400-4matic-electric/",
+      "catalogId": 264,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "trim": "400 4MATIC Electric",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Midsize Wagon",
+      "onSaleDate": null,
+      "msrp": 63500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 331,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.2,
+        "horsepowerHp": 483,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 330,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 20.1,
+        "maxCubicFeet": 61.4,
+        "frunkCubicFeet": 4.5
+      },
+      "towCapacityLbs": 5291,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glc/suv/glc400e4",
+        "review": "https://www.edmunds.com/mercedes-benz/glc-electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "notes": "MSRP excludes destination ($1,450). The electric GLC, with two motors and all-wheel drive. A panoramic roof, heated front seats, a 360-degree camera, adaptive cruise control and synthetic leather seats are standard. The 331-mile range is with all-season tires; EPA rates it at 350 miles on summer tires. Leather ($1,620), ventilated front seats ($500), heated rear seats and a heated steering wheel ($450) are options. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 100 kW at 400-volt stations, which include most Tesla Superchargers. Towing 5,291 lb needs the $750 trailer hitch. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
+    },
+    {
+      "id": "mercedes-benz-glc-2027-400-4matic-exclusive",
+      "url": "https://evcompare.org/2027/glc/400-4matic-electric-exclusive/",
+      "catalogId": 265,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "trim": "400 4MATIC Electric Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Midsize Wagon",
+      "onSaleDate": null,
+      "msrp": 65850,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 331,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.2,
+        "horsepowerHp": 483,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 330,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 20.1,
+        "maxCubicFeet": 61.4,
+        "frunkCubicFeet": 4.5
+      },
+      "towCapacityLbs": 5291,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glc/suv/glc400e4",
+        "review": "https://www.edmunds.com/mercedes-benz/glc-electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds a 14-inch passenger screen, a panoramic roof that dims electrically, an illuminated grille and 64-color ambient lighting to the base car. The 331-mile range is with all-season tires; EPA rates it at 350 miles on summer tires. Leather ($1,620), ventilated front seats ($500), heated rear seats and a heated steering wheel ($450) are options. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 100 kW at 400-volt stations, which include most Tesla Superchargers. Towing 5,291 lb needs the $750 trailer hitch. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
+    },
+    {
+      "id": "mercedes-benz-glc-2027-400-4matic-pinnacle",
+      "url": "https://evcompare.org/2027/glc/400-4matic-electric-pinnacle/",
+      "catalogId": 266,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "trim": "400 4MATIC Electric Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Midsize Wagon",
+      "onSaleDate": null,
+      "msrp": 67900,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 331,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.2,
+        "horsepowerHp": 483,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 330,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 20.1,
+        "maxCubicFeet": 61.4,
+        "frunkCubicFeet": 4.5
+      },
+      "towCapacityLbs": 5291,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glc/suv/glc400e4",
+        "review": "https://www.edmunds.com/mercedes-benz/glc-electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds brighter adaptive headlights, a 15-speaker Burmester sound system, animated ambient lighting and cabin air purification to the Exclusive. The 331-mile range is with all-season tires; EPA rates it at 350 miles on summer tires. Leather ($1,620), ventilated front seats ($500), heated rear seats and a heated steering wheel ($450) are options. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 100 kW at 400-volt stations, which include most Tesla Superchargers. Towing 5,291 lb needs the $750 trailer hitch. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
+    },
+    {
+      "id": "mercedes-benz-glc-2027-400-4matic-pinnacle-plus",
+      "url": "https://evcompare.org/2027/glc/400-4matic-electric-pinnacle-plus/",
+      "catalogId": 267,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "trim": "400 4MATIC Electric Pinnacle Plus",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Midsize Wagon",
+      "onSaleDate": null,
+      "msrp": 70300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 331,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.2,
+        "horsepowerHp": 483,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 330,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 20.1,
+        "maxCubicFeet": 61.4,
+        "frunkCubicFeet": 4.5
+      },
+      "towCapacityLbs": 5291,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glc/suv/glc400e4",
+        "review": "https://www.edmunds.com/mercedes-benz/glc-electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50855"
+      },
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds a 39.1-inch dashboard-wide screen, ventilated and massaging front seats, heated rear seats and a 19-speaker Burmester sound system to the Pinnacle. The 331-mile range is with all-season tires; EPA rates it at 350 miles on summer tires. Leather ($1,620) and a heated steering wheel ($450) are options. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 100 kW at 400-volt stations, which include most Tesla Superchargers. Towing 5,291 lb needs the $750 trailer hitch. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
       "id": "mercedes-benz-cla-2027-250-plus",
