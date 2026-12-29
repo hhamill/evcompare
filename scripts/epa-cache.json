@@ -986,6 +986,22 @@
     "range": 321,
     "fetchedOn": "2026-08-28"
   },
+  "50254": {
+    "year": 2026,
+    "make": "Volvo",
+    "model": "EX90",
+    "vclass": "Standard Sport Utility Vehicle 2WD",
+    "range": 276,
+    "fetchedOn": "2026-12-29"
+  },
+  "50256": {
+    "year": 2026,
+    "make": "Volvo",
+    "model": "EX90 Twin Motor",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 298,
+    "fetchedOn": "2026-12-29"
+  },
   "50257": {
     "year": 2026,
     "make": "Volvo",
@@ -1001,6 +1017,14 @@
     "vclass": "Standard Sport Utility Vehicle 4WD",
     "range": 298,
     "fetchedOn": "2026-08-28"
+  },
+  "50259": {
+    "year": 2026,
+    "make": "Volvo",
+    "model": "EX90 Twin Motor Performance (21 Inch Wheels)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 305,
+    "fetchedOn": "2026-12-29"
   },
   "50291": {
     "year": 2026,

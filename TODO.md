@@ -3179,6 +3179,18 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Volvo EX90 and EX60 (2026-12-29)
+
+- **EX90 stays a 2026.** Volvo's builder, spec page and inventory (404 cars) have no 2027s, and KBB (Dec 7) says prices aren't out
+- **All five 2026 versions**, up from two, from Volvo's builder and spec page. Ranges now match the standard wheel: 20-inch on Plus,
+  21-inch on Ultra. Before, the two were swapped
+- Also fixed: power was in metric hp (456/680, now 449/670), max cargo 74.5 was 75.4, Ultra does have leather
+- **V2L is "no" on the EX90**: the US manual has no page for it, and Volvo limits home backup to the 400-volt 2025 car. The EX60 has one
+- **EX60 prices included the $1,395 destination fee**, so all four drop by that. Volvo's site always includes it
+- **EX60 cargo** now follows Volvo's US spec page: 18.5 / 64.3 / 2.1 cu ft. Android Auto is included
+- **EX60 on-sale dates**: P10s are at dealers. Volvo's builder says P6 deliveries start in 2027
+- **Not from Volvo**: usable battery, and the Single Motor's 310 kW (EV Database); 8.5-inch clearance is from Volvo's Belgian page
+
 ## Rivian R1S and R1T (2026-12-29)
 
 - **All eight 2027 versions**, up from three 2025s: Premium, Premium Long Range, Performance and Quad of each. Prices, power,
@@ -3409,8 +3421,8 @@ newsroom page, and the newsroom refuses `curl`; both work in the browser pane.
 - [ ] RZ AWD tow rating: the sheet prints 1,500 and 3,500 lb without explanation. We show 1,500
 - [ ] Lexus Drive Connect price: not found on lexus.com or support.lexus.com. Toyota's equivalent plan is $15 a month
 - [ ] TZ: front trunk and heat pump not confirmed. lexus.com shows "Parser Error" where the 3,500 lb tow package should be
-- [ ] Past on-sale dates still showing on cars now at dealers: Jeep Recon, Volvo EX60 (4).
-  Confirm each has arrived, then clear the date
+- [ ] Past on-sale dates still showing on cars now at dealers: Jeep Recon.
+  Confirm it has arrived, then clear the date
 
 ## EPA links (2026-12-28)
 
@@ -3427,7 +3439,7 @@ return date given. Energy Star's EV finder copies the same records under the sam
   The four EX60 notes were written for us, not visitors, and are rewritten.
 - `npm run fetch-epa` and `find-epa-id` still call fueleconomy.gov, so they won't work until it is back.
 - [ ] Not on Energy Star: EV6, EV9, Leaf, Silverado EV, all GMCs, Escalade IQ and IQL, C-HR XSE, R2 Premium (EPA lists only
-  the Performance), R1S Quad Max 2025, Cyberbeast, Model Y L, Cayenne Electric, E-Transit
+  the Performance), Cyberbeast, Model Y L, Cayenne Electric, E-Transit
 
 ## GV60 and Mach-E batch (2026-12-28)
 
@@ -3669,7 +3681,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Toyota bZ Woodland** MY2026 → MY2027: done 2026-12-28, both trims (see "Toyota batch" above)
 - [ ] **VinFast VF8** MY2025 → MY2027: Eco $40,400, Plus $45,600
 - [ ] **VinFast VF9** MY2025 → MY2027: EPA lists VF 9 Plus
-- [ ] **Volvo EX90** MY2026 → MY2027: EPA lists it
+- [ ] **Volvo EX90** MY2026 → MY2027: EPA lists it (300 mi, 310 on 21s) but on 2026-12-29 Volvo had no 2027 prices and none in its
+  inventory. The Single Motor goes away for 2027. The 2026s are corrected, see "Volvo EX90 and EX60" above
 
 No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electrified GV70, Lexus ES, Rivian R2, Volvo EX60. (Tesla Model 3 and Model Y were here by mistake: both are now 2027s.)
 
@@ -3697,7 +3710,7 @@ On sale in the US, or reported as arriving at dealers:
   EPA range yet and no sign of dealer stock (checked 2026-12-29). Add it once EPA lists a range
 - [ ] **Mitsubishi Eclipse Sportback EV** (2027), Leaf-based: $37,745, 282 mi. Confirm it has reached dealers
 - [x] **Genesis GV60 Magma** (2027): done 2026-12-28 with the GV60 rebase
-- [ ] **Volvo EX40**: $56,545, 296 mi. Low priority: Volvo drops it after MY2027
+- [x] **Volvo EX40**: not adding. Volvo's US site says it is no longer available new (2026-12-29)
 
 Priced and orderable, deliveries about to start:
 
@@ -3720,6 +3733,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **283** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T). The audit now flags reuse.
+  have reused it. The next id is **286** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

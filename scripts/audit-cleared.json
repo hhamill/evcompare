@@ -66,5 +66,13 @@
   "unit-tell/mercedes-benz-glc-2027-400-4matic-pinnacle-plus/tow5291": {
     "why": "Not a converted European figure we took by mistake: mbusa.com's own GLC 400 4MATIC Electric page lists a towing capacity of 5,291 lbs with the optional trailer hitch.",
     "clearedOn": "2026-12-29"
+  },
+  "unit-tell/volvo-ex90-2026-single-motor-plus/tow3307": {
+    "why": "Not a converted European figure we took by mistake: Volvo's own US EX90 specifications page lists 3,307 lb for the Single Motor and 4,850 lb for both Twin Motors.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell-mixed/Volvo-EX90/3307+4850+4850+4850+4850": {
+    "why": "Not a converted European figure we took by mistake: Volvo's own US EX90 specifications page lists 3,307 lb for the Single Motor and 4,850 lb for both Twin Motors.",
+    "clearedOn": "2026-12-29"
   }
 }
