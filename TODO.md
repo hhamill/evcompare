@@ -3179,6 +3179,26 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Mercedes EQS batch (2026-12-28)
+
+EQS SUV and EQS Sedan rebased to MY2027 and split by trim: SUV 2 trims to 6 (400 and 550 4MATIC), Sedan 2 to 9 (450+, 500
+4MATIC, 580 4MATIC), each standard, Exclusive and Pinnacle. The SUV 580 4MATIC became the 550 4MATIC, same 536 hp, and keeps
+its id. The rear-drive SUV 450+ is retired. Sources are mbusa.com's model and configurator pages, media.mbusa.com, and
+Edmunds' trim pages for what Pinnacle adds (mbusa.com's Pinnacle tab doesn't open for us).
+
+- **Sedan powertrain** is all new: 122 kWh usable, 800 V, 350 kW, NACS port. 400-volt stations give up to 175 kW.
+- **Sedan hands-free** is now no. We listed Drive Pilot; it isn't in the 2027 equipment list, and mbusa.com calls all current
+  driver assistance Level 2.
+- **SUV cargo** is 23 cu ft behind the second row on mbusa.com, not 31.
+- **Heated steering wheel** is optional on every SUV and on the base Sedan; the Sedan's Exclusive and Pinnacle include it.
+- **NACS adapter** is standard on the SUV, so its cost is $0.
+- **Sedan 450+ range** (467) is Mercedes's stated EPA figure. Energy Star lists the 500 and 580 but no 2027 450+.
+- [ ] Hands-Free Highway Assist (up to 85 mph) reaches eligible US cars in spring 2027. Mercedes names the CLA Electric, GLC
+  Electric and S-Class for the California early-access program, and lists the EQS Sedan as MB.DRIVE capable. Recheck then:
+  https://media.mbusa.com/news/mercedes-benz-to-bring-hands-free-highway-driving-and-point-to-point-driving-assistance-to-the-us
+- [ ] EQS Sedan 450+: add the EPA link once it is listed
+- [ ] EQS Sedan ground clearance (4.8 in) is carried over from the 2025; no 2027 source found
+
 ## Mercedes CLA and EQE SUV batch (2026-12-28)
 
 Both rebased to MY2027 and split by the trims Mercedes sells: CLA 2 trims to 6, EQE SUV 2 to 4. The EQE SUV 500 4MATIC
@@ -3198,7 +3218,7 @@ read from Energy Star. mbusa.com serves our browser a text-only copy whose pop-u
 - **EQE 320+ battery** is 96 kWh; the 320 4MATIC's is 90.5.
 - [ ] CLA ground clearance and folded-seat cargo space: Mercedes and Edmunds don't publish them
 - [ ] EQE SUV ground clearance (6.5 in) is carried over from the 2025; no 2027 source found
-- [ ] CLA MB.DRIVE ASSIST PRO is announced but not in the configurator. When it is, check whether it is hands-free
+- [ ] Hands-free on the CLA and EQS Sedan: see "Mercedes EQS batch"
 
 ## MINI batch (2026-12-28)
 
@@ -3505,8 +3525,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **MINI Countryman Electric** MY2025 → MY2027: done 2026-12-28, both trims (see "MINI batch" above)
 - [x] **Mercedes-Benz CLA** MY2026 → MY2027: done 2026-12-28, all 6 trims (see "Mercedes CLA and EQE SUV batch" above)
 - [x] **Mercedes-Benz EQE SUV** MY2025 → MY2027: done 2026-12-28, all 4 trims; 500 4MATIC retired (see "Mercedes CLA and EQE SUV batch" above)
-- [ ] **Mercedes-Benz EQS SUV** MY2025 → MY2027: from $89,950; EPA lists 400 and 550 4MATIC, not our 450+/580
-- [ ] **Mercedes-Benz EQS Sedan** MY2025 → MY2027: 450+ $101,450, 580 $123,900; new 800V platform, so re-source everything
+- [x] **Mercedes-Benz EQS SUV** MY2025 → MY2027: done 2026-12-28, all 6 trims; 450+ retired (see "Mercedes EQS batch" above)
+- [x] **Mercedes-Benz EQS Sedan** MY2025 → MY2027: done 2026-12-28, all 9 trims (see "Mercedes EQS batch" above)
 - [x] **Nissan Leaf** MY2026 → MY2027: done 2026-12-28, SV+ and Platinum+; S+ retired (see "Leaf batch" above)
 - [ ] **Porsche Cayenne Electric** MY2026 → MY2027: S $126,300, Turbo $163,000; deliveries Q1 2027
 - [ ] **Porsche Macan Electric** MY2025 → MY2027: base $80,300, 4 $84,000 (dealer listing, verify)
@@ -3568,6 +3588,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **252** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV). The audit now flags reuse.
+  have reused it. The next id is **264** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

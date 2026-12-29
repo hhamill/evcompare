@@ -1378,6 +1378,22 @@
     "range": 302,
     "fetchedOn": "2026-12-28"
   },
+  "50662": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "EQS 400 4matic (SUV)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 312,
+    "fetchedOn": "2026-12-28"
+  },
+  "50663": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "EQS 550 4matic (SUV)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 317,
+    "fetchedOn": "2026-12-28"
+  },
   "50689": {
     "year": 2027,
     "make": "Subaru",
@@ -1496,6 +1512,22 @@
     "model": "EQE 320 4matic (SUV)",
     "vclass": "Midsize Station Wagons",
     "range": 253,
+    "fetchedOn": "2026-12-28"
+  },
+  "50852": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "EQS 500 4matic",
+    "vclass": "Large Cars",
+    "range": 443,
+    "fetchedOn": "2026-12-28"
+  },
+  "50853": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "EQS 580 4matic",
+    "vclass": "Large Cars",
+    "range": 434,
     "fetchedOn": "2026-12-28"
   },
   "50863": {

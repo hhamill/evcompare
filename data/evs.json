@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:aceac624865365188c07362900f8db3f2f8843941e7a9e016ee7382062fff922",
+  "hash": "sha256:043ae7f2d79682f104523404981fb15a040e8cda7c22e259d9051aa857f32935",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 202,
+  "count": 213,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -11039,18 +11039,18 @@
       "notes": "MSRP excludes destination. Adds adaptive cruise control, lane centering, upgraded headlights, a power charging door and augmented-reality navigation to the base 320+. Heated front seats and a panoramic roof are standard. Leather ($1,620), ventilated front seats ($450), a heated steering wheel ($250) and heated rear seats are options. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Mercedes doesn't rate this version for towing."
     },
     {
-      "id": "mercedes-benz-eqs-suv-2025-580-4matic",
-      "url": "https://evcompare.org/2025/eqs-suv/580-4matic/",
+      "id": "mercedes-benz-eqs-suv-2027-550-4matic",
+      "url": "https://evcompare.org/2027/eqs-suv/550-4matic/",
       "catalogId": 81,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
-      "trim": "580 4MATIC",
-      "modelYear": 2025,
+      "trim": "550 4MATIC",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 128200,
+      "msrp": 112450,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -11067,10 +11067,10 @@
       },
       "range": {
         "epaMiles": 317,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48396"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
       },
       "performance": {
-        "zeroTo60Sec": 4.4,
+        "zeroTo60Sec": 4.6,
         "horsepowerHp": 536,
         "topSpeedMph": 130
       },
@@ -11081,7 +11081,7 @@
         "level2Kw": 9.6,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 185 }
+        "nacsAdapter": { "available": true, "costUsd": 0 }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -11099,42 +11099,41 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        21,
-        22
+        21
       ],
       "seats": {
         "leatherAvailable": true,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": true,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 31,
-        "maxCubicFeet": 74.2,
-        "frunkCubicFeet": null
+        "rearCubicFeet": 23,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 3500,
       "groundClearanceIn": 7.3,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/class/eqs/suv",
-        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/2025/eqs-580-4matic/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48396"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/suv/eqs550x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
       },
-      "notes": "Top dual-motor AWD, 3-row SUV trim. Optional 3rd-row seat brings capacity to 7 (base is 5-seat/2-row)."
+      "notes": "MSRP excludes destination ($1,450). The more powerful EQS SUV. Adds Nappa leather, massaging front seats and AMG styling to the 400. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
     },
     {
-      "id": "mercedes-benz-eqs-suv-2025-450-plus",
-      "url": "https://evcompare.org/2025/eqs-suv/450/",
-      "catalogId": 82,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "mercedes-benz-eqs-suv-2027-550-4matic-exclusive",
+      "url": "https://evcompare.org/2027/eqs-suv/550-4matic-exclusive/",
+      "catalogId": 255,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
-      "trim": "450+",
-      "modelYear": 2025,
+      "trim": "550 4MATIC Exclusive",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 106400,
+      "msrp": 114100,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -11142,7 +11141,7 @@
       "seatingRows": 3,
       "maxPassengers": 7,
       "builtInBoosterSeats": false,
-      "drivetrain": "RWD",
+      "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
         "usableKwh": 118,
@@ -11150,11 +11149,177 @@
         "warrantyMiles": 155000
       },
       "range": {
-        "epaMiles": 323,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48392"
+        "epaMiles": 317,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
       },
       "performance": {
-        "zeroTo60Sec": 6.5,
+        "zeroTo60Sec": 4.6,
+        "horsepowerHp": 536,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 200,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 0 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 23,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7.3,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/suv/eqs550x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds cabin air purification, a fragrance system and animated ambient lighting to the base car. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-suv-2027-550-4matic-pinnacle",
+      "url": "https://evcompare.org/2027/eqs-suv/550-4matic-pinnacle/",
+      "catalogId": 256,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "trim": "550 4MATIC Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 118350,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 118,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 317,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.6,
+        "horsepowerHp": 536,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 200,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 0 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 23,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7.3,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/suv/eqs550x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
+      },
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds massaging, ventilated second-row seats with neck heating, and a second-row tablet, to the Exclusive. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-suv-2027-400-4matic",
+      "url": "https://evcompare.org/2027/eqs-suv/400-4matic/",
+      "catalogId": 252,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "trim": "400 4MATIC",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 89950,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 118,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 312,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.9,
         "horsepowerHp": 355,
         "topSpeedMph": 130
       },
@@ -11165,7 +11330,7 @@
         "level2Kw": 9.6,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 185 }
+        "nacsAdapter": { "available": true, "costUsd": 0 }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -11183,38 +11348,285 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
         21
       ],
       "seats": {
         "leatherAvailable": true,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": true,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 31,
-        "maxCubicFeet": 74.2,
-        "frunkCubicFeet": null
+        "rearCubicFeet": 23,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 3500,
       "groundClearanceIn": 7.3,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/class/eqs/suv",
-        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/2025/eqs-450plus/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48392"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/suv/eqs400x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
       },
-      "notes": "3-row SUV; optional 3rd-row seat brings capacity to 7 (base is 5-seat/2-row), though the 3rd row is snug — best suited to children or short trips. 450+ is single-motor RWD; AWD is available on 450 4MATIC/580 4MATIC. 4MATIC versions are rated to tow up to 3,500 lb."
+      "notes": "MSRP excludes destination ($1,450). The entry EQS SUV, with two motors and all-wheel drive. Leather, heated and ventilated front seats, heated second-row seats and a panoramic roof are standard. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
     },
     {
-      "id": "mercedes-benz-eqs-sedan-2025-450-plus",
-      "url": "https://evcompare.org/2025/eqs-sedan/450/",
+      "id": "mercedes-benz-eqs-suv-2027-400-4matic-exclusive",
+      "url": "https://evcompare.org/2027/eqs-suv/400-4matic-exclusive/",
+      "catalogId": 253,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "trim": "400 4MATIC Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 92950,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 118,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 312,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.9,
+        "horsepowerHp": 355,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 200,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 0 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 23,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7.3,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/suv/eqs400x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds massaging front seats, cabin air purification, a fragrance system and animated ambient lighting to the base car. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-suv-2027-400-4matic-pinnacle",
+      "url": "https://evcompare.org/2027/eqs-suv/400-4matic-pinnacle/",
+      "catalogId": 254,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "trim": "400 4MATIC Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 97200,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 118,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 312,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.9,
+        "horsepowerHp": 355,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 200,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 0 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 23,
+        "maxCubicFeet": 74,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7.3,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/suv/eqs400x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
+      },
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds massaging, ventilated second-row seats with neck heating, and a second-row tablet, to the Exclusive. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-450-plus",
+      "url": "https://evcompare.org/2027/eqs-sedan/450/",
       "catalogId": 83,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "EQS Sedan",
       "trim": "450+",
-      "modelYear": 2025,
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 101450,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 122,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 467,
+        "source": "https://media.mbusa.com/news/2027-mercedes-benz-usa-model-line-updates"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.7,
+        "horsepowerHp": 402,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22,
+        "maxCubicFeet": 63,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.8,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs450v",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,450). The longest-range EQS, with rear-wheel drive. Leather, heated and ventilated front seats, heated rear seats and a panoramic roof are standard. The 467-mile range is the EPA figure Mercedes gives; we couldn't find the EPA listing itself. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. A heated steering wheel is optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-450-plus-exclusive",
+      "url": "https://evcompare.org/2027/eqs-sedan/450-exclusive/",
+      "catalogId": 257,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS Sedan",
+      "trim": "450+ Exclusive",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
@@ -11229,27 +11641,26 @@
       "drivetrain": "RWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 118,
+        "usableKwh": 122,
         "warrantyYears": 10,
         "warrantyMiles": 155000
       },
       "range": {
-        "epaMiles": 390,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48388"
+        "epaMiles": 467,
+        "source": "https://media.mbusa.com/news/2027-mercedes-benz-usa-model-line-updates"
       },
       "performance": {
-        "zeroTo60Sec": 6.5,
-        "horsepowerHp": 355,
+        "zeroTo60Sec": 5.7,
+        "horsepowerHp": 402,
         "topSpeedMph": 130
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 200,
+        "maxDcKw": 350,
         "level2Kw": 9.6,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 185 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -11258,8 +11669,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Drive Pilot",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -11267,8 +11678,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": true,
@@ -11284,25 +11694,25 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": 4.8,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/class/eqs/sedan",
-        "review": "https://www.cars.com/research/mercedes_benz-eqs_450-2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48388"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs450v",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": null
       },
-      "notes": "Flagship electric sedan; liftback trunk design (22 cu ft with seats up, 63 cu ft with rear seats folded), no frunk. Mercedes offers a conditional SAE Level 3 'Drive Pilot' hands-off highway assist as a paid subscription on select EQS Sedan models, but only on limited freeways in California and Nevada under specific conditions — not a nationwide, always-available self-driving feature."
+      "notes": "MSRP excludes destination ($1,450). Adds massaging front seats, a heated steering wheel, a head-up display and four-zone climate control to the base car. The 467-mile range is the EPA figure Mercedes gives; we couldn't find the EPA listing itself. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
     },
     {
-      "id": "mercedes-benz-eqs-sedan-2025-580-4matic",
-      "url": "https://evcompare.org/2025/eqs-sedan/580-4matic/",
-      "catalogId": 84,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "mercedes-benz-eqs-sedan-2027-450-plus-pinnacle",
+      "url": "https://evcompare.org/2027/eqs-sedan/450-pinnacle/",
+      "catalogId": 258,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "EQS Sedan",
-      "trim": "580 4MATIC",
-      "modelYear": 2025,
+      "trim": "450+ Pinnacle",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
-      "msrp": 127350,
+      "msrp": 107150,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -11310,30 +11720,29 @@
       "seatingRows": 2,
       "maxPassengers": 5,
       "builtInBoosterSeats": false,
-      "drivetrain": "AWD",
+      "drivetrain": "RWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 118,
+        "usableKwh": 122,
         "warrantyYears": 10,
         "warrantyMiles": 155000
       },
       "range": {
-        "epaMiles": 371,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48389"
+        "epaMiles": 467,
+        "source": "https://media.mbusa.com/news/2027-mercedes-benz-usa-model-line-updates"
       },
       "performance": {
-        "zeroTo60Sec": 4.1,
-        "horsepowerHp": 536,
+        "zeroTo60Sec": 5.7,
+        "horsepowerHp": 402,
         "topSpeedMph": 130
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 200,
+        "maxDcKw": 350,
         "level2Kw": 9.6,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 185 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -11342,8 +11751,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": true,
-          "name": "Drive Pilot",
+          "available": false,
+          "name": null,
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -11351,8 +11760,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        21,
-        22
+        20
       ],
       "seats": {
         "leatherAvailable": true,
@@ -11363,16 +11771,508 @@
       "cargo": {
         "rearCubicFeet": 22,
         "maxCubicFeet": 63,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 0,
       "groundClearanceIn": 4.8,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/class/eqs/sedan",
-        "review": "https://www.cars.com/research/mercedes_benz-eqs_580-2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48389"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs450v",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": null
       },
-      "notes": "Top dual-motor AWD sedan trim. The same conditional Level 3 'Drive Pilot' hands-off highway assist applies as the 450+ — a CA/NV highway-only paid subscription, not a broad self-driving product."
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds ventilated rear seats, a fragrance system and quieter, heat-reducing glass to the Exclusive. The 467-mile range is the EPA figure Mercedes gives; we couldn't find the EPA listing itself. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-500-4matic",
+      "url": "https://evcompare.org/2027/eqs-sedan/500-4matic/",
+      "catalogId": 259,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS Sedan",
+      "trim": "500 4MATIC",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 104450,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 122,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 443,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50852"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 469,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22,
+        "maxCubicFeet": 63,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.8,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs500v4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50852"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds a second motor and all-wheel drive to the EQS 450+. Leather, heated and ventilated front seats, heated rear seats and a panoramic roof are standard. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. A heated steering wheel is optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-500-4matic-exclusive",
+      "url": "https://evcompare.org/2027/eqs-sedan/500-4matic-exclusive/",
+      "catalogId": 260,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS Sedan",
+      "trim": "500 4MATIC Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 107400,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 122,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 443,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50852"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 469,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22,
+        "maxCubicFeet": 63,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.8,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs500v4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50852"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds massaging front seats, a heated steering wheel, a head-up display and four-zone climate control to the base car. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-500-4matic-pinnacle",
+      "url": "https://evcompare.org/2027/eqs-sedan/500-4matic-pinnacle/",
+      "catalogId": 261,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS Sedan",
+      "trim": "500 4MATIC Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 110150,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 122,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 443,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50852"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 469,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22,
+        "maxCubicFeet": 63,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.8,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs500v4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50852"
+      },
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds ventilated rear seats, a fragrance system and quieter, heat-reducing glass to the Exclusive. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-580-4matic",
+      "url": "https://evcompare.org/2027/eqs-sedan/580-4matic/",
+      "catalogId": 84,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS Sedan",
+      "trim": "580 4MATIC",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 123900,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 122,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 434,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50853"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.9,
+        "horsepowerHp": 576,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22,
+        "maxCubicFeet": 63,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.8,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs580v4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50853"
+      },
+      "notes": "MSRP excludes destination ($1,450). The most powerful EQS, with all-wheel drive and sharper rear-wheel steering. Leather, heated and ventilated front seats, heated rear seats and a panoramic roof are standard. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. A heated steering wheel is optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-580-4matic-exclusive",
+      "url": "https://evcompare.org/2027/eqs-sedan/580-4matic-exclusive/",
+      "catalogId": 262,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS Sedan",
+      "trim": "580 4MATIC Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 126850,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 122,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 434,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50853"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.9,
+        "horsepowerHp": 576,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22,
+        "maxCubicFeet": 63,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.8,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs580v4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50853"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds massaging front seats, a heated steering wheel, a head-up display and four-zone climate control to the base car. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-eqs-sedan-2027-580-4matic-pinnacle",
+      "url": "https://evcompare.org/2027/eqs-sedan/580-4matic-pinnacle/",
+      "catalogId": 263,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQS Sedan",
+      "trim": "580 4MATIC Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 129600,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 122,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 434,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50853"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.9,
+        "horsepowerHp": 576,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 350,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22,
+        "maxCubicFeet": 63,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 4.8,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqs/sedan/eqs580v4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50853"
+      },
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds ventilated rear seats, a fragrance system and quieter, heat-reducing glass to the Exclusive. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
     },
     {
       "id": "nissan-leaf-2027-sv-plus-fwd",
@@ -15499,7 +16399,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
       },
-      "notes": "MSRP excludes destination ($1,450). The entry electric CLA, with rear-wheel drive and the longest range. A panoramic glass roof and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+      "notes": "MSRP excludes destination ($1,450). The entry electric CLA, with rear-wheel drive and the longest range. A panoramic glass roof and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
       "id": "mercedes-benz-cla-2027-250-plus-exclusive",
@@ -15581,7 +16481,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
       },
-      "notes": "MSRP excludes destination ($1,450). Adds flush power door handles, keyless entry and start, wireless phone charging, automated parking, dual-zone climate control and 64-color ambient lighting to the base car. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+      "notes": "MSRP excludes destination ($1,450). Adds flush power door handles, keyless entry and start, wireless phone charging, automated parking, dual-zone climate control and 64-color ambient lighting to the base car. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
       "id": "mercedes-benz-cla-2027-250-plus-pinnacle",
@@ -15663,7 +16563,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
       },
-      "notes": "MSRP excludes destination ($1,450). The top CLA trim. Adds a passenger display, a head-up display, brighter adaptive headlights, a 360-degree parking camera and a power-closing trunk to the Exclusive. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+      "notes": "MSRP excludes destination ($1,450). The top CLA trim. Adds a passenger display, a head-up display, brighter adaptive headlights, a 360-degree parking camera and a power-closing trunk to the Exclusive. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
       "id": "mercedes-benz-cla-2027-350-4matic",
@@ -15745,7 +16645,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
       },
-      "notes": "MSRP excludes destination ($1,450). Adds a second motor and all-wheel drive to the CLA 250+. A panoramic glass roof and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+      "notes": "MSRP excludes destination ($1,450). Adds a second motor and all-wheel drive to the CLA 250+. A panoramic glass roof and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
       "id": "mercedes-benz-cla-2027-350-4matic-exclusive",
@@ -15827,7 +16727,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
       },
-      "notes": "MSRP excludes destination ($1,450). Adds flush power door handles, keyless entry and start, wireless phone charging, automated parking, dual-zone climate control and 64-color ambient lighting to the base car. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+      "notes": "MSRP excludes destination ($1,450). Adds flush power door handles, keyless entry and start, wireless phone charging, automated parking, dual-zone climate control and 64-color ambient lighting to the base car. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
       "id": "mercedes-benz-cla-2027-350-4matic-pinnacle",
@@ -15909,7 +16809,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
       },
-      "notes": "MSRP excludes destination ($1,450). The top CLA trim. Adds a passenger display, a head-up display, brighter adaptive headlights, a 360-degree parking camera and a power-closing trunk to the Exclusive. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+      "notes": "MSRP excludes destination ($1,450). The top CLA trim. Adds a passenger display, a head-up display, brighter adaptive headlights, a 360-degree parking camera and a power-closing trunk to the Exclusive. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
       "id": "porsche-cayenne-electric-2026-base",
