@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:21becede7dd8ae7863e2d2941315d14e2474f6bf7c4e0e64217cd0381f221c54",
+  "hash": "sha256:4eab195e0904b5bd93a20abf4990cedc6636a01714dc0d11e7d6e3b3a45df761",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 223,
+  "count": 225,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -14601,14 +14601,14 @@
       "notes": "Battery capacity is a third-party estimate — Tesla doesn't officially publish it. Horsepower figures for Model 3 Performance vary by source (460-510 hp cited)."
     },
     {
-      "id": "tesla-model-y-2026-standard-rwd",
-      "url": "https://evcompare.org/2026/model-y/standard-rwd/",
+      "id": "tesla-model-y-2027-rwd",
+      "url": "https://evcompare.org/2027/model-y/rwd/",
       "catalogId": 111,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Tesla",
       "model": "Model Y",
-      "trim": "Standard RWD",
-      "modelYear": 2026,
+      "trim": "RWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -14623,25 +14623,25 @@
       "drivetrain": "RWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 60,
+        "usableKwh": null,
         "warrantyYears": 8,
-        "warrantyMiles": 120000
+        "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 321,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50040"
+        "epaMiles": 348,
+        "source": "https://www.tesla.com/modely/design"
       },
       "performance": {
         "zeroTo60Sec": 6.8,
-        "horsepowerHp": 295,
+        "horsepowerHp": 300,
         "topSpeedMph": 125
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 170,
+        "maxDcKw": 225,
         "level2Kw": 11.5,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -14660,42 +14660,123 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        18,
-        19
+        18
       ],
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": false,
         "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 29.5,
+        "maxCubicFeet": 70.8,
+        "frunkCubicFeet": 4.0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 6.4,
+      "links": {
+        "manufacturerSpec": "https://www.tesla.com/modely/design",
+        "review": "https://www.edmunds.com/tesla/model-y/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes Tesla's destination and order fees. The base Model Y. Range rose from 321 miles to 348 in 2026, and Tesla hasn't said how. The range is Tesla's EPA figure on the standard 18-inch wheels; EPA hasn't listed the 2027 version itself yet. Battery size is left blank because Tesla doesn't publish it and press estimates run from 62 to about 70 kWh. Horsepower and peak charging speed are from press reports. The rear seats aren't heated, and the all-wheel-drive version of this trim has been dropped. Powering devices needs Tesla's $80 Outlet Adapter. Towing needs the $1,000 tow hitch. Full Self-Driving (Supervised) needs constant driver attention."
+    },
+    {
+      "id": "tesla-model-y-2027-premium-rwd",
+      "url": "https://evcompare.org/2027/model-y/premium-rwd/",
+      "catalogId": 274,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Tesla",
+      "model": "Model Y",
+      "trim": "Premium RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 45990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 82,
+        "warrantyYears": 8,
+        "warrantyMiles": 120000
+      },
+      "range": {
+        "epaMiles": 355,
+        "source": "https://www.tesla.com/modely/design"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.4,
+        "horsepowerHp": 326,
+        "topSpeedMph": 125
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 250,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Full Self-Driving (Supervised)",
+          "subscriptionUsdPerMonth": 99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 34.4,
-        "maxCubicFeet": 68,
+        "rearCubicFeet": 29.0,
+        "maxCubicFeet": 71.4,
         "frunkCubicFeet": 4.1
       },
       "towCapacityLbs": 3500,
       "groundClearanceIn": 6.6,
       "links": {
         "manufacturerSpec": "https://www.tesla.com/modely/design",
-        "review": "https://www.edmunds.com/tesla/model-y/2026/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50040"
+        "review": "https://www.edmunds.com/tesla/model-y/2027/",
+        "epaWindowSticker": null
       },
-      "notes": "This is the 18-inch-wheel EPA rating (321 mi); a 19-inch-wheel variant is rated slightly lower. Battery capacity is a third-party estimate — Tesla doesn't officially publish it."
+      "notes": "MSRP excludes Tesla's destination and order fees. The longest-range Model Y. The range is Tesla's EPA figure on the standard 19-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower and battery size are from press reports; Tesla doesn't publish either. Powering devices needs Tesla's $80 Outlet Adapter. Towing needs the $1,000 tow hitch. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
-      "id": "tesla-model-y-2026-premium-awd",
-      "url": "https://evcompare.org/2026/model-y/premium-awd/",
+      "id": "tesla-model-y-2027-premium-awd",
+      "url": "https://evcompare.org/2027/model-y/premium-awd/",
       "catalogId": 112,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Tesla",
       "model": "Model Y",
       "trim": "Premium AWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 48990,
+      "msrp": 49990,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -14706,17 +14787,17 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 78.4,
+        "usableKwh": 82,
         "warrantyYears": 8,
         "warrantyMiles": 120000
       },
       "range": {
         "epaMiles": 327,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49744"
+        "source": "https://www.tesla.com/modely/design"
       },
       "performance": {
-        "zeroTo60Sec": 4.6,
-        "horsepowerHp": 346,
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": null,
         "topSpeedMph": 125
       },
       "charging": {
@@ -14724,7 +14805,7 @@
         "superchargerAccess": true,
         "maxDcKw": 250,
         "level2Kw": 11.5,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -14743,8 +14824,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20
+        19
       ],
       "seats": {
         "leatherAvailable": false,
@@ -14753,18 +14833,100 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 34.4,
-        "maxCubicFeet": 68,
+        "rearCubicFeet": 29.0,
+        "maxCubicFeet": 71.4,
         "frunkCubicFeet": 4.1
       },
       "towCapacityLbs": 3500,
       "groundClearanceIn": 6.6,
       "links": {
         "manufacturerSpec": "https://www.tesla.com/modely/design",
-        "review": "https://www.caranddriver.com/tesla/model-y",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49744"
+        "review": "https://www.edmunds.com/tesla/model-y/2027/",
+        "epaWindowSticker": null
       },
-      "notes": "Tesla renamed this trim tier mid-2026 — Long Range Standard/AWD became Premium RWD/Premium AWD (a label change, not a spec change). Battery capacity is a third-party estimate — Tesla doesn't officially publish pack capacity."
+      "notes": "MSRP excludes Tesla's destination and order fees. The only Model Y with an optional seven-seat layout, which cuts the cargo space listed here. The range is Tesla's EPA figure on the standard 19-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower is left blank: it reportedly rose for 2027, but Tesla doesn't publish it and we found no current figure. Battery size is from press reports. Powering devices needs Tesla's $80 Outlet Adapter. Towing needs the $1,000 tow hitch. Full Self-Driving (Supervised) needs constant driver attention."
+    },
+    {
+      "id": "tesla-model-y-2027-performance-awd",
+      "url": "https://evcompare.org/2027/model-y/performance-awd/",
+      "catalogId": 275,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Tesla",
+      "model": "Model Y",
+      "trim": "Performance AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 57990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 82,
+        "warrantyYears": 8,
+        "warrantyMiles": 120000
+      },
+      "range": {
+        "epaMiles": 306,
+        "source": "https://www.tesla.com/modely/design"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.3,
+        "horsepowerHp": 510,
+        "topSpeedMph": 155
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 250,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Full Self-Driving (Supervised)",
+          "subscriptionUsdPerMonth": 99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 29.0,
+        "maxCubicFeet": 71.4,
+        "frunkCubicFeet": 4.1
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 6.0,
+      "links": {
+        "manufacturerSpec": "https://www.tesla.com/modely/design",
+        "review": "https://www.edmunds.com/tesla/model-y/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes Tesla's destination and order fees. The quickest Model Y, with adaptive suspension, ventilated sport seats and a tow hitch as standard. The range is Tesla's EPA figure on the standard 21-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower and battery size are from press reports; Tesla doesn't publish either. Powering devices needs Tesla's $80 Outlet Adapter. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
       "id": "toyota-bz-2027-xle-fwd",
