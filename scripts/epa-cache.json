@@ -855,6 +855,14 @@
     "range": 321,
     "fetchedOn": "2026-08-28"
   },
+  "50185": {
+    "year": 2026,
+    "make": "Audi",
+    "model": "S e-tron GT (20 inch wheels)",
+    "vclass": "Compact Cars",
+    "range": 300,
+    "fetchedOn": "2026-12-29"
+  },
   "50187": {
     "year": 2026,
     "make": "BMW",
@@ -1106,6 +1114,22 @@
     "range": 216,
     "fetchedOn": "2026-12-28"
   },
+  "50376": {
+    "year": 2027,
+    "make": "Audi",
+    "model": "Q6 e-tron quattro (19 inch Tires)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 325,
+    "fetchedOn": "2026-12-29"
+  },
+  "50380": {
+    "year": 2027,
+    "make": "Audi",
+    "model": "SQ6 e-tron (20 inch Tires)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 285,
+    "fetchedOn": "2026-12-29"
+  },
   "50384": {
     "year": 2027,
     "make": "BMW",
@@ -1161,6 +1185,14 @@
     "vclass": "Standard Pickup Trucks 4WD",
     "range": 325,
     "fetchedOn": "2026-08-28"
+  },
+  "50600": {
+    "year": 2027,
+    "make": "Audi",
+    "model": "RS e-tron GT Performance",
+    "vclass": "Compact Cars",
+    "range": 278,
+    "fetchedOn": "2026-12-29"
   },
   "50603": {
     "year": 2027,

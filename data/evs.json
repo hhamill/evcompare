@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:fcc70c445c5b134a15d7f3021247b00f3057b8de462cda494a2b0986b263412d",
+  "hash": "sha256:46d7cc1aa89bd37246a306d46834d5a23a3e081eba6f15fad1587a20d5c170e7",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,21 +7,21 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 235,
+  "count": 239,
   "models": [
     {
-      "id": "audi-q6-e-tron-2025-premium-quattro",
-      "url": "https://evcompare.org/2025/q6-e-tron/premium-quattro/",
+      "id": "audi-q6-e-tron-2027-premium-quattro",
+      "url": "https://evcompare.org/2027/q6-e-tron/premium-quattro/",
       "catalogId": 5,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Audi",
       "model": "Q6 e-tron",
       "trim": "Premium quattro",
-      "modelYear": 2025,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 65800,
+      "msrp": 64500,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -32,13 +32,14 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 100,
+        "usableKwh": 94.4,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 307,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48297"
+        "epaMiles": 325,
+        "wheelSizeIn": 19,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50376"
       },
       "performance": {
         "zeroTo60Sec": 4.9,
@@ -52,7 +53,10 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -71,8 +75,7 @@
       },
       "wheelSizesIn": [
         19,
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": true,
@@ -85,28 +88,28 @@
         "maxCubicFeet": 60.2,
         "frunkCubicFeet": 2.3
       },
-      "towCapacityLbs": 4000,
+      "towCapacityLbs": 4400,
       "groundClearanceIn": 7.2,
       "links": {
-        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/q6-e-tron/2025/overview/",
-        "review": "https://cars.usnews.com/cars-trucks/audi/q6-e-tron",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48297"
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/q6-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/q6-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50376"
       },
-      "notes": "First Audi EV on the PPE platform, shared with the Porsche Macan Electric. Battery is marketed as a 100 kWh pack; usable capacity is closer to ~95 kWh. The no-cost Ultra package adds a heated steering wheel and heated rear seats on some configurations. 456 hp is the launch-control peak (422 hp continuous)."
+      "notes": "MSRP excludes destination ($1,395). The entry Q6 e-tron. All-wheel drive is standard for 2027. The range is on the standard 19-inch wheels; optional 20-inch wheels cut it to 301 miles. The $1,150 Convenience package adds a heated steering wheel, heated rear seats and a 360-degree camera. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
-      "id": "audi-sq6-e-tron-2025-premium-quattro",
-      "url": "https://evcompare.org/2025/sq6-e-tron/premium-quattro/",
-      "catalogId": 7,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "audi-q6-e-tron-2027-premium-plus-quattro",
+      "url": "https://evcompare.org/2027/q6-e-tron/premium-plus-quattro/",
+      "catalogId": 286,
+      "lastVerifiedDate": "2026-12-29",
       "make": "Audi",
-      "model": "SQ6 e-tron",
-      "trim": "Premium quattro",
-      "modelYear": 2025,
+      "model": "Q6 e-tron",
+      "trim": "Premium Plus quattro",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 72900,
+      "msrp": 69500,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -117,13 +120,190 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 100,
+        "usableKwh": 94.4,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 275,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48303"
+        "epaMiles": 325,
+        "wheelSizeIn": 19,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50376"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 456,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 30.2,
+        "maxCubicFeet": 60.2,
+        "frunkCubicFeet": 2.3
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": 7.2,
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/q6-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/q6-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50376"
+      },
+      "notes": "MSRP excludes destination ($1,395). Adds hands-free highway driving, Bang & Olufsen audio, a panoramic sunroof and a 360-degree camera. The range is on the standard 19-inch wheels; optional 20-inch wheels cut it to 301 miles. Ventilated front seats come in the $1,300 Warm weather package. Hands-free highway driving comes with a 3-year trial; we couldn't find what Audi charges after that. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-q6-e-tron-2027-prestige-quattro",
+      "url": "https://evcompare.org/2027/q6-e-tron/prestige-quattro/",
+      "catalogId": 287,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "Q6 e-tron",
+      "trim": "Prestige quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 73700,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 325,
+        "wheelSizeIn": 19,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50376"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 456,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 30.2,
+        "maxCubicFeet": 60.2,
+        "frunkCubicFeet": 2.3
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/q6-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/q6-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50376"
+      },
+      "notes": "MSRP excludes destination ($1,395). The top Q6 e-tron, adding air suspension, a passenger screen and a head-up display. The range is on the standard 19-inch wheels; optional 20-inch wheels cut it to 301 miles. Ventilated front seats come in the $1,300 Warm weather package. Ground clearance varies with the air suspension. Hands-free highway driving comes with a 3-year trial; we couldn't find what Audi charges after that. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-sq6-e-tron-2027-premium-plus-quattro",
+      "url": "https://evcompare.org/2027/sq6-e-tron/premium-plus-quattro/",
+      "catalogId": 7,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "SQ6 e-tron",
+      "trim": "Premium Plus quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 73200,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 285,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50380"
       },
       "performance": {
         "zeroTo60Sec": 4.1,
@@ -137,7 +317,274 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 30.2,
+        "maxCubicFeet": 60.2,
+        "frunkCubicFeet": 2.3
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/sq6-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/sq6-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50380"
+      },
+      "notes": "MSRP excludes destination ($1,395). The faster, sportier Q6 e-tron, with air suspension as standard. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 264 miles. Front seats have massage; the $200 Warm weather package swaps that for ventilation. Ground clearance varies with the air suspension. Hands-free highway driving comes with a 3-year trial; we couldn't find what Audi charges after that. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-sq6-e-tron-2027-prestige-quattro",
+      "url": "https://evcompare.org/2027/sq6-e-tron/prestige-quattro/",
+      "catalogId": 288,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "SQ6 e-tron",
+      "trim": "Prestige quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 76600,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 285,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50380"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.1,
+        "horsepowerHp": 509,
+        "topSpeedMph": 143
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 30.2,
+        "maxCubicFeet": 60.2,
+        "frunkCubicFeet": 2.3
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/sq6-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/sq6-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50380"
+      },
+      "notes": "MSRP excludes destination ($1,395). Adds a passenger screen, remote parking and acoustic front door glass to the SQ6 Premium Plus. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 264 miles. Front seats have massage; the $200 Warm weather package swaps that for ventilation. Ground clearance varies with the air suspension. Hands-free highway driving comes with a 3-year trial; we couldn't find what Audi charges after that. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-s-e-tron-gt-2026-premium-plus-quattro",
+      "url": "https://evcompare.org/2026/e-tron-gt/s-e-tron-gt-premium-plus-quattro/",
+      "catalogId": 8,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "e-tron GT",
+      "trim": "S e-tron GT Premium Plus quattro",
+      "modelYear": 2026,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 127700,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 300,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50185"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.3,
+        "horsepowerHp": 670,
+        "topSpeedMph": 152
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": null,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 9.2,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 1.8
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/e-tron-gt/s-e-tron-gt/2026/overview/",
+        "review": "https://cars.usnews.com/cars-trucks/audi/e-tron-gt",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50185"
+      },
+      "notes": "MSRP excludes destination ($1,395). The entry e-tron GT. Audi was still selling it as a 2026 in late December 2026. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 294 miles. The $4,300 Full leather interior brings ventilated front seats with massage. Ground clearance varies with the air suspension. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-s-e-tron-gt-2026-prestige-quattro",
+      "url": "https://evcompare.org/2026/e-tron-gt/s-e-tron-gt-prestige-quattro/",
+      "catalogId": 289,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "e-tron GT",
+      "trim": "S e-tron GT Prestige quattro",
+      "modelYear": 2026,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 137000,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 300,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50185"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.3,
+        "horsepowerHp": 670,
+        "topSpeedMph": 152
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": null,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -165,116 +612,32 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 30.2,
-        "maxCubicFeet": 60.2,
-        "frunkCubicFeet": 2.3
-      },
-      "towCapacityLbs": 4400,
-      "groundClearanceIn": 6.5,
-      "links": {
-        "manufacturerSpec": "https://media.audiusa.com/models/sq6-e-tron",
-        "review": "https://www.cars.com/research/audi-sq6_e_tron-2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48303"
-      },
-      "notes": "Performance flagship of the Q6 e-tron line. 509 hp is the launch-control peak (483 hp / 631 lb-ft standard). Standard sport-tuned adaptive air suspension."
-    },
-    {
-      "id": "audi-s-e-tron-gt-2025-premium-plus-quattro",
-      "url": "https://evcompare.org/2025/e-tron-gt/s-e-tron-gt-premium-plus-quattro/",
-      "catalogId": 8,
-      "lastVerifiedDate": "2026-08-28",
-      "make": "Audi",
-      "model": "e-tron GT",
-      "trim": "S e-tron GT Premium Plus quattro",
-      "modelYear": 2025,
-      "bodyStyle": "Sedan",
-      "epaSizeClass": "Subcompact Car",
-      "onSaleDate": null,
-      "msrp": 125500,
-      "doors": 4,
-      "rearDoorStyle": "Hinged",
-      "slidingDoors": false,
-      "isThreeRow": false,
-      "seatingRows": 2,
-      "maxPassengers": 5,
-      "builtInBoosterSeats": false,
-      "drivetrain": "AWD",
-      "allWheelDriveAvailable": true,
-      "battery": {
-        "usableKwh": 97,
-        "warrantyYears": 8,
-        "warrantyMiles": 100000
-      },
-      "range": {
-        "epaMiles": 300,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48688"
-      },
-      "performance": {
-        "zeroTo60Sec": 3.3,
-        "horsepowerHp": 670,
-        "topSpeedMph": 152
-      },
-      "charging": {
-        "portType": "CCS1",
-        "superchargerAccess": true,
-        "maxDcKw": 320,
-        "level2Kw": null,
-        "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
-      },
-      "techFeatures": {
-        "appleCarPlay": true,
-        "androidAuto": true,
-        "wirelessPhoneCharging": true
-      },
-      "driverAssist": {
-        "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
-        },
-        "collisionAvoidanceAutoBrake": true,
-        "laneKeepAssist": true,
-        "adaptiveCruiseControl": true
-      },
-      "wheelSizesIn": [
-        20,
-        21
-      ],
-      "seats": {
-        "leatherAvailable": false,
-        "ventilatedAvailable": false,
-        "heatedSteeringWheel": true,
-        "heatedRearSeats": false
-      },
-      "cargo": {
         "rearCubicFeet": 9.2,
         "maxCubicFeet": null,
         "frunkCubicFeet": 1.8
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": 4.9,
+      "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://media.audiusa.com/models/e-tron-gt-rs-e-tron-gt",
+        "manufacturerSpec": "https://www.audiusa.com/en/models/e-tron-gt/s-e-tron-gt/2026/overview/",
         "review": "https://cars.usnews.com/cars-trucks/audi/e-tron-gt",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48688"
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50185"
       },
-      "notes": "Redesigned for 2025 and renamed 'S e-tron GT' in the US; 'Premium Plus' is the entry trim. 670 hp is the boost/launch-control peak (583 hp standard). Standard seats are synthetic leather."
+      "notes": "MSRP excludes destination ($1,395). Adds heated rear seats, a head-up display and a glass roof with adjustable tint. Audi was still selling it as a 2026 in late December 2026. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 294 miles. The $4,300 Full leather interior brings ventilated front seats with massage. Ground clearance varies with the air suspension. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
-      "id": "audi-rs-e-tron-gt-2025",
-      "url": "https://evcompare.org/2025/e-tron-gt/rs-e-tron-gt-performance/",
+      "id": "audi-rs-e-tron-gt-2027-performance",
+      "url": "https://evcompare.org/2027/e-tron-gt/rs-e-tron-gt-performance/",
       "catalogId": 9,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Audi",
       "model": "e-tron GT",
       "trim": "RS e-tron GT performance",
-      "modelYear": 2025,
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
-      "epaSizeClass": "Subcompact Car",
+      "epaSizeClass": "Compact Car",
       "onSaleDate": null,
-      "msrp": 167000,
+      "msrp": 170500,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -291,7 +654,7 @@
       },
       "range": {
         "epaMiles": 278,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48993"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50600"
       },
       "performance": {
         "zeroTo60Sec": 2.4,
@@ -305,7 +668,10 @@
         "level2Kw": null,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -329,7 +695,7 @@
         "leatherAvailable": true,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": false
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 9.2,
@@ -337,13 +703,13 @@
         "frunkCubicFeet": 1.8
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": 4.9,
+      "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://media.audiusa.com/models/e-tron-gt-rs-e-tron-gt",
-        "review": "https://www.cars.com/research/audi-rs_e_tron_gt-2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48993"
+        "manufacturerSpec": "https://www.audiusa.com/en/models/e-tron-gt/rs-e-tron-gt/2027/overview/",
+        "review": "https://cars.usnews.com/cars-trucks/audi/e-tron-gt",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50600"
       },
-      "notes": "912 hp / 2.4s 0-60 are with launch control engaged. RS e-tron GT Performance is the only RS trim for 2025."
+      "notes": "MSRP excludes destination ($1,395). The quickest e-tron GT, with ventilated and massaging leather front seats and a head-up display as standard. Ground clearance varies with the air suspension. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
       "id": "bmw-i5-2027-edrive40",
@@ -17639,7 +18005,10 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -17724,7 +18093,10 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
