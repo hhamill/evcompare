@@ -1034,6 +1034,14 @@
     "range": 281,
     "fetchedOn": "2026-08-28"
   },
+  "50365": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "CLA250 Plus with EQ Tech (R22)",
+    "vclass": "Compact Cars",
+    "range": 374,
+    "fetchedOn": "2026-12-28"
+  },
   "50366": {
     "year": 2027,
     "make": "Audi",
@@ -1354,6 +1362,22 @@
     "range": 337,
     "fetchedOn": "2026-12-28"
   },
+  "50660": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "CLA350 4matic with EQ Tech",
+    "vclass": "Compact Cars",
+    "range": 312,
+    "fetchedOn": "2026-12-28"
+  },
+  "50661": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "EQE 320 Plus (SUV)",
+    "vclass": "Midsize Station Wagons",
+    "range": 302,
+    "fetchedOn": "2026-12-28"
+  },
   "50689": {
     "year": 2027,
     "make": "Subaru",
@@ -1464,6 +1488,14 @@
     "model": "Air Touring AWD with 19 inch wheels",
     "vclass": "Large Cars",
     "range": 431,
+    "fetchedOn": "2026-12-28"
+  },
+  "50851": {
+    "year": 2027,
+    "make": "Mercedes-Benz",
+    "model": "EQE 320 4matic (SUV)",
+    "vclass": "Midsize Station Wagons",
+    "range": 253,
     "fetchedOn": "2026-12-28"
   },
   "50863": {

@@ -3179,6 +3179,27 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Mercedes CLA and EQE SUV batch (2026-12-28)
+
+Both rebased to MY2027 and split by the trims Mercedes sells: CLA 2 trims to 6, EQE SUV 2 to 4. The EQE SUV 500 4MATIC
+is retired; the 350+ became the 320+ and keeps its id. Sources are mbusa.com's model and configurator pages, the CLA
+quick reference guide on media.mbusa.com and Mercedes's MY2027 EV warranty booklet (marked draft). EPA ids and ranges were
+read from Energy Star. mbusa.com serves our browser a text-only copy whose pop-ups don't open; the text is complete enough.
+
+- **CLA cargo** is 10.3 cu ft plus a 1.4 cu ft front trunk, not 14.3 and 2.5.
+- **CLA wheels** are 17-inch on the 250+ and 18-inch on the 350, not 19. EPA lists the 250+ twice: 374 mi (50365, code
+  R22) and 317 (50659). Mercedes advertises 374 with the 17-inch wheels; InsideEVs says 317 is on 19-inch ones.
+- **CLA wireless phone charging** is not on the base trim, which we had marked yes.
+- **CLA leather** is a $1,450 option, so yes. The heated steering wheel is optional, which we had marked standard on the 350.
+- **CLA V2L** is no: Mercedes says only that it is prepared for home and grid power (V2H, V2G).
+- **CLA and Superchargers**: Mercedes says to check which ones match the car's voltage. The notes say so.
+- **EQE adaptive cruise** comes only with the $3,400 Exclusive trim (Edmunds' trim page; mbusa.com lists it as optional).
+- **EQE NACS adapter** is now standard equipment, so its cost is $0.
+- **EQE 320+ battery** is 96 kWh; the 320 4MATIC's is 90.5.
+- [ ] CLA ground clearance and folded-seat cargo space: Mercedes and Edmunds don't publish them
+- [ ] EQE SUV ground clearance (6.5 in) is carried over from the 2025; no 2027 source found
+- [ ] CLA MB.DRIVE ASSIST PRO is announced but not in the configurator. When it is, check whether it is hands-free
+
 ## MINI batch (2026-12-28)
 
 Countryman Electric rebased to MY2027 and split into the two trims MINI sells, Signature Plus and Iconic (1 trim to 2).
@@ -3482,8 +3503,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Lucid Air** MY2025 → MY2027: done 2026-12-28, all 4 trims (see "Lucid batch" above)
 - [x] **Lucid Gravity** MY2026 → MY2027: done 2026-12-28, all 3 trims (see "Lucid batch" above)
 - [x] **MINI Countryman Electric** MY2025 → MY2027: done 2026-12-28, both trims (see "MINI batch" above)
-- [ ] **Mercedes-Benz CLA** MY2026 → MY2027: EPA lists it
-- [ ] **Mercedes-Benz EQE SUV** MY2025 → MY2027: from $64,950; EPA lists 320+, not our 350+/500
+- [x] **Mercedes-Benz CLA** MY2026 → MY2027: done 2026-12-28, all 6 trims (see "Mercedes CLA and EQE SUV batch" above)
+- [x] **Mercedes-Benz EQE SUV** MY2025 → MY2027: done 2026-12-28, all 4 trims; 500 4MATIC retired (see "Mercedes CLA and EQE SUV batch" above)
 - [ ] **Mercedes-Benz EQS SUV** MY2025 → MY2027: from $89,950; EPA lists 400 and 550 4MATIC, not our 450+/580
 - [ ] **Mercedes-Benz EQS Sedan** MY2025 → MY2027: 450+ $101,450, 580 $123,900; new 800V platform, so re-source everything
 - [x] **Nissan Leaf** MY2026 → MY2027: done 2026-12-28, SV+ and Platinum+; S+ retired (see "Leaf batch" above)
@@ -3547,6 +3568,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **245** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic). The audit now flags reuse.
+  have reused it. The next id is **252** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

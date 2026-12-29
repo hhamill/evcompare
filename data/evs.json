@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:db0d0bfde801dec77b4711bb815488154567bece425bc2c5bd7f396dc4deb0d9",
+  "hash": "sha256:aceac624865365188c07362900f8db3f2f8843941e7a9e016ee7382062fff922",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 196,
+  "count": 202,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -10707,18 +10707,18 @@
       "notes": "MSRP excludes destination ($1,350). Adds power front seats with driver massage, Harman Kardon sound, augmented-reality navigation, self-parking and tinted rear windows to the Signature Plus. Hands-free driving comes with the $900 Comfort Package Max. It steers hands-free in traffic jams on select highways, below about 40 mph and under your supervision. The seats are synthetic leather and cloth, and the front ones are heated. The optional 19-inch wheels drop the range to 214 miles. Towing 2,645 lb needs the trailer hitch, a $750 option that is also part of the Favoured Style. Tesla Superchargers need the MINI-approved Lectron adapter, sold separately."
     },
     {
-      "id": "mercedes-benz-eqe-suv-2025-500-4matic",
-      "url": "https://evcompare.org/2025/eqe-suv/500-4matic/",
-      "catalogId": 77,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "mercedes-benz-eqe-suv-2027-320-4matic",
+      "url": "https://evcompare.org/2027/eqe-suv/320-4matic/",
+      "catalogId": 250,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "EQE SUV",
-      "trim": "500 4MATIC",
-      "modelYear": 2025,
+      "trim": "320 4MATIC",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Midsize Wagon",
       "onSaleDate": null,
-      "msrp": 89500,
+      "msrp": 67450,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -10729,17 +10729,17 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 90.6,
+        "usableKwh": 90.5,
         "warrantyYears": 10,
         "warrantyMiles": 155000
       },
       "range": {
-        "epaMiles": 264,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48391"
+        "epaMiles": 253,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50851"
       },
       "performance": {
-        "zeroTo60Sec": 4.7,
-        "horsepowerHp": 402,
+        "zeroTo60Sec": 6.2,
+        "horsepowerHp": 315,
         "topSpeedMph": 130
       },
       "charging": {
@@ -10749,7 +10749,90 @@
         "level2Kw": 9.6,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 185 }
+        "nacsAdapter": { "available": true, "costUsd": 0 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 14,
+        "maxCubicFeet": 55,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 6.5,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqe/suv/eqe320x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqe-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50851"
+      },
+      "notes": "MSRP excludes destination. The all-wheel-drive EQE SUV, with a second motor and a slightly smaller battery than the 320+. Adaptive cruise control isn't included; it comes with the Exclusive trim. Heated front seats and a panoramic roof are standard. Leather ($1,620), ventilated front seats ($450), a heated steering wheel ($250) and heated rear seats are options. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch."
+    },
+    {
+      "id": "mercedes-benz-eqe-suv-2027-320-4matic-exclusive",
+      "url": "https://evcompare.org/2027/eqe-suv/320-4matic-exclusive/",
+      "catalogId": 251,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQE SUV",
+      "trim": "320 4MATIC Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Midsize Wagon",
+      "onSaleDate": null,
+      "msrp": 70850,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 90.5,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 253,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50851"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.2,
+        "horsepowerHp": 315,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 170,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 0 }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -10767,42 +10850,41 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": true,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 14,
         "maxCubicFeet": 55,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 3500,
       "groundClearanceIn": 6.5,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/class/eqe/suv",
-        "review": "https://cleanfleetreport.com/road-test-2025-mercedes-benz-eqe-suv-500-4matic/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48391"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqe/suv/eqe320x4",
+        "review": "https://www.edmunds.com/mercedes-benz/eqe-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50851"
       },
-      "notes": "No 3rd-row option on the EQE SUV."
+      "notes": "MSRP excludes destination. Adds adaptive cruise control, lane centering, upgraded headlights, a power charging door and augmented-reality navigation to the base 320 4MATIC. Heated front seats and a panoramic roof are standard. Leather ($1,620), ventilated front seats ($450), a heated steering wheel ($250) and heated rear seats are options. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch."
     },
     {
-      "id": "mercedes-benz-eqe-suv-2025-350-plus",
-      "url": "https://evcompare.org/2025/eqe-suv/350/",
+      "id": "mercedes-benz-eqe-suv-2027-320-plus",
+      "url": "https://evcompare.org/2027/eqe-suv/320/",
       "catalogId": 78,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "EQE SUV",
-      "trim": "350+",
-      "modelYear": 2025,
+      "trim": "320+",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Midsize Wagon",
       "onSaleDate": null,
-      "msrp": 79050,
+      "msrp": 64950,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -10813,17 +10895,17 @@
       "drivetrain": "RWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 90.6,
+        "usableKwh": 96,
         "warrantyYears": 10,
         "warrantyMiles": 155000
       },
       "range": {
         "epaMiles": 302,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48390"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50661"
       },
       "performance": {
-        "zeroTo60Sec": 6.4,
-        "horsepowerHp": 288,
+        "zeroTo60Sec": 5.9,
+        "horsepowerHp": 315,
         "topSpeedMph": 130
       },
       "charging": {
@@ -10833,7 +10915,90 @@
         "level2Kw": 9.6,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 185 }
+        "nacsAdapter": { "available": true, "costUsd": 0 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 14,
+        "maxCubicFeet": 55,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 6.5,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqe/suv/eqe320x",
+        "review": "https://www.edmunds.com/mercedes-benz/eqe-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50661"
+      },
+      "notes": "MSRP excludes destination. The entry EQE SUV, with rear-wheel drive and the longest range. Adaptive cruise control isn't included; it comes with the Exclusive trim. Heated front seats and a panoramic roof are standard. Leather ($1,620), ventilated front seats ($450), a heated steering wheel ($250) and heated rear seats are options. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Mercedes doesn't rate this version for towing."
+    },
+    {
+      "id": "mercedes-benz-eqe-suv-2027-320-plus-exclusive",
+      "url": "https://evcompare.org/2027/eqe-suv/320-exclusive/",
+      "catalogId": 249,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "EQE SUV",
+      "trim": "320+ Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Midsize Wagon",
+      "onSaleDate": null,
+      "msrp": 68350,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 96,
+        "warrantyYears": 10,
+        "warrantyMiles": 155000
+      },
+      "range": {
+        "epaMiles": 302,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50661"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.9,
+        "horsepowerHp": 315,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 170,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 0 }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -10851,28 +11016,27 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": true,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 14,
         "maxCubicFeet": 55,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
-      "towCapacityLbs": 3500,
+      "towCapacityLbs": 0,
       "groundClearanceIn": 6.5,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/class/eqe/suv",
-        "review": "https://www.edmunds.com/mercedes-benz/eqe-suv/2025/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48390"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/eqe/suv/eqe320x",
+        "review": "https://www.edmunds.com/mercedes-benz/eqe-suv/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50661"
       },
-      "notes": "No 3rd-row option on the EQE SUV (unlike the smaller EQB). 4MATIC (AWD) versions are rated to tow up to 3,500 lb; this RWD 350+ isn't officially tow-rated. Ground clearance varies 6.5-7.5 in with adaptive air suspension."
+      "notes": "MSRP excludes destination. Adds adaptive cruise control, lane centering, upgraded headlights, a power charging door and augmented-reality navigation to the base 320+. Heated front seats and a panoramic roof are standard. Leather ($1,620), ventilated front seats ($450), a heated steering wheel ($250) and heated rear seats are options. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Mercedes doesn't rate this version for towing."
     },
     {
       "id": "mercedes-benz-eqs-suv-2025-580-4matic",
@@ -15256,18 +15420,18 @@
       "notes": "Electric G-Wagen: four individually-controlled motors (one per wheel), retains the ladder-frame chassis, three locking differentials, and real off-road hardware (G-Turn tank-turn maneuver on loose surfaces, G-Steering reduced turning radius). Not available with a tow hitch in the US. No usable frunk — the space under the hood isn't configured as cargo, consistent with the gas G-Class. Single US configuration (no separate lower trim)."
     },
     {
-      "id": "mercedes-benz-cla-2026-250-plus",
-      "url": "https://evcompare.org/2026/cla/250-w-eq-technology/",
+      "id": "mercedes-benz-cla-2027-250-plus",
+      "url": "https://evcompare.org/2027/cla/250-electric/",
       "catalogId": 136,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "CLA",
-      "trim": "250+ w/EQ Technology",
-      "modelYear": 2026,
+      "trim": "250+ Electric",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Compact Car",
       "onSaleDate": null,
-      "msrp": 47250,
+      "msrp": 47950,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -15284,7 +15448,7 @@
       },
       "range": {
         "epaMiles": 374,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50031"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
       },
       "performance": {
         "zeroTo60Sec": 6.6,
@@ -15296,7 +15460,89 @@
         "superchargerAccess": true,
         "maxDcKw": 320,
         "level2Kw": 9.6,
-        "vehicleToLoad": null,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        17
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 10.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 1.4
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/cla/sedan/cla250e",
+        "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
+      },
+      "notes": "MSRP excludes destination ($1,450). The entry electric CLA, with rear-wheel drive and the longest range. A panoramic glass roof and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+    },
+    {
+      "id": "mercedes-benz-cla-2027-250-plus-exclusive",
+      "url": "https://evcompare.org/2027/cla/250-electric-exclusive/",
+      "catalogId": 245,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "trim": "250+ Electric Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 50200,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 374,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.6,
+        "horsepowerHp": 268,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
         "heatPump": true
       },
       "techFeatures": {
@@ -15315,41 +15561,123 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19
+        17
       ],
       "seats": {
-        "leatherAvailable": false,
+        "leatherAvailable": true,
         "ventilatedAvailable": false,
         "heatedSteeringWheel": false,
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 14.3,
+        "rearCubicFeet": 10.3,
         "maxCubicFeet": null,
-        "frunkCubicFeet": 2.5
+        "frunkCubicFeet": 1.4
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 0,
       "groundClearanceIn": null,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/future-vehicles/2026-mercedes-benz-cla-sedan",
-        "review": "https://www.edmunds.com/mercedes-benz/cla/2026/electric/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50031"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/cla/sedan/cla250e",
+        "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
       },
-      "notes": "Mercedes' first EV on the new MB.EA platform — distinct from the EQB/EQE/EQS entries (those are on EVA2, this is a smaller/newer architecture). An 85 kWh battery with a new silicon-oxide-blend anode gives an unusually long 374-mile EPA range for the battery size. Base trim seats are MB-Tex synthetic leather, not genuine. First Mercedes-Benz with a native NACS DC fast-charging port standard from the factory (paired with a separate J1772 port for AC) — comes standard with an included CCS-to-NACS adapter for accessing non-Tesla CCS networks too."
+      "notes": "MSRP excludes destination ($1,450). Adds flush power door handles, keyless entry and start, wireless phone charging, automated parking, dual-zone climate control and 64-color ambient lighting to the base car. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
     },
     {
-      "id": "mercedes-benz-cla-2026-350-4matic",
-      "url": "https://evcompare.org/2026/cla/350-4matic-w-eq-technology/",
-      "catalogId": 137,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "mercedes-benz-cla-2027-250-plus-pinnacle",
+      "url": "https://evcompare.org/2027/cla/250-electric-pinnacle/",
+      "catalogId": 246,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Mercedes-Benz",
       "model": "CLA",
-      "trim": "350 4MATIC w/EQ Technology",
-      "modelYear": 2026,
+      "trim": "250+ Electric Pinnacle",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Compact Car",
       "onSaleDate": null,
-      "msrp": 49800,
+      "msrp": 53800,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 374,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.6,
+        "horsepowerHp": 268,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        17
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 10.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 1.4
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/cla/sedan/cla250e",
+        "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50365"
+      },
+      "notes": "MSRP excludes destination ($1,450). The top CLA trim. Adds a passenger display, a head-up display, brighter adaptive headlights, a 360-degree parking camera and a power-closing trunk to the Exclusive. The 374-mile range is with the standard 17-inch wheels; it drops to 317 on 19-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+    },
+    {
+      "id": "mercedes-benz-cla-2027-350-4matic",
+      "url": "https://evcompare.org/2027/cla/350-4matic-electric/",
+      "catalogId": 137,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "trim": "350 4MATIC Electric",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 50500,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -15366,7 +15694,7 @@
       },
       "range": {
         "epaMiles": 312,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50032"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
       },
       "performance": {
         "zeroTo60Sec": 4.8,
@@ -15378,7 +15706,89 @@
         "superchargerAccess": true,
         "maxDcKw": 320,
         "level2Kw": 9.6,
-        "vehicleToLoad": null,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 10.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 1.4
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/cla/sedan/cla350e4",
+        "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds a second motor and all-wheel drive to the CLA 250+. A panoramic glass roof and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+    },
+    {
+      "id": "mercedes-benz-cla-2027-350-4matic-exclusive",
+      "url": "https://evcompare.org/2027/cla/350-4matic-electric-exclusive/",
+      "catalogId": 247,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "trim": "350 4MATIC Electric Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 52750,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 312,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.8,
+        "horsepowerHp": 349,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
         "heatPump": true
       },
       "techFeatures": {
@@ -15397,27 +15807,109 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19
+        18
       ],
       "seats": {
-        "leatherAvailable": false,
+        "leatherAvailable": true,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": true,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 14.3,
+        "rearCubicFeet": 10.3,
         "maxCubicFeet": null,
-        "frunkCubicFeet": 2.5
+        "frunkCubicFeet": 1.4
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 0,
       "groundClearanceIn": null,
       "links": {
-        "manufacturerSpec": "https://www.mbusa.com/en/future-vehicles/2026-mercedes-benz-cla-sedan",
-        "review": "https://www.edmunds.com/mercedes-benz/cla/2026/electric/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50032"
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/cla/sedan/cla350e4",
+        "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
       },
-      "notes": "Mercedes' first EV on the new MB.EA platform — distinct from the EQB/EQE/EQS entries (those are on EVA2, this is a smaller/newer architecture). An 85 kWh battery with a new silicon-oxide-blend anode gives an unusually long 374-mile EPA range for the battery size. Base trim seats are MB-Tex synthetic leather, not genuine. First Mercedes-Benz with a native NACS DC fast-charging port standard from the factory (paired with a separate J1772 port for AC) — comes standard with an included CCS-to-NACS adapter for accessing non-Tesla CCS networks too."
+      "notes": "MSRP excludes destination ($1,450). Adds flush power door handles, keyless entry and start, wireless phone charging, automated parking, dual-zone climate control and 64-color ambient lighting to the base car. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
+    },
+    {
+      "id": "mercedes-benz-cla-2027-350-4matic-pinnacle",
+      "url": "https://evcompare.org/2027/cla/350-4matic-electric-pinnacle/",
+      "catalogId": 248,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "trim": "350 4MATIC Electric Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 56350,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 312,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.8,
+        "horsepowerHp": 349,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 10.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 1.4
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/cla/sedan/cla350e4",
+        "review": "https://www.edmunds.com/mercedes-benz/cla/2027/electric/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50660"
+      },
+      "notes": "MSRP excludes destination ($1,450). The top CLA trim. Adds a passenger display, a head-up display, brighter adaptive headlights, a 360-degree parking camera and a power-closing trunk to the Exclusive. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first."
     },
     {
       "id": "porsche-cayenne-electric-2026-base",
