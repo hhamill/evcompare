@@ -3179,6 +3179,17 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Estimated-range marker (2026-12-29)
+
+`range.estimated: true` now marks ranges that are the maker's estimate rather than an EPA rating, shown as "450 mi (est.)".
+Set on 35 records: BMW i3/iX4/iX5, Escalade IQ and IQL, Sierra EV, Hummer EV (not the pickup 3X), Silverado Trail Boss Max,
+Lexus RZ and TZ, C-HR XSE, Gravity GT-S, R2 Premium, R1S Quad 2025, Cyberbeast, E-Transit. Kia EV6/EV9, Leaf, Silverado LT and
+Trail Boss Extended, Hummer pickup 3X and EQS 450+ have no EPA link either, but their makers quote EPA figures, so they are not marked.
+
+- Model Y L range corrected from 325 to 332 mi: Tesla's page says "332 mi, Range (EPA est.)"; 325 came from a fan site
+- [ ] Recheck the rest of the Model Y L against tesla.com; its other specs still cite the same fan site
+- [ ] Ford Pro now shows a 2027 E-Transit; ours is 2026
+
 ## BMW i3, iX4 and iX5 (2026-12-29)
 
 Added as 2027 arrivals, one trim each. Prices, equipment and per-wheel ranges are from BMW's US configurator (codes 273I, 27XV,

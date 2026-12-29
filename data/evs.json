@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:3fbd6b350cc4928998df558769afa0994430ca5cb8d3f712d3f2cf932ae65474",
+  "hash": "sha256:14754569c7b554584fe5b326c4709de3c40f425d1a5b4acec9754f920e20dab7",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -866,6 +866,7 @@
       },
       "range": {
         "epaMiles": 450,
+        "estimated": true,
         "source": "https://www.bmwusa.com/vehicles/3-series/sedan/bmw-i3-sedan.html"
       },
       "performance": {
@@ -948,6 +949,7 @@
       },
       "range": {
         "epaMiles": 408,
+        "estimated": true,
         "source": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix4.html"
       },
       "performance": {
@@ -1030,6 +1032,7 @@
       },
       "range": {
         "epaMiles": 447,
+        "estimated": true,
         "source": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix5.html"
       },
       "performance": {
@@ -1112,6 +1115,7 @@
       },
       "range": {
         "epaMiles": 465,
+        "estimated": true,
         "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
@@ -1194,6 +1198,7 @@
       },
       "range": {
         "epaMiles": 465,
+        "estimated": true,
         "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
@@ -1275,6 +1280,7 @@
       },
       "range": {
         "epaMiles": 465,
+        "estimated": true,
         "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
@@ -1356,6 +1362,7 @@
       },
       "range": {
         "epaMiles": 460,
+        "estimated": true,
         "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
@@ -1438,6 +1445,7 @@
       },
       "range": {
         "epaMiles": 460,
+        "estimated": true,
         "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
@@ -1519,6 +1527,7 @@
       },
       "range": {
         "epaMiles": 460,
+        "estimated": true,
         "source": "https://www.cadillac.com/electric/escalade-iq/specs"
       },
       "performance": {
@@ -4243,6 +4252,7 @@
       },
       "range": {
         "epaMiles": 478,
+        "estimated": true,
         "source": "https://www.chevrolet.com/electric/silverado-ev"
       },
       "performance": {
@@ -5073,6 +5083,7 @@
       },
       "range": {
         "epaMiles": 316,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/hummer-ev/pickup-truck/2x-3x"
       },
       "performance": {
@@ -5237,6 +5248,7 @@
       },
       "range": {
         "epaMiles": 363,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/hummer-ev/pickup-truck/2x-3x"
       },
       "performance": {
@@ -5319,6 +5331,7 @@
       },
       "range": {
         "epaMiles": 288,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
@@ -5401,6 +5414,7 @@
       },
       "range": {
         "epaMiles": 412,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
@@ -5483,6 +5497,7 @@
       },
       "range": {
         "epaMiles": 412,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
@@ -5564,6 +5579,7 @@
       },
       "range": {
         "epaMiles": 478,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
@@ -5645,6 +5661,7 @@
       },
       "range": {
         "epaMiles": 412,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
@@ -5727,6 +5744,7 @@
       },
       "range": {
         "epaMiles": 478,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/sierra-ev"
       },
       "performance": {
@@ -9733,6 +9751,7 @@
       },
       "range": {
         "epaMiles": 301,
+        "estimated": true,
         "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
@@ -9815,6 +9834,7 @@
       },
       "range": {
         "epaMiles": 301,
+        "estimated": true,
         "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
@@ -9897,6 +9917,7 @@
       },
       "range": {
         "epaMiles": 260,
+        "estimated": true,
         "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
@@ -9979,6 +10000,7 @@
       },
       "range": {
         "epaMiles": 260,
+        "estimated": true,
         "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
@@ -10061,6 +10083,7 @@
       },
       "range": {
         "epaMiles": 258,
+        "estimated": true,
         "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
@@ -10143,6 +10166,7 @@
       },
       "range": {
         "epaMiles": 229,
+        "estimated": true,
         "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
@@ -10225,6 +10249,7 @@
       },
       "range": {
         "epaMiles": 253,
+        "estimated": true,
         "source": "https://www.lexus.com/models/TZ"
       },
       "performance": {
@@ -10276,7 +10301,7 @@
         "review": "https://www.edmunds.com/lexus/tz/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes the $1,550 delivery fee. Lexus's first three-row electric SUV, in its entry trim. Heated and ventilated front seats, a heated steering wheel and a panoramic glass roof are standard. Seats are synthetic leather. Towing 2,400 lb needs the optional Convenience Package. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump."
+      "notes": "MSRP excludes the $1,550 delivery fee. Lexus's first three-row electric SUV, in its entry trim. Heated and ventilated front seats, a heated steering wheel and a panoramic glass roof are standard. Seats are synthetic leather. Towing 2,400 lb needs the optional Convenience Package. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
     },
     {
       "id": "lexus-tz-2027-450e-premium-touring-awd",
@@ -10307,6 +10332,7 @@
       },
       "range": {
         "epaMiles": 315,
+        "estimated": true,
         "source": "https://www.lexus.com/models/TZ"
       },
       "performance": {
@@ -10358,7 +10384,7 @@
         "review": "https://www.edmunds.com/lexus/tz/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds a larger battery, rear-wheel steering and more towing to the Premium, and has the longest range of any TZ. Seats are synthetic leather. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump."
+      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds a larger battery, rear-wheel steering and more towing to the Premium, and has the longest range of any TZ. Seats are synthetic leather. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
     },
     {
       "id": "lexus-tz-2027-450e-luxury-awd",
@@ -10389,6 +10415,7 @@
       },
       "range": {
         "epaMiles": 279,
+        "estimated": true,
         "source": "https://www.lexus.com/models/TZ"
       },
       "performance": {
@@ -10440,7 +10467,7 @@
         "review": "https://www.edmunds.com/lexus/tz/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds synthetic suede trim, second-row seats with heating, ventilation and footrests, a heated third row, Mark Levinson audio and 22-inch wheels to the Premium Touring. The larger wheels cut its range. Lexus plans a dealer-installed upgrade in 2027 that raises it to 402 hp and a 5.2-second 0-60. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump."
+      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds synthetic suede trim, second-row seats with heating, ventilation and footrests, a heated third row, Mark Levinson audio and 22-inch wheels to the Premium Touring. The larger wheels cut its range. Lexus plans a dealer-installed upgrade in 2027 that raises it to 402 hp and a 5.2-second 0-60. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
     },
     {
       "id": "lucid-air-2027-pure-rwd",
@@ -10887,6 +10914,7 @@
       },
       "range": {
         "epaMiles": 373,
+        "estimated": true,
         "source": "https://lucidmotors.com/gravity-gt-s"
       },
       "performance": {
@@ -13284,6 +13312,7 @@
       },
       "range": {
         "epaMiles": 374,
+        "estimated": true,
         "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Rivian&baseModel=R1S&srchtyp=ymm&pageno=1&rowLimit=50"
       },
       "performance": {
@@ -13449,6 +13478,7 @@
       },
       "range": {
         "epaMiles": 330,
+        "estimated": true,
         "source": "https://electrek.co/2026/03/12/rivian-reveals-full-r2-lineup-pricing-rwd-model/"
       },
       "performance": {
@@ -14271,6 +14301,7 @@
       },
       "range": {
         "epaMiles": 320,
+        "estimated": true,
         "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2022&year2=2026&make=Tesla&baseModel=Cybertruck&srchtyp=ymm&pageno=1&rowLimit=100"
       },
       "performance": {
@@ -14321,7 +14352,7 @@
         "manufacturerSpec": "https://www.tesla.com/cybertruck",
         "review": "https://www.caranddriver.com/tesla/cybertruck"
       },
-      "notes": "No enclosed rear cargo hold; Tesla hasn't published an official frunk cubic-foot figure. Cyberbeast is the tri-motor performance flagship: 845 hp / ~1,030 lb-ft, 2.6s 0-60, standard on 20-inch wheels with adaptive air suspension (so ground clearance varies and no single figure is published). Full Self-Driving (Supervised) is subscription-only at $99/month, available on Cyberbeast. epaSizeClass is taken from EPA's 2026 Cybertruck AWD entry (id 50039, Standard Pickup Trucks 4WD): EPA has never certified a Cyberbeast in any model year, and size class is a property of the vehicle rather than of its motor count. No epaWindowSticker link, since no EPA entry describes this trim."
+      "notes": "No enclosed rear cargo hold; Tesla hasn't published an official frunk cubic-foot figure. Cyberbeast is the tri-motor performance flagship: 845 hp / ~1,030 lb-ft, 2.6s 0-60, standard on 20-inch wheels with adaptive air suspension (so ground clearance varies and no single figure is published). Full Self-Driving (Supervised) is subscription-only at $99/month, available on Cyberbeast. epaSizeClass is taken from EPA's 2026 Cybertruck AWD entry (id 50039, Standard Pickup Trucks 4WD): EPA has never certified a Cyberbeast in any model year, and size class is a property of the vehicle rather than of its motor count. No epaWindowSticker link, since no EPA entry describes this trim. Range isn't an EPA rating, since EPA doesn't list this version."
     },
     {
       "id": "tesla-model-3-2026-standard-rwd",
@@ -15175,6 +15206,7 @@
       },
       "range": {
         "epaMiles": 273,
+        "estimated": true,
         "source": "https://www.toyota.com/c-hr/2027/features/"
       },
       "performance": {
@@ -15225,7 +15257,7 @@
         "manufacturerSpec": "https://www.toyota.com/c-hr/2027/features/",
         "review": "https://www.edmunds.com/toyota/c-hr/"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, synthetic suede seats, a power passenger seat and a 360-degree camera to the SE. Heated rear seats and a panoramic glass roof are options. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on controlled-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed, and we could not confirm whether it has a heat pump."
+      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, synthetic suede seats, a power passenger seat and a 360-degree camera to the SE. Heated rear seats and a panoramic glass roof are options. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on controlled-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed, and we could not confirm whether it has a heat pump. Range is Toyota's estimate, not an EPA rating."
     },
     {
       "id": "vinfast-vf8-2025-eco-awd",
@@ -16168,6 +16200,7 @@
       },
       "range": {
         "epaMiles": 159,
+        "estimated": true,
         "source": "https://insideevs.com/news/779514/2026-ford-e-transit-interior-battery-charging-range/"
       },
       "performance": {
@@ -16219,7 +16252,7 @@
         "manufacturerSpec": "https://www.ford.com/commercial-trucks/e-transit/specs/",
         "review": "https://www.edmunds.com/ford/e-transit-cargo-van/2026/features-specs/"
       },
-      "notes": "First Ford EV commercial van in this dataset. Represents the base Low Roof, standard-wheelbase Cargo Van RWD configuration; Medium/High Roof and Extended-length body options exist with up to 487.3 cu ft cargo, but Low Roof is the highest-volume fleet configuration. Seats only the driver and front passenger (no rear seats in a cargo van). BlueCruise isn't offered on E-Transit. Native CCS1 charge port, with an optional NACS adapter for Supercharger access. Historically RWD-only."
+      "notes": "First Ford EV commercial van in this dataset. Represents the base Low Roof, standard-wheelbase Cargo Van RWD configuration; Medium/High Roof and Extended-length body options exist with up to 487.3 cu ft cargo, but Low Roof is the highest-volume fleet configuration. Seats only the driver and front passenger (no rear seats in a cargo van). BlueCruise isn't offered on E-Transit. Native CCS1 charge port, with an optional NACS adapter for Supercharger access. Historically RWD-only. Range is a projection, not an EPA rating; EPA doesn't list the E-Transit."
     },
     {
       "id": "gmc-hummer-ev-suv-2027-2x",
@@ -16250,6 +16283,7 @@
       },
       "range": {
         "epaMiles": 319,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/hummer-ev/suv/2x-3x"
       },
       "performance": {
@@ -16332,6 +16366,7 @@
       },
       "range": {
         "epaMiles": 310,
+        "estimated": true,
         "source": "https://www.gmc.com/electric/hummer-ev/suv/2x-3x"
       },
       "performance": {
@@ -18222,8 +18257,8 @@
         "warrantyMiles": 120000
       },
       "range": {
-        "epaMiles": 325,
-        "source": "https://tslna.com/en/tesla-model-y-l-guide-2026/"
+        "epaMiles": 332,
+        "source": "https://www.tesla.com/modely"
       },
       "performance": {
         "zeroTo60Sec": 4.4,

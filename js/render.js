@@ -114,7 +114,7 @@ export function renderCardGrid(container, cars, { compareSet, onToggleCompare, o
 
     const stats = CARD_STAT_KEYS.map(key => {
       const field = fieldByKey(key);
-      return `<div class="ev-stat"><span class="ev-stat-label">${field.label}</span><span class="ev-stat-value">${fmtVal(field, field.get(car))}</span></div>`;
+      return `<div class="ev-stat"><span class="ev-stat-label">${field.label}</span><span class="ev-stat-value">${fmtVal(field, field.get(car), car)}</span></div>`;
     }).join("");
 
     // Body style leads, and unlike the rest it's a category rather than a feature — styled
@@ -262,7 +262,7 @@ export function renderCompareTable(table, cars, { onRemove, onOpenDetail, locked
         else if (v === "N/A") cls = "cell-na";
         else if (v === "Pending") cls = "cell-pending";
         else if (bestValue !== null && v === bestValue) cls = "cell-winner";
-        return `<td class="${cls}">${fmtVal(field, v)}</td>`;
+        return `<td class="${cls}">${fmtVal(field, v, car)}</td>`;
       }).join("");
       row.innerHTML = `<th${hasDifferentiation ? ' class="row-label-clickable" title="Jump to the winner"' : ""}>${field.label}</th>${cells}`;
       tbody.appendChild(row);
@@ -384,7 +384,7 @@ export function renderDetailModal(body, car, { inCompare, onToggleCompare, allCa
     if (!fields) return "";
     const rows = fields.map(f => {
       const v = f.get(car);
-      return `<div class="modal-row"><span class="k">${f.label}</span><span class="v">${fmtVal(f, v)}</span></div>`;
+      return `<div class="modal-row"><span class="k">${f.label}</span><span class="v">${fmtVal(f, v, car)}</span></div>`;
     }).join("");
     return `<div class="modal-section"><h4>${groupName}</h4><div class="modal-grid">${rows}</div></div>`;
   }).join("");

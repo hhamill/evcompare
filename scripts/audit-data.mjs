@@ -110,6 +110,14 @@ if (existsSync(CACHE)) {
   console.log("(no scripts/epa-cache.json — run `npm run fetch-epa` to enable the model-year and EPA-range checks)");
 }
 
+// 5b. `range.estimated` says there is no EPA rating behind the number, so it must come off once the
+//     record gains an EPA link. Nothing else would notice it had been left behind.
+for (const m of M) {
+  if (m.range?.estimated && (m.links?.epaWindowSticker || typeof n(m.range.epaMiles) !== "number"))
+    flag("epa-range", `${name(m)}: range is marked estimated but has ${m.links?.epaWindowSticker ? "an EPA link" : "no number"}`,
+      `epa-range/${m.id}/estimated`);
+}
+
 // 6. Lower power but higher top speed within one model. The mirror of check 2, and it catches a
 //    different failure: a figure taken from the wrong trim of the same nameplate.
 for (const [model, l] of siblings)

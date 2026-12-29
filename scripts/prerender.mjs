@@ -106,7 +106,7 @@ function jsonLdFor(car, url, similar) {
     if (!isReal(value)) return;
     additionalProperty.push({ "@type": "PropertyValue", name, value: unit ? `${value} ${unit}` : String(value) });
   };
-  addProp("EPA Range", car.range?.epaMiles, "mi");
+  addProp(car.range?.estimated ? "Manufacturer-Estimated Range" : "EPA Range", car.range?.epaMiles, "mi");
   addProp("Battery Capacity", car.battery?.usableKwh, "kWh");
   addProp("0-60 mph", car.performance?.zeroTo60Sec, "s");
   addProp("Max DC Fast Charging", car.charging?.maxDcKw, "kW");
@@ -186,7 +186,7 @@ function staticSpecSections(car) {
     if (!fields) return "";
     const rows = fields.map(f => {
       const v = f.get(car);
-      return `<div class="modal-row"><span class="k">${esc(f.label)}</span><span class="v">${fmtVal(f, v)}</span></div>`;
+      return `<div class="modal-row"><span class="k">${esc(f.label)}</span><span class="v">${fmtVal(f, v, car)}</span></div>`;
     }).join("");
     return `<div class="modal-section"><h4>${esc(groupName)}</h4><div class="modal-grid">${rows}</div></div>`;
   }).join("");
@@ -495,7 +495,7 @@ function staticHubBlock(hub, matched, total) {
   const rows = matched.map(car => {
     const name = `${car.modelYear} ${car.make} ${car.model} ${car.trim}`;
     return `        <li><a href="${esc(carPath(car))}/">${esc(name)}</a>`
-      + ` — ${esc(field.label)}: ${fmtVal(field, field.get(car))}`
+      + ` — ${esc(field.label)}: ${fmtVal(field, field.get(car), car)}`
       + ` · ${fmtVal(fieldByKey("msrp"), car.msrp)}</li>`;
   }).join("\n");
   return `  <div id="staticHubList" class="static-car-detail">

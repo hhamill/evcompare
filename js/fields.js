@@ -27,9 +27,11 @@ function esc(str) {
 // Formats one field's raw value into display text, escaped and ready to interpolate — shared
 // by the live card grid/modal (render.js) and the static per-car page's spec table
 // (prerender.mjs), so a value's on-screen formatting can never quietly drift between the two.
-export function fmtVal(field, value) {
+// `car` is optional and only matters to fields whose text depends on more than the value itself
+// (a range that is the maker's estimate). Filter sliders and chips format bare numbers without one.
+export function fmtVal(field, value, car) {
   let out;
-  if (field.format) out = field.format(value);
+  if (field.format) out = field.format(value, car);
   else if (value === undefined || value === null || value === "") out = "—";
   else if (typeof value === "boolean") out = value ? "Yes" : "No";
   else out = String(value);
@@ -81,7 +83,8 @@ export const FIELDS = [
 
   // ---- Range & Charging ----
   { key: "epaRange", label: "EPA Range", group: "Range & Charging", type: "range", compareBetter: "higher", get: c => c.range?.epaMiles,
-    format: v => fmtNum(v, n => `${n}\u00A0mi`) },
+    // "(est.)" marks a maker's own estimate, as opposed to an EPA rating. See data/SCHEMA.md.
+    format: (v, car) => fmtNum(v, n => `${n}\u00A0mi${car?.range?.estimated ? " (est.)" : ""}`) },
   { key: "usableKwh", label: "Battery Capacity", group: "Range & Charging", type: "range", get: c => c.battery?.usableKwh,
     format: v => fmtNum(v, n => `${n}\u00A0kWh`) },
   { key: "chargePort", label: "Charge Port Type", group: "Range & Charging", type: "enum", get: c => c.charging?.portType },
@@ -250,7 +253,7 @@ export function carSummarySentence(car) {
   }
 
   const details = [];
-  if (isReal(car.range?.epaMiles)) details.push(`${car.range.epaMiles} miles of estimated range`);
+  if (isReal(car.range?.epaMiles)) details.push(`${car.range.epaMiles} miles of ${car.range.estimated ? "manufacturer-estimated" : "estimated"} range`);
   if (isReal(car.msrp)) details.push(`an MSRP of $${Math.round(car.msrp).toLocaleString()}`);
 
   let sentence = `The ${name} is ${subject}`;

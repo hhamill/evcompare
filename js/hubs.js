@@ -10,7 +10,7 @@ import { fieldByKey, fmtVal } from "./fields.js";
 // the compare table use, and all of them move together if the data shape ever changes.
 const val = (key, car) => fieldByKey(key).get(car);
 const num = (key, car) => { const v = val(key, car); return typeof v === "number" ? v : null; };
-const fmt = (key, v) => fmtVal(fieldByKey(key), v);
+const fmt = (key, v, car) => fmtVal(fieldByKey(key), v, car);
 
 // Formats "the longest-range is X at 364 mi" style clauses straight off the matched set, so
 // every number in the prose is derived and none of it can go stale.
@@ -19,7 +19,7 @@ function extreme(cars, key, dir) {
   if (!withVal.length) return null;
   const best = withVal.reduce((a, b) =>
     (dir === "desc" ? num(key, b) > num(key, a) : num(key, b) < num(key, a)) ? b : a);
-  return { car: best, text: fmt(key, num(key, best)) };
+  return { car: best, text: fmt(key, num(key, best), best) };
 }
 const name = car => `${car.modelYear} ${car.make} ${car.model}`;
 
@@ -67,13 +67,13 @@ const PRACTICAL_HUBS = [
     h1: "EVs with 300+ miles of range",
     pill: "300+ mi range",
     title: "Longest-Range EVs — 300+ Mile Electric Cars",
-    blurb: "Electric vehicles with an EPA-rated range of 300 miles or more.",
+    blurb: "Electric vehicles with a range of 300 miles or more.",
     match: c => { const v = num("epaRange", c); return v !== null && v >= 300; },
     highlight: "epaRange", order: "desc",
     determines: [],
     intro: (cars, total) => {
       const r = extreme(cars, "epaRange", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track are EPA-rated at 300 miles or more.`
+      return `${cars.length} of the ${total} EVs we track have a range of 300 miles or more, by EPA rating or, where marked (est.), the maker's own estimate.`
         + (r ? ` The longest is the ${name(r.car)} at ${r.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },

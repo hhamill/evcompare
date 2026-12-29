@@ -60,6 +60,9 @@ Each entry in `models` is one **trim** of one model (a single model year, e.g. "
     "wheelSizeIn": 19,                           // optional. Which wheel this figure is for, when
                                                  // `wheelSizesIn` lists more than one. See "A record is
                                                  // one trim in its base configuration" below.
+    "estimated": true,                           // optional; leave it out for an EPA figure. The number
+                                                 // is the maker's (or press) estimate and shows as
+                                                 // "450 mi (est.)". See "Estimated ranges" below.
     "source": "https://www.fueleconomy.gov/..."   // link to the EPA/fueleconomy.gov listing used, or to
                                                  // the manufacturer's own page when fueleconomy.gov has
                                                  // no entry for this exact configuration (see below)
@@ -179,6 +182,14 @@ values derived from the site's own routing:
   contradicts the value is worse than no link. Say which configuration is involved in `notes`.
   (Live examples: the Volvo EX60 P6, where EPA lists only the 22-inch car at 295mi while this record is
   the standard 20/21-inch car Volvo rates at 307mi; and the Lexus ES 350e/500e before EPA published.)
+## Estimated ranges
+
+Set `range.estimated: true` when the number is the maker's own estimate or projection ("BMW AG
+preliminary", "mfr. est. range rating", "GM-estimated") or a claim no EPA entry backs. Leave it out when
+the maker is quoting EPA ("EPA-est.", "EPA-estimated"), even if we have no EPA link for the car.
+Remove it, and update the number, source and notes, once EPA lists the car; the audit flags a record
+that has both the marker and an EPA link.
+
 ## A record is one trim in its base configuration
 
 A record is one **trim**, and a trim is a distinct drive/powertrain and equipment level — the
@@ -232,6 +243,6 @@ Two consequences worth knowing:
     use `null` for this — `null` should mean "go and look this up", and here there is nothing to
     find. Never carry a European rating into the field just because a number exists somewhere.
   - Boolean fields stay plain `true`/`false`/`null` (no N/A/Pending) — a feature is either confirmed present, confirmed absent, or unconfirmed.
-- Prefer current model year (2025 or 2026) US-market specs; 2027 models are fine to include if the manufacturer has published real (not estimated) specs and pricing. The one exception is range: an upcoming car EPA hasn't listed yet can carry the maker's own US estimate, as long as `range.source` links to the maker, `epaWindowSticker` is `null` and `notes` says it is an estimate, not an EPA rating (BMW i3, iX4 and iX5).
+- Prefer current model year (2025 or 2026) US-market specs; 2027 models are fine to include if the manufacturer has published real (not estimated) specs and pricing. The one exception is range: an upcoming car EPA hasn't listed yet can carry the maker's own US estimate, as long as `range.source` links to the maker, `epaWindowSticker` is `null` `range.estimated` is `true` and `notes` says it is an estimate, not an EPA rating (BMW i3, iX4 and iX5).
 - Keep `id` unique and kebab-case: `{make}-{model}-{year}-{trim}`.
 - `onSaleDate`: only set this when a manufacturer has stated an actual date/month (a press release, an order-bank open date, "arriving September 2026," etc.) — never estimate it. Leave `null` for vehicles already broadly available where no specific "on sale" date is meaningful.
