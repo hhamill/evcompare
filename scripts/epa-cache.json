@@ -1098,6 +1098,14 @@
     "range": 327,
     "fetchedOn": "2026-08-28"
   },
+  "50370": {
+    "year": 2027,
+    "make": "Audi",
+    "model": "S6 e-tron (20 inch wheels)",
+    "vclass": "Large Cars",
+    "range": 326,
+    "fetchedOn": "2026-12-29"
+  },
   "50372": {
     "year": 2027,
     "make": "Chevrolet",
@@ -1122,10 +1130,26 @@
     "range": 325,
     "fetchedOn": "2026-12-29"
   },
+  "50379": {
+    "year": 2027,
+    "make": "Audi",
+    "model": "Q6 Sportback e-tron quattro",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 325,
+    "fetchedOn": "2026-12-29"
+  },
   "50380": {
     "year": 2027,
     "make": "Audi",
     "model": "SQ6 e-tron (20 inch Tires)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 285,
+    "fetchedOn": "2026-12-29"
+  },
+  "50382": {
+    "year": 2027,
+    "make": "Audi",
+    "model": "SQ6 Sportback e-tron (20 inch Tires)",
     "vclass": "Standard Sport Utility Vehicle 4WD",
     "range": 285,
     "fetchedOn": "2026-12-29"

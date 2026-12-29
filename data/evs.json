@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:46d7cc1aa89bd37246a306d46834d5a23a3e081eba6f15fad1587a20d5c170e7",
+  "hash": "sha256:9584cb7c695473298e9fddaef55f96aeb662efc6aac5ad5a2054375072b42f85",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 239,
+  "count": 250,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -448,6 +448,446 @@
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50380"
       },
       "notes": "MSRP excludes destination ($1,395). Adds a passenger screen, remote parking and acoustic front door glass to the SQ6 Premium Plus. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 264 miles. Front seats have massage; the $200 Warm weather package swaps that for ventilation. Ground clearance varies with the air suspension. Hands-free highway driving comes with a 3-year trial; we couldn't find what Audi charges after that. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-q6-sportback-e-tron-2027-premium-quattro",
+      "url": "https://evcompare.org/2027/q6-sportback-e-tron/premium-quattro/",
+      "catalogId": 290,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "Q6 Sportback e-tron",
+      "trim": "Premium quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 68300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 325,
+        "wheelSizeIn": 19,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50379"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 456,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 52.9,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/q6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/q6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50379"
+      },
+      "notes": "MSRP excludes destination ($1,395). The Q6 e-tron with a lower, sloping roof and less cargo space. The range is on the standard 19-inch wheels; optional 20-inch wheels cut it to 301 miles. A panoramic sunroof is standard. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-q6-sportback-e-tron-2027-premium-plus-quattro",
+      "url": "https://evcompare.org/2027/q6-sportback-e-tron/premium-plus-quattro/",
+      "catalogId": 291,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "Q6 Sportback e-tron",
+      "trim": "Premium Plus quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 72300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 325,
+        "wheelSizeIn": 19,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50379"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 456,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 52.9,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/q6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/q6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50379"
+      },
+      "notes": "MSRP excludes destination ($1,395). Adds Bang & Olufsen audio and a 360-degree camera. The range is on the standard 19-inch wheels; optional 20-inch wheels cut it to 301 miles. Ventilated front seats come in the $1,300 Warm weather package. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-q6-sportback-e-tron-2027-prestige-quattro",
+      "url": "https://evcompare.org/2027/q6-sportback-e-tron/prestige-quattro/",
+      "catalogId": 292,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "Q6 Sportback e-tron",
+      "trim": "Prestige quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 76500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 325,
+        "wheelSizeIn": 19,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50379"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 456,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 52.9,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/q6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/q6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50379"
+      },
+      "notes": "MSRP excludes destination ($1,395). The top Q6 Sportback, adding air suspension, a passenger screen and remote parking. The range is on the standard 19-inch wheels; optional 20-inch wheels cut it to 301 miles. Ventilated front seats come in the $1,300 Warm weather package. Ground clearance varies with the air suspension. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-sq6-sportback-e-tron-2027-premium-plus-quattro",
+      "url": "https://evcompare.org/2027/sq6-sportback-e-tron/premium-plus-quattro/",
+      "catalogId": 293,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "SQ6 Sportback e-tron",
+      "trim": "Premium Plus quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 75600,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 285,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50382"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.1,
+        "horsepowerHp": 509,
+        "topSpeedMph": 143
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 53.1,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/sq6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/sq6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50382"
+      },
+      "notes": "MSRP excludes destination ($1,395). The SQ6 e-tron with a lower, sloping roof and less cargo space. Air suspension is standard. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 264 miles. Front seats have massage; the $200 Warm weather package swaps that for ventilation. Ground clearance varies with the air suspension. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-sq6-sportback-e-tron-2027-prestige-quattro",
+      "url": "https://evcompare.org/2027/sq6-sportback-e-tron/prestige-quattro/",
+      "catalogId": 294,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "SQ6 Sportback e-tron",
+      "trim": "Prestige quattro",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 79000,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 285,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50382"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.1,
+        "horsepowerHp": 509,
+        "topSpeedMph": 143
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.1,
+        "maxCubicFeet": 53.1,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/q6-e-tron/sq6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/sq6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50382"
+      },
+      "notes": "MSRP excludes destination ($1,395). Adds a passenger screen to the SQ6 Sportback Premium Plus. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 264 miles. Front seats have massage; the $200 Warm weather package swaps that for ventilation. Ground clearance varies with the air suspension. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
       "id": "audi-s-e-tron-gt-2026-premium-plus-quattro",
@@ -17966,7 +18406,7 @@
       "id": "audi-a6-e-tron-2027-premium",
       "url": "https://evcompare.org/2027/a6-e-tron/premium/",
       "catalogId": 133,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Audi",
       "model": "A6 e-tron",
       "trim": "Premium",
@@ -17975,6 +18415,182 @@
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
       "msrp": 66700,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 348,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50366"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.2,
+        "horsepowerHp": 375,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.0,
+        "maxCubicFeet": 39.9,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.6,
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50366"
+      },
+      "notes": "MSRP excludes destination ($1,395). Sold as the A6 Sportback e-tron, a sedan shape with a hatchback. The $800 Ultra package raises the range to 395 miles. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-a6-e-tron-2027-premium-quattro",
+      "url": "https://evcompare.org/2027/a6-e-tron/premium-quattro/",
+      "catalogId": 297,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "A6 e-tron",
+      "trim": "Premium quattro",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 68700,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 327,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50367"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 456,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 26.0,
+        "maxCubicFeet": 39.9,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.6,
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50367"
+      },
+      "notes": "MSRP excludes destination ($1,395). Sold as the A6 Sportback e-tron, a sedan shape with a hatchback. All-wheel drive takes range from 348 to 327 miles and cuts 0-60 from 5.2 to 4.3 seconds. The $800 Ultra package raises the range to 360 miles. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-a6-e-tron-2027-premium-plus",
+      "url": "https://evcompare.org/2027/a6-e-tron/premium-plus/",
+      "catalogId": 298,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "A6 e-tron",
+      "trim": "Premium Plus",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 70600,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -18017,8 +18633,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Adaptive cruise assist plus",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -18026,35 +18642,33 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": false,
-        "heatedSteeringWheel": false,
-        "heatedRearSeats": false
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": null,
+        "rearCubicFeet": 26.0,
         "maxCubicFeet": 39.9,
         "frunkCubicFeet": 1
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 0,
       "groundClearanceIn": 5.6,
       "links": {
         "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/",
-        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/2027/features-specs/",
+        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50366"
       },
-      "notes": "New sedan nameplate on Audi's PPE platform (shared with Q6 e-tron/Porsche Macan Electric), sold in the US as the A6 Sportback e-tron (fastback body). Single rear motor base trim. Level 2 charging is 11 kW. Cargo figure (39.9 cu ft) is with the rear seats folded."
+      "notes": "MSRP excludes destination ($1,395). Sold as the A6 Sportback e-tron, a sedan shape with a hatchback. Adds heated rear seats, Bang & Olufsen audio and a 360-degree camera. Ventilated front seats come in the $1,150 Warm weather package. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
       "id": "audi-a6-e-tron-2027-premium-plus-quattro",
       "url": "https://evcompare.org/2027/a6-e-tron/premium-plus-quattro/",
       "catalogId": 134,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Audi",
       "model": "A6 e-tron",
       "trim": "Premium Plus quattro",
@@ -18062,7 +18676,7 @@
       "bodyStyle": "Sedan",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
-      "msrp": 72000,
+      "msrp": 72600,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -18083,7 +18697,7 @@
       },
       "performance": {
         "zeroTo60Sec": 4.3,
-        "horsepowerHp": 466,
+        "horsepowerHp": 456,
         "topSpeedMph": 130
       },
       "charging": {
@@ -18105,8 +18719,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Adaptive cruise assist plus",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -18114,29 +18728,375 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.0,
+        "maxCubicFeet": 39.9,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.6,
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50367"
+      },
+      "notes": "MSRP excludes destination ($1,395). Sold as the A6 Sportback e-tron, a sedan shape with a hatchback. Adds heated rear seats, Bang & Olufsen audio and a 360-degree camera. All-wheel drive takes range from 348 to 327 miles and cuts 0-60 from 5.2 to 4.3 seconds. Ventilated front seats come in the $1,150 Warm weather package. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-a6-e-tron-2027-prestige",
+      "url": "https://evcompare.org/2027/a6-e-tron/prestige/",
+      "catalogId": 299,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "A6 e-tron",
+      "trim": "Prestige",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 75200,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 348,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50366"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.2,
+        "horsepowerHp": 375,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.0,
+        "maxCubicFeet": 39.9,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50366"
+      },
+      "notes": "MSRP excludes destination ($1,395). Sold as the A6 Sportback e-tron, a sedan shape with a hatchback. The top A6 e-tron, adding air suspension, a head-up display, a passenger screen and remote parking. Ventilated front seats come in the $1,150 Warm weather package. Ground clearance varies with the air suspension. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-a6-e-tron-2027-prestige-quattro",
+      "url": "https://evcompare.org/2027/a6-e-tron/prestige-quattro/",
+      "catalogId": 300,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "A6 e-tron",
+      "trim": "Prestige quattro",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 77200,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 327,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50367"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.3,
+        "horsepowerHp": 456,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.0,
+        "maxCubicFeet": 39.9,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50367"
+      },
+      "notes": "MSRP excludes destination ($1,395). Sold as the A6 Sportback e-tron, a sedan shape with a hatchback. The top A6 e-tron, adding air suspension, a head-up display, a passenger screen and remote parking. All-wheel drive takes range from 348 to 327 miles and cuts 0-60 from 5.2 to 4.3 seconds. Ventilated front seats come in the $1,150 Warm weather package. Ground clearance varies with the air suspension. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-s6-e-tron-2027-premium-plus-quattro",
+      "url": "https://evcompare.org/2027/s6-e-tron/premium-plus-quattro/",
+      "catalogId": 295,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "S6 e-tron",
+      "trim": "Premium Plus quattro",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 79600,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 326,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50370"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.7,
+        "horsepowerHp": 543,
+        "topSpeedMph": 149
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
         20,
         21
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": false,
+        "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": false
+        "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": null,
+        "rearCubicFeet": 26.0,
         "maxCubicFeet": 39.9,
         "frunkCubicFeet": 1
       },
-      "towCapacityLbs": null,
-      "groundClearanceIn": 5.6,
+      "towCapacityLbs": 0,
+      "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/",
-        "review": "https://www.edmunds.com/audi/a6-sportback-e-tron/2027/features-specs/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50367"
+        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/s6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/s6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50370"
       },
-      "notes": "New sedan nameplate on Audi's PPE platform (shared with Q6 e-tron/Porsche Macan Electric), sold in the US as the A6 Sportback e-tron (fastback body). Level 2 charging is 11 kW. Cargo figure (39.9 cu ft) is with the rear seats folded."
+      "notes": "MSRP excludes destination ($1,395). Sold as the S6 Sportback e-tron, the quicker version of the A6 e-tron. Air suspension and ventilated Nappa leather front seats are standard. The range is on the standard 20-inch wheels; 21-inch wheels cut it to 311 miles. Ground clearance varies with the air suspension. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+    },
+    {
+      "id": "audi-s6-e-tron-2027-prestige-quattro",
+      "url": "https://evcompare.org/2027/s6-e-tron/prestige-quattro/",
+      "catalogId": 296,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Audi",
+      "model": "S6 e-tron",
+      "trim": "Prestige quattro",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 83300,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 94.4,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 326,
+        "wheelSizeIn": 20,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50370"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.7,
+        "horsepowerHp": 543,
+        "topSpeedMph": 149
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Adaptive cruise assist plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 26.0,
+        "maxCubicFeet": 39.9,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://www.audiusa.com/en/models/a6-e-tron/s6-sportback-e-tron/2027/overview/",
+        "review": "https://www.edmunds.com/audi/s6-sportback-e-tron/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50370"
+      },
+      "notes": "MSRP excludes destination ($1,395). Adds a head-up display, a passenger screen and remote parking to the S6 Premium Plus. The range is on the standard 20-inch wheels; 21-inch wheels cut it to 311 miles. Ground clearance varies with the air suspension. Audi offers hands-free highway driving with a 3-year trial but doesn't say which trims have it, so check with a dealer; we couldn't find the price after the trial. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
       "id": "mercedes-benz-g-class-2027-g580-electric",

@@ -3179,6 +3179,20 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Audi Sportbacks, S6 and A6 (2026-12-29)
+
+- **Added**: Q6 Sportback e-tron (Premium, Premium Plus, Prestige), SQ6 Sportback e-tron and S6 e-tron (Premium Plus, Prestige).
+  Prices from Audi's 2027 release and builder. All 2027s
+- **A6 e-tron**: now all six trims (three levels, rear- or all-wheel drive). The old quattro entry had 466 hp (456), $72,000
+  ($72,600), no heated rear or ventilated seats (heated rear is standard, ventilated is optional) and 19- and 21-inch wheels (20 only)
+- Audi's S6 newsroom page says $76,600; its release, model page and builder all say $79,600
+- KBB lists heated rear seats and wheel as standard on the A6 Premium; Audi's builder lists only heated front seats, so both are "no"
+- [ ] Hands-free by trim. Audi's model pages offer it on the A6, S6 and both Sportbacks but don't say which trims. Only the Q6 SUV
+  Premium Plus list names it. Set to yes on Premium Plus and Prestige by the same pattern, no on Premium
+- [ ] Ground clearance of the Q6 Sportback Premium and Premium Plus, and front trunk size of both Sportbacks. No source found
+- [ ] Heated steering wheel: Audi's builder doesn't state it for the A6, S6 or Sportbacks. S6 from KBB, both Sportbacks from Edmunds,
+  A6 carried over
+
 ## Audi Q6, SQ6 and e-tron GT (2026-12-29)
 
 - **Q6 e-tron 2027**: Premium, Premium Plus, Prestige. **SQ6 2027**: Premium Plus, Prestige (there is no SQ6 Premium). Prices from
@@ -3187,8 +3201,8 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Usable battery is 94.4 kWh**, not 100, which is gross. Q6 tow rating is 4,400 lb (Edmunds, iSeeCars), not 4,000
 - **The charging adapter is $200**, not included (Audi's FAQ). Fixed on all Audis, the A6 included
 - [ ] Price of hands-free driving after Audi's 3-year trial
-- [ ] Add the Q6 Sportback ($68,300 / $72,300 / $76,500; EPA 50379, 50378) and SQ6 Sportback ($75,600 / $79,000; EPA 50382, 50383)
-- [ ] A6 e-tron: check trims, prices and hands-free against the same release, and add the S6 ($79,600; EPA 50370, 50371)
+- [x] Q6 and SQ6 Sportback added, see above
+- [x] A6 e-tron rechecked and S6 added, see above
 - [ ] S e-tron GT MY2027, if Audi releases one
 - [ ] Porsche shows its adapter as included too. Check when rebasing
 
@@ -3746,6 +3760,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **290** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 289 to the Audis). The audit now flags reuse.
+  have reused it. The next id is **301** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
