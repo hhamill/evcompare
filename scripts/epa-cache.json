@@ -1330,6 +1330,22 @@
     "range": 221,
     "fetchedOn": "2026-12-28"
   },
+  "50654": {
+    "year": 2027,
+    "make": "Lucid",
+    "model": "Gravity GT w/21F22R wheels (2R)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 407,
+    "fetchedOn": "2026-12-28"
+  },
+  "50658": {
+    "year": 2027,
+    "make": "Lucid",
+    "model": "Gravity Touring w/20F21R wheels",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 337,
+    "fetchedOn": "2026-12-28"
+  },
   "50689": {
     "year": 2027,
     "make": "Subaru",
@@ -1408,6 +1424,38 @@
     "model": "Equinox EV FWD",
     "vclass": "Small Sport Utility Vehicle 2WD",
     "range": 319,
+    "fetchedOn": "2026-12-28"
+  },
+  "50844": {
+    "year": 2027,
+    "make": "Lucid",
+    "model": "Air G Touring XR AWD with 20 inch wheels",
+    "vclass": "Large Cars",
+    "range": 480,
+    "fetchedOn": "2026-12-28"
+  },
+  "50846": {
+    "year": 2027,
+    "make": "Lucid",
+    "model": "Air Pure RWD with 19 inch wheels",
+    "vclass": "Large Cars",
+    "range": 420,
+    "fetchedOn": "2026-12-28"
+  },
+  "50848": {
+    "year": 2027,
+    "make": "Lucid",
+    "model": "Air Sapphire AWD",
+    "vclass": "Large Cars",
+    "range": 427,
+    "fetchedOn": "2026-12-28"
+  },
+  "50849": {
+    "year": 2027,
+    "make": "Lucid",
+    "model": "Air Touring AWD with 19 inch wheels",
+    "vclass": "Large Cars",
+    "range": 431,
     "fetchedOn": "2026-12-28"
   },
   "50863": {

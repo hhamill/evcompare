@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:8172f5d12afbcb5f288652e12c28e598beaf1e9dfa8dcea479fb69aecc2bf8f1",
+  "hash": "sha256:7c4400939d98a7e870e485c4598f4e34f471ddcc858ff864854ed5b0910b2bee",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 192,
+  "count": 195,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -10042,14 +10042,14 @@
       "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds synthetic suede trim, second-row seats with heating, ventilation and footrests, a heated third row, Mark Levinson audio and 22-inch wheels to the Premium Touring. The larger wheels cut its range. Lexus plans a dealer-installed upgrade in 2027 that raises it to 402 hp and a 5.2-second 0-60. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump."
     },
     {
-      "id": "lucid-air-2025-pure-rwd",
-      "url": "https://evcompare.org/2025/air/pure-rwd/",
+      "id": "lucid-air-2027-pure-rwd",
+      "url": "https://evcompare.org/2027/air/pure-rwd/",
       "catalogId": 71,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lucid",
       "model": "Air",
       "trim": "Pure RWD",
-      "modelYear": 2025,
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
@@ -10070,7 +10070,7 @@
       },
       "range": {
         "epaMiles": 420,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48374"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50846"
       },
       "performance": {
         "zeroTo60Sec": 4.5,
@@ -10080,7 +10080,7 @@
       "charging": {
         "portType": "CCS1",
         "superchargerAccess": true,
-        "maxDcKw": null,
+        "maxDcKw": 250,
         "level2Kw": 19.2,
         "vehicleToLoad": false,
         "heatPump": true,
@@ -10102,42 +10102,124 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20
+        19
       ],
       "seats": {
-        "leatherAvailable": true,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 22.1,
-        "maxCubicFeet": null,
+        "maxCubicFeet": 64.8,
         "frunkCubicFeet": 10
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": 4.9,
+      "groundClearanceIn": 5.6,
       "links": {
         "manufacturerSpec": "https://lucidmotors.com/air-pure",
-        "review": "https://www.cars.com/research/lucid-air-2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48374"
+        "review": "https://www.edmunds.com/lucid/air/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50846"
       },
-      "notes": "Lucid states ~17 minutes to add 200 miles of DC charging for Pure, without a peak kW figure (Touring is rated 250 kW, Grand Touring 300 kW, on larger/higher-voltage packs). Uses DreamDrive advanced driver assistance (Level 2); DreamDrive Pro hands-free highway assist is an optional upgrade, not a self-driving system. Charge port is CCS1 — no native NACS port as of the 2026 model year."
+      "notes": "MSRP excludes destination. The entry Air and the only rear-wheel-drive one. Heated front seats are standard, and the seats are synthetic leather. The optional 20-inch wheels drop the range to 372 miles. Lucid's hands-free system isn't offered on the Pure. Superchargers need Lucid's $220 adapter and charge the Air at up to 50 kW, far below its peak."
     },
     {
-      "id": "lucid-air-2025-grand-touring-awd",
-      "url": "https://evcompare.org/2025/air/grand-touring-awd/",
-      "catalogId": 72,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "lucid-air-2027-touring-awd",
+      "url": "https://evcompare.org/2027/air/touring-awd/",
+      "catalogId": 241,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lucid",
       "model": "Air",
-      "trim": "Grand Touring AWD",
-      "modelYear": 2025,
+      "trim": "Touring AWD",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
-      "msrp": 112400,
+      "msrp": 79900,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 92,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 431,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50849"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.4,
+        "horsepowerHp": 620,
+        "topSpeedMph": 140
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 250,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 220 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Hands-Free Drive Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 22.1,
+        "maxCubicFeet": 64.8,
+        "frunkCubicFeet": 10
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.6,
+      "links": {
+        "manufacturerSpec": "https://lucidmotors.com/air-touring",
+        "review": "https://www.edmunds.com/lucid/air/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50849"
+      },
+      "notes": "MSRP excludes destination. Adds a second motor, all-wheel drive and a larger battery to the Pure. The optional 20-inch wheels drop the range to 396 miles. Leather and ventilated front seats are options, and heated rear seats and a heated steering wheel come in a $3,000 package. Hands-Free Drive Assist comes with the $6,750 DreamDrive Pro option. It steers hands-free on compatible highways, under your supervision. Superchargers need Lucid's $220 adapter and charge the Air at up to 50 kW, far below its peak."
+    },
+    {
+      "id": "lucid-air-2027-grand-touring-awd",
+      "url": "https://evcompare.org/2027/air/grand-touring-awd/",
+      "catalogId": 72,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Grand Touring AWD",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 114900,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -10153,8 +10235,8 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 512,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48371"
+        "epaMiles": 480,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50844"
       },
       "performance": {
         "zeroTo60Sec": 3,
@@ -10177,8 +10259,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Hands-Free Drive Assist",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -10186,39 +10268,121 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 22.1,
+        "maxCubicFeet": 64.8,
+        "frunkCubicFeet": 10
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.6,
+      "links": {
+        "manufacturerSpec": "https://lucidmotors.com/air-grand-touring",
+        "review": "https://www.edmunds.com/lucid/air/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50844"
+      },
+      "notes": "MSRP excludes destination. The longest-range Air. Lucid advertises 512 miles, which needs the no-charge 19-inch wheels; the 480 shown is for the standard 20-inch ones, and the 21-inch option drops it to 446. Heated, ventilated and massaging front seats and heated rear seats are standard. Leather is an option. Hands-Free Drive Assist comes with the $6,750 DreamDrive Pro option. It steers hands-free on compatible highways, under your supervision. Superchargers need Lucid's $220 adapter and charge the Air at up to 50 kW, far below its peak."
+    },
+    {
+      "id": "lucid-air-2027-sapphire-awd",
+      "url": "https://evcompare.org/2027/air/sapphire-awd/",
+      "catalogId": 242,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Sapphire AWD",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 249000,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 118,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 427,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50848"
+      },
+      "performance": {
+        "zeroTo60Sec": 1.89,
+        "horsepowerHp": 1234,
+        "topSpeedMph": 205
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 300,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 220 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Hands-Free Drive Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
         20,
         21
       ],
       "seats": {
         "leatherAvailable": true,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 22.1,
-        "maxCubicFeet": null,
+        "maxCubicFeet": 64.8,
         "frunkCubicFeet": 10
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 4.9,
       "links": {
-        "manufacturerSpec": "https://lucidmotors.com/air-grand-touring",
-        "review": "https://www.cars.com/research/lucid-air-2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48371"
+        "manufacturerSpec": "https://lucidmotors.com/air-sapphire",
+        "review": "https://www.edmunds.com/lucid/air/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50848"
       },
-      "notes": "819 hp / 885 lb-ft, 900V+ platform, up to 300 kW DC charging. 20-way power/ventilated/massage front seats standard. Lucid's current configurator lists a higher starting price reflecting a newer model-year update; $112,400 shown here is the 2025 model-year price."
+      "notes": "MSRP excludes destination. The three-motor performance Air, sold fully equipped. Leather, heated, ventilated and massaging front seats, heated rear seats and DreamDrive Pro with Hands-Free Drive Assist are all standard. It steers hands-free on compatible highways, under your supervision. Range is with the standard wheel covers fitted. It has 20-inch front and 21-inch rear wheels. Superchargers need Lucid's $220 adapter and charge the Air at up to 50 kW, far below its peak."
     },
     {
-      "id": "lucid-gravity-2026-grand-touring-awd",
-      "url": "https://evcompare.org/2026/gravity/grand-touring-awd/",
+      "id": "lucid-gravity-2027-grand-touring-awd",
+      "url": "https://evcompare.org/2027/gravity/grand-touring-awd/",
       "catalogId": 73,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lucid",
       "model": "Gravity",
       "trim": "Grand Touring AWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
@@ -10238,8 +10402,8 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 437,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50029"
+        "epaMiles": 407,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50654"
       },
       "performance": {
         "zeroTo60Sec": 3.4,
@@ -10251,18 +10415,18 @@
         "superchargerAccess": true,
         "maxDcKw": 400,
         "level2Kw": 19.2,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
         "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Hands-Free Drive Assist",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -10270,30 +10434,111 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
         21,
-        22,
-        23
+        22
       ],
       "seats": {
-        "leatherAvailable": null,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 42,
-        "maxCubicFeet": 120,
+        "rearCubicFeet": 21.3,
+        "maxCubicFeet": 111.9,
         "frunkCubicFeet": 8.1
       },
       "towCapacityLbs": 6000,
       "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://www.lucidmotors.com/gravity",
-        "review": "https://www.edmunds.com/car-news/2026-lucid-gravity-grand-touring-tested-review.html",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50029"
+        "manufacturerSpec": "https://lucidmotors.com/gravity",
+        "review": "https://www.edmunds.com/lucid/gravity/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50654"
       },
-      "notes": "3-row/7-seat configuration. EPA range varies 386-450 mi depending on wheel size (20\"-23\") and 2-row vs. 3-row configuration; 437 mi shown here is for the 3-row layout on standard 20\"F/21\"R wheels. Ground clearance is adjustable via air suspension (roughly 5.2-9.3 in), so no single figure is published. DreamDrive Pro is a supervised highway driver-assist package, not an unsupervised self-driving product."
+      "notes": "MSRP excludes destination. The longest-range Gravity. Lucid advertises 450 miles, which needs the no-charge 20/21-inch wheels; the 407 shown is for the standard 21-inch front, 22-inch rear wheels. EPA rates the three-row version at 386 miles on the same wheels. Heated front and second-row seats and a heated steering wheel are standard. Leather and ventilated, massaging front seats are options. The AC outlets supply 1.8 kW each and are standard. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 6,000 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
+    },
+    {
+      "id": "lucid-gravity-2027-gt-s-awd",
+      "url": "https://evcompare.org/2027/gravity/gt-s-awd/",
+      "catalogId": 243,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lucid",
+      "model": "Gravity",
+      "trim": "GT-S AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 125900,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": null,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 373,
+        "source": "https://lucidmotors.com/gravity-gt-s"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.1,
+        "horsepowerHp": 1070,
+        "topSpeedMph": 155
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
+        "level2Kw": 19.2,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Hands-Free Drive Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 21.3,
+        "maxCubicFeet": 111.9,
+        "frunkCubicFeet": 8.1
+      },
+      "towCapacityLbs": 6000,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://lucidmotors.com/gravity-gt-s",
+        "review": "https://www.edmunds.com/lucid/gravity/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination. The performance Gravity, new for 2027 and sold only in the US. Rear-wheel steering, three-chamber air suspension, heated and ventilated front seats and heated second-row seats are standard. Leather is a $1,300 option. The 373-mile range is Lucid's projection on 21-inch front, 22-inch rear wheels with covers; 22/23-inch wheels cost nothing extra. EPA hasn't listed the GT-S yet. Lucid doesn't publish its battery size or peak charging power. The AC outlets supply 1.8 kW each and are standard. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 6,000 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
     },
     {
       "id": "mini-countryman-electric-2025-se-all4",
@@ -15501,24 +15746,24 @@
       "notes": "MSRP excludes the $1,525 destination fee. Adds a panoramic glass roof, ventilated front seats, heated rear seats and 20-inch wheels to the Sport. Seats are StarTex synthetic leather. The 0-60 time is Edmunds' test result. Not rated to tow in the US. No front trunk. Traffic Jam Assist steers hands-free up to 25 mph on most major highways; after a 3-month trial it needs a subscription, $15 a month."
     },
     {
-      "id": "lucid-gravity-2026-touring-awd",
-      "url": "https://evcompare.org/2026/gravity/touring-awd/",
+      "id": "lucid-gravity-2027-touring-awd",
+      "url": "https://evcompare.org/2027/gravity/touring-awd/",
       "catalogId": 143,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lucid",
       "model": "Gravity",
       "trim": "Touring AWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 81525,
+      "msrp": 79900,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
-      "isThreeRow": false,
-      "seatingRows": 2,
-      "maxPassengers": 5,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
       "builtInBoosterSeats": false,
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
@@ -15529,7 +15774,7 @@
       },
       "range": {
         "epaMiles": 337,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50221"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50658"
       },
       "performance": {
         "zeroTo60Sec": 4,
@@ -15541,18 +15786,18 @@
         "superchargerAccess": true,
         "maxDcKw": 300,
         "level2Kw": 19.2,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
         "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Hands-Free Drive Assist",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -15564,24 +15809,24 @@
         21
       ],
       "seats": {
-        "leatherAvailable": null,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": null,
+        "rearCubicFeet": 21.3,
         "maxCubicFeet": 111.9,
         "frunkCubicFeet": 8.1
       },
-      "towCapacityLbs": 5999,
+      "towCapacityLbs": 3500,
       "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://www.lucidmotors.com/gravity",
-        "review": "https://www.edmunds.com/car-news/2026-lucid-gravity-touring-debut-first-look.html",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50221"
+        "manufacturerSpec": "https://lucidmotors.com/gravity",
+        "review": "https://www.edmunds.com/lucid/gravity/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50658"
       },
-      "notes": "Cheaper entry point below the Grand Touring — same Gravity body/platform but a smaller 89 kWh pack (vs. Grand Touring's 123 kWh) and single-tier motor output. Base configuration is the 5-seat/2-row layout (111.9 cu ft folded); a 7-seat/3-row option also exists (106.2 cu ft folded). Ground clearance is adjustable via air suspension, so no single figure is published. Public sources for this trim are limited on top speed: Lucid publishes one for the Grand Touring but not the Touring, and the two have different power outputs, so the Grand Touring's figure is not carried across."
+      "notes": "MSRP excludes destination. The entry Gravity, with a smaller battery. Heated front seats are standard. Leather and ventilated, massaging front seats are options, and heated rear seats and a heated steering wheel come in a $2,900 package. The AC outlets supply 1.8 kW each and come with the $600 Power Package. Wheels are 20-inch front, 21-inch rear. Lucid doesn't publish a top speed for the Touring. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 3,500 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
     },
     {
       "id": "toyota-bz-woodland-2027-woodland",

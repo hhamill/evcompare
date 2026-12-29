@@ -1834,7 +1834,7 @@ Recovery heat pump as the Silverado and Sierra — a platform fact, corroborated
 - [ ] 2025 Fiat 500e — (500e)RED · _heat pump_ — **sources contradict each other**, see below
 - [ ] 2026 Tesla Model S — AWD · _top speed_ — **sources contradict each other**
 - [ ] 2026 Tesla Model S — Plaid AWD · _top speed_ — **sources contradict each other**
-- [ ] 2026 Lucid Gravity — Touring AWD · _top speed_ — Lucid's own Touring spec sheet would settle
+- [ ] 2027 Lucid Gravity — Touring AWD · _top speed_ — Lucid's own Touring spec sheet would settle
       it but the attachment returns only navigation; do **not** copy the Grand Touring's 155 mph
 - [ ] 2025 Rivian R1T — Adventure Dual-Motor AWD (Large Pack) · _top speed_
 - [ ] 2027 Rivian R2 — Premium AWD · _heat pump + top speed_
@@ -1936,7 +1936,7 @@ Every other top speed in the file is a whole number. 103.8 is 167 km/h unrounded
 that escaped the house convention. Both Niro trims carry it. Round it, or replace it with Kia's
 US figure.
 
-### 4. Lucid Gravity Touring tows 5,999 lb
+### 4. Lucid Gravity Touring tows 5,999 lb (fixed 2026-12-28: Lucid says 3,500)
 
 Its Grand Touring sibling is 6,000. A one-pound difference is not a real specification.
 
@@ -3179,6 +3179,28 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Lucid batch (2026-12-28)
+
+Air rebased to MY2027 with the Touring and Sapphire added (2 trims to 4), and the Gravity rebased with the new GT-S
+(2 trims to 3). Sources are Lucid's comparison pages, its configurator and its owner's manuals. EPA ids and ranges
+were read from Energy Star.
+
+- **Ranges are lower than Lucid advertises on two trims**, because we use the standard wheel. The Air Grand Touring
+  comes on 20-inch wheels (480 mi, not 512) and the Gravity Grand Touring on 21/22-inch ones (407, not 450). The
+  smaller wheels are a no-charge choice on both, and the notes say so.
+- **Gravity Touring towing** is 3,500 lb, not 5,999.
+- **Gravity cargo**: our 120 cu ft included the front trunk. It is 111.9 plus 8.1.
+- **Gravity third row** is an option on every trim. All three are marked three-row, like the EQS SUV, and the notes give
+  its price. The Touring was marked two-row before.
+- **Hands-free driving** was marked "no" on every Lucid. It comes with DreamDrive Pro: standard on the Sapphire, a
+  $6,750 one-time option on the others, not offered on the Air Pure.
+- **Gravity AC outlets** supply 1.8 kW each (owner's manual), so V2L is yes. The Air only charges other EVs.
+- **Air ground clearance**: 4.9 in is the Sapphire's; the others are 5.6 (owner's manuals).
+- **Air batteries** (84, 92, 117, 118 kWh) are from Lucid's 2024 and 2025 material. The 2027 pages give only module
+  counts, and those match.
+- [ ] Gravity GT-S: battery size, peak charging power and an EPA link. Articles say 123 kWh and 400 kW; Lucid doesn't
+- [ ] Gravity Touring top speed: third-party sites say 135 or 155 mph; Lucid doesn't publish one
+
 ## Lexus batch (2026-12-28)
 
 RZ rebased to MY2027 (2 trims to 6), TZ added (3 trims), and the ES filled out with its Luxury grades (2 trims to 4).
@@ -3440,8 +3462,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Kia EV6** MY2026 → MY2027: done 2026-12-28, now all 7 trims (see "Kia batch" above)
 - [x] **Kia EV9** MY2026 → MY2027: done 2026-12-28, now all 5 trims (see "Kia batch" above)
 - [x] **Lexus RZ** MY2026 → MY2027: done 2026-12-28, all 6 trims (see "Lexus batch" above)
-- [ ] **Lucid Air** MY2025 → MY2027: prices unchanged
-- [ ] **Lucid Gravity** MY2026 → MY2027: Touring $79,900, Grand Touring $98,900
+- [x] **Lucid Air** MY2025 → MY2027: done 2026-12-28, all 4 trims (see "Lucid batch" above)
+- [x] **Lucid Gravity** MY2026 → MY2027: done 2026-12-28, all 3 trims (see "Lucid batch" above)
 - [ ] **MINI Countryman Electric** MY2025 → MY2027: SE ALL4 from $45,200, 216 mi
 - [ ] **Mercedes-Benz CLA** MY2026 → MY2027: EPA lists it
 - [ ] **Mercedes-Benz EQE SUV** MY2025 → MY2027: from $64,950; EPA lists 320+, not our 350+/500
@@ -3508,6 +3530,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **241** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ). The audit now flags reuse.
+  have reused it. The next id is **244** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
