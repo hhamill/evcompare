@@ -3179,6 +3179,23 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## MINI batch (2026-12-28)
+
+Countryman Electric rebased to MY2027 and split into the two trims MINI sells, Signature Plus and Iconic (1 trim to 2).
+Sources are miniusa.com's specs page and configurator, MINI's March 2026 release and the 2025 US owner's manual for the
+SE. EPA ids and ranges were read from Energy Star.
+
+- **Cargo was wrong**: 24.8 / 56.2 cu ft, not 16.2 / 51.2, which look like European figures.
+- **Level 2 charging** is 9.6 kW (MINI's US press kit, November 2024), not 7.4. Many sites say 11, which is the European figure.
+- **Hands-free driving** was marked "no". MINI's website only says "Level 2", but the US manual (pages 242 to 244) has
+  you take your hands off the wheel to activate Assisted Driving Mode Plus, below about 40 mph. It comes with
+  Comfort Package Max, $2,400 on Signature Plus and $900 on Iconic.
+- **Range** is 216 mi (EPA 50374). MINI's configurator still shows the 2025 figure of 212. EPA lists 214 on 19-inch wheels (50664).
+- **No heated rear seats and no front trunk**: neither appears in MINI's equipment list or the manual.
+- [ ] The manual read was the 2025 edition; check the 2027 one if MINI posts it
+- [ ] BMW i5, i7 and iX3 are marked "no" for hands-free, and `SCHEMA.md` calls BMW Driving Assistant Professional
+  hands-on. This MINI uses BMW's system, so check BMW's US manuals when those cars are rebased
+
 ## Lucid batch (2026-12-28)
 
 Air rebased to MY2027 with the Touring and Sapphire added (2 trims to 4), and the Gravity rebased with the new GT-S
@@ -3464,7 +3481,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Lexus RZ** MY2026 → MY2027: done 2026-12-28, all 6 trims (see "Lexus batch" above)
 - [x] **Lucid Air** MY2025 → MY2027: done 2026-12-28, all 4 trims (see "Lucid batch" above)
 - [x] **Lucid Gravity** MY2026 → MY2027: done 2026-12-28, all 3 trims (see "Lucid batch" above)
-- [ ] **MINI Countryman Electric** MY2025 → MY2027: SE ALL4 from $45,200, 216 mi
+- [x] **MINI Countryman Electric** MY2025 → MY2027: done 2026-12-28, both trims (see "MINI batch" above)
 - [ ] **Mercedes-Benz CLA** MY2026 → MY2027: EPA lists it
 - [ ] **Mercedes-Benz EQE SUV** MY2025 → MY2027: from $64,950; EPA lists 320+, not our 350+/500
 - [ ] **Mercedes-Benz EQS SUV** MY2025 → MY2027: from $89,950; EPA lists 400 and 550 4MATIC, not our 450+/580
@@ -3530,6 +3547,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **244** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids). The audit now flags reuse.
+  have reused it. The next id is **245** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

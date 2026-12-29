@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:7c4400939d98a7e870e485c4598f4e34f471ddcc858ff864854ed5b0910b2bee",
+  "hash": "sha256:db0d0bfde801dec77b4711bb815488154567bece425bc2c5bd7f396dc4deb0d9",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 195,
+  "count": 196,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -10541,14 +10541,14 @@
       "notes": "MSRP excludes destination. The performance Gravity, new for 2027 and sold only in the US. Rear-wheel steering, three-chamber air suspension, heated and ventilated front seats and heated second-row seats are standard. Leather is a $1,300 option. The 373-mile range is Lucid's projection on 21-inch front, 22-inch rear wheels with covers; 22/23-inch wheels cost nothing extra. EPA hasn't listed the GT-S yet. Lucid doesn't publish its battery size or peak charging power. The AC outlets supply 1.8 kW each and are standard. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 6,000 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
     },
     {
-      "id": "mini-countryman-electric-2025-se-all4",
-      "url": "https://evcompare.org/2025/countryman-electric/se-all4/",
+      "id": "mini-countryman-electric-2027-se-all4-signature-plus",
+      "url": "https://evcompare.org/2027/countryman-electric/se-all4-signature-plus/",
       "catalogId": 74,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "MINI",
       "model": "Countryman Electric",
-      "trim": "SE ALL4",
-      "modelYear": 2025,
+      "trim": "SE ALL4 Signature Plus",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -10568,8 +10568,8 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 212,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48398"
+        "epaMiles": 216,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50374"
       },
       "performance": {
         "zeroTo60Sec": 5.4,
@@ -10580,10 +10580,10 @@
         "portType": "CCS1",
         "superchargerAccess": true,
         "maxDcKw": 130,
-        "level2Kw": 7.4,
+        "level2Kw": 9.6,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 175 }
+        "nacsAdapter": { "available": true, "costUsd": 185 }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -10592,8 +10592,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Assisted Driving Mode Plus",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -10601,28 +10601,110 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        18,
-        19
+        18
       ],
       "seats": {
-        "leatherAvailable": null,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 16.2,
-        "maxCubicFeet": 51.2,
-        "frunkCubicFeet": null
+        "rearCubicFeet": 24.8,
+        "maxCubicFeet": 56.2,
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 2645,
       "groundClearanceIn": 7.4,
       "links": {
-        "manufacturerSpec": "https://www.miniusa.com/model/electric-vehicles/countryman.html",
-        "review": "https://www.cars.com/articles/2025-mini-countryman-se-all4-quick-spin-now-fully-electric-507768/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48398"
+        "manufacturerSpec": "https://www.miniusa.com/model/electric-vehicles/countryman/specs.html",
+        "review": "https://www.edmunds.com/mini/countryman/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50374"
       },
-      "notes": "US market gets only the dual-motor AWD variant (badged SE ALL4) — the lower-power single-motor FWD 'Countryman E' sold in Europe isn't offered here. EPA range is 212 mi on standard 18-inch wheels, 204 mi on optional 19-inch wheels. The new-generation MINI Cooper SE (Hardtop) electric hatchback isn't currently sold in the US (China-built, blocked by tariffs as of 2025-2026)."
+      "notes": "MSRP excludes destination ($1,350). The entry Countryman Electric, with all-wheel drive, a panoramic roof, a head-up display and a heated steering wheel standard. Hands-free driving comes with the $2,400 Comfort Package Max. It steers hands-free in traffic jams on select highways, below about 40 mph and under your supervision. The seats are synthetic leather and cloth, and the front ones are heated. The optional 19-inch wheels drop the range to 214 miles. Towing 2,645 lb needs the trailer hitch, a $750 option that is also part of the Favoured Style. Tesla Superchargers need the MINI-approved Lectron adapter, sold separately."
+    },
+    {
+      "id": "mini-countryman-electric-2027-se-all4-iconic",
+      "url": "https://evcompare.org/2027/countryman-electric/se-all4-iconic/",
+      "catalogId": 244,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "MINI",
+      "model": "Countryman Electric",
+      "trim": "SE ALL4 Iconic",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 48600,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 64.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 216,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50374"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.4,
+        "horsepowerHp": 308,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 130,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 185 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Assisted Driving Mode Plus",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 24.8,
+        "maxCubicFeet": 56.2,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 2645,
+      "groundClearanceIn": 7.4,
+      "links": {
+        "manufacturerSpec": "https://www.miniusa.com/model/electric-vehicles/countryman/specs.html",
+        "review": "https://www.edmunds.com/mini/countryman/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50374"
+      },
+      "notes": "MSRP excludes destination ($1,350). Adds power front seats with driver massage, Harman Kardon sound, augmented-reality navigation, self-parking and tinted rear windows to the Signature Plus. Hands-free driving comes with the $900 Comfort Package Max. It steers hands-free in traffic jams on select highways, below about 40 mph and under your supervision. The seats are synthetic leather and cloth, and the front ones are heated. The optional 19-inch wheels drop the range to 214 miles. Towing 2,645 lb needs the trailer hitch, a $750 option that is also part of the Favoured Style. Tesla Superchargers need the MINI-approved Lectron adapter, sold separately."
     },
     {
       "id": "mercedes-benz-eqe-suv-2025-500-4matic",
