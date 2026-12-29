@@ -232,6 +232,6 @@ Two consequences worth knowing:
     use `null` for this — `null` should mean "go and look this up", and here there is nothing to
     find. Never carry a European rating into the field just because a number exists somewhere.
   - Boolean fields stay plain `true`/`false`/`null` (no N/A/Pending) — a feature is either confirmed present, confirmed absent, or unconfirmed.
-- Prefer current model year (2025 or 2026) US-market specs; 2027 models are fine to include if the manufacturer has published real (not estimated) specs and pricing.
+- Prefer current model year (2025 or 2026) US-market specs; 2027 models are fine to include if the manufacturer has published real (not estimated) specs and pricing. The one exception is range: an upcoming car EPA hasn't listed yet can carry the maker's own US estimate, as long as `range.source` links to the maker, `epaWindowSticker` is `null` and `notes` says it is an estimate, not an EPA rating (BMW i3, iX4 and iX5).
 - Keep `id` unique and kebab-case: `{make}-{model}-{year}-{trim}`.
 - `onSaleDate`: only set this when a manufacturer has stated an actual date/month (a press release, an order-bank open date, "arriving September 2026," etc.) — never estimate it. Leave `null` for vehicles already broadly available where no specific "on sale" date is meaningful.

@@ -3179,6 +3179,24 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## BMW i3, iX4 and iX5 (2026-12-29)
+
+Added as 2027 arrivals, one trim each. Prices, equipment and per-wheel ranges are from BMW's US configurator (codes 273I, 27XV,
+27SI). Dates: i3 "early 2027" (bmwusa.com), iX5 "first quarter of 2027" and iX4 "March 2027" (BMW's US releases).
+
+- **Ranges are BMW's estimates**, on the standard all-season tires. EPA's site is down and Energy Star's copy has none of the three.
+- **Battery**: BMW USA gives 112.2 kWh for the i3 and iX4, and its iX4 release calls that usable. The 108.7 in the press is
+  the European figure. iX5: 144 usable per BMW's US release; its equipment list says 146.
+- **iX4 power**: 463 hp in BMW's release, model page and equipment list; the configurator's trim card says 473. We use 463.
+- [ ] Get EPA ranges, ids and size classes for all three once EPA or Energy Star lists them. Electrek (2026-12-07) says the i3
+  is rated at up to 468 mi
+- [ ] i3: US top speed, ground clearance, heat pump. European figures: 124 mph; trunk 420 L and front trunk 31 L (used, converted)
+- [ ] iX4: US cargo sizes, ground clearance, heat pump. The European 490 L (17.3 cu ft) isn't comparable with the iX3's US 30.4
+- [ ] i3 and iX4 hands-free renewal price. BMWBlog's $450 a year names the iX3, X5, 7 Series and i7 only
+- [ ] iX5 ground clearance: 7.8 in is BMW's European figure (199 mm)
+- [ ] Check first US deliveries in spring 2027, then clear the on-sale dates
+- [ ] M60 versions of the i3 and iX4 are due later in 2027
+
 ## BMW i5 and i7 batch (2026-12-29)
 
 i5 rebased to MY2027 with the xDrive40 added, i7 rebased to MY2027 as 50 xDrive and 60 xDrive (the M70 is gone), and the iX3
@@ -3615,9 +3633,9 @@ On sale in the US, or reported as arriving at dealers:
 Priced and orderable, deliveries about to start:
 
 - [ ] **Slate Truck**: $24,950 plus $1,450 destination. Production has started; no confirmed customer delivery yet
-- [ ] **BMW i3** 50 xDrive (2027): $61,500, up to 468 mi, deliveries Q1 2027. Replaces the i4
-- [ ] **BMW iX5** 60 xDrive (2027): $79,800, Q1 2027. Replaces the iX
-- [ ] **BMW iX4** (2027): $66,300 in BMW's configurator. Check EPA range and first deliveries
+- [x] **BMW i3** 50 xDrive (2027): added 2026-12-29 on BMW's range estimate (see "BMW i3, iX4 and iX5" above)
+- [x] **BMW iX5** 60 xDrive (2027): added 2026-12-29 on BMW's range estimate
+- [x] **BMW iX4** 50 xDrive (2027): added 2026-12-29 on BMW's range estimate
 - [ ] **Hyundai Ioniq 6 N** (2027): 641 hp, 245 mi, spring 2027, limited numbers, no US price yet
 
 Watch, don't add yet (supersedes the August watch list at the top of this file): Toyota Highlander EV and Subaru Getaway (both delayed),
@@ -3633,6 +3651,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **270** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive). The audit now flags reuse.
+  have reused it. The next id is **273** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

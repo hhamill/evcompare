@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:d79bc7bb4a8aea5db45a657796eb5eff7b0d3e1a62d1117a426d08007ee4cb5f",
+  "hash": "sha256:3fbd6b350cc4928998df558769afa0994430ca5cb8d3f712d3f2cf932ae65474",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 219,
+  "count": 222,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -836,6 +836,252 @@
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50384"
       },
       "notes": "MSRP excludes destination ($1,400). The 383-mile range is on the standard 20-inch all-season tires. Summer tires cost nothing extra and raise it to 434 miles; the 21-inch wheels get 398 or 399. It charges from 10% to 80% in about 21 minutes at the fastest stations, has a NACS port, and can power appliances (2.4 kW) or a home (3.6 kW). Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package. It includes four years of service, then costs $450 a year. A heated steering wheel ($200), heated rear seats ($500) and leather ($1,500) are options; ventilated seats aren't offered. Towing 4,400 lb needs the $750 trailer hitch."
+    },
+    {
+      "id": "bmw-i3-2027-50-xdrive",
+      "url": "https://evcompare.org/2027/i3/50-xdrive/",
+      "catalogId": 270,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "BMW",
+      "model": "i3",
+      "trim": "50 xDrive",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": null,
+      "onSaleDate": "2027",
+      "msrp": 61500,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 112.2,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 450,
+        "source": "https://www.bmwusa.com/vehicles/3-series/sedan/bmw-i3-sedan.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.5,
+        "horsepowerHp": 463,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 400,
+        "level2Kw": 15.4,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Highway & Commuting Assistant",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 14.8,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 1.1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.bmwusa.com/vehicles/3-series/sedan/bmw-i3-sedan.html",
+        "review": "https://www.edmunds.com/bmw/i3/",
+        "epaWindowSticker": null
+      },
+      "notes": "Due in early 2027. The range is BMW's own estimate, not an EPA rating: 450 miles on the standard 19-inch all-season tires. Summer tires cost nothing extra and raise it to 468; the 20- and 21-inch wheels get 446 to 468. MSRP excludes destination ($1,400). BMW says it charges from 10% to 80% in about 21 minutes at the fastest stations. It has a NACS port, and can power appliances (2.4 kW) or a home (3.6 kW). Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package. That includes a limited subscription; BMW doesn't publish the i3's renewal price. A heated steering wheel ($200), heated rear seats ($500, plus $200 rear climate control) and leather ($1,500) are options. The trunk and front trunk sizes are converted from European figures. BMW hasn't published a US top speed or ground clearance, says nothing about a heat pump, and gives no US towing rating."
+    },
+    {
+      "id": "bmw-ix4-2027-50-xdrive",
+      "url": "https://evcompare.org/2027/ix4/50-xdrive/",
+      "catalogId": 271,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "BMW",
+      "model": "iX4",
+      "trim": "50 xDrive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": "2027-03",
+      "msrp": 66300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 112.2,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 408,
+        "source": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix4.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.7,
+        "horsepowerHp": 463,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 400,
+        "level2Kw": 15.4,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Highway & Commuting Assistant",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": null,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 4400,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix4.html",
+        "review": "https://www.edmunds.com/bmw/ix4/",
+        "epaWindowSticker": null
+      },
+      "notes": "Due in March 2027. The range is BMW's own estimate, not an EPA rating: 408 miles on the standard 20-inch all-season tires. Summer tires cost nothing extra and raise it to 428; the 21- and 22-inch wheels get 384 to 412. MSRP excludes destination ($1,400). It is the sloped-roof version of the iX3, with M Sport styling standard. BMW says it charges from 10% to 80% in about 21 minutes at the fastest stations. It has a NACS port, and can power appliances (2.4 kW) or a home (3.6 kW). Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package. That includes a limited subscription; BMW doesn't publish the iX4's renewal price. A heated steering wheel ($200), heated rear seats ($500) and leather ($1,500) are options. Towing 4,400 lb needs the $750 trailer hitch. There is storage under the hood, but BMW hasn't published US cargo sizes or ground clearance, and says nothing about a heat pump."
+    },
+    {
+      "id": "bmw-ix5-2027-60-xdrive",
+      "url": "https://evcompare.org/2027/ix5/60-xdrive/",
+      "catalogId": 272,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "BMW",
+      "model": "iX5",
+      "trim": "60 xDrive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": "2027",
+      "msrp": 79800,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 144,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 447,
+        "source": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix5.html"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.4,
+        "horsepowerHp": 570,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 460,
+        "level2Kw": 15.4,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Highway & Commuting Assistant",
+          "subscriptionUsdPerMonth": 37.5
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 27.3,
+        "maxCubicFeet": 67.7,
+        "frunkCubicFeet": 1.9
+      },
+      "towCapacityLbs": 6000,
+      "groundClearanceIn": 7.8,
+      "links": {
+        "manufacturerSpec": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix5.html",
+        "review": "https://www.edmunds.com/bmw/ix5/",
+        "epaWindowSticker": null
+      },
+      "notes": "Due in the first quarter of 2027. The range is BMW's own estimate, not an EPA rating: 447 miles on the standard 21-inch all-season tires. Summer tires cost nothing extra and raise it to 456; the 22-inch wheels get 418 to 426. MSRP excludes destination ($1,550). BMW says it charges from 10% to 80% in about 22 minutes at the fastest stations. It has a NACS port, and can power appliances (2.4 kW) or a home (3.6 kW). Air suspension, heated front seats and a heated steering wheel are standard. Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package. It includes four years of service, then costs $450 a year. Heated rear seats ($600), ventilated front seats (in an $1,800 package) and leather are options. Towing 6,000 lb needs the $750 trailer hitch. Ground clearance is the European figure."
     },
     {
       "id": "cadillac-escalade-iq-2027-luxury-sport-awd",
