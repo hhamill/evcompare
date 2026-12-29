@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:4eab195e0904b5bd93a20abf4990cedc6636a01714dc0d11e7d6e3b3a45df761",
+  "hash": "sha256:591d81e86af076fb378e530f665814b1d43b06bf0ac17e2149ac621dc664e63a",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 225,
+  "count": 227,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -14436,14 +14436,14 @@
       "notes": "No enclosed rear cargo hold; Tesla hasn't published an official frunk cubic-foot figure. Cyberbeast is the tri-motor performance flagship: 845 hp / ~1,030 lb-ft, 2.6s 0-60, standard on 20-inch wheels with adaptive air suspension (so ground clearance varies and no single figure is published). Full Self-Driving (Supervised) is subscription-only at $99/month, available on Cyberbeast. epaSizeClass is taken from EPA's 2026 Cybertruck AWD entry (id 50039, Standard Pickup Trucks 4WD): EPA has never certified a Cyberbeast in any model year, and size class is a property of the vehicle rather than of its motor count. No epaWindowSticker link, since no EPA entry describes this trim. Range isn't an EPA rating, since EPA doesn't list this version."
     },
     {
-      "id": "tesla-model-3-2026-standard-rwd",
-      "url": "https://evcompare.org/2026/model-3/standard-rwd/",
+      "id": "tesla-model-3-2027-rwd",
+      "url": "https://evcompare.org/2027/model-3/rwd/",
       "catalogId": 108,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Tesla",
       "model": "Model 3",
-      "trim": "Standard RWD",
-      "modelYear": 2026,
+      "trim": "RWD",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Midsize Car",
       "onSaleDate": null,
@@ -14458,25 +14458,25 @@
       "drivetrain": "RWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 60,
+        "usableKwh": null,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
         "epaMiles": 321,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50251"
+        "source": "https://www.tesla.com/model3/design"
       },
       "performance": {
         "zeroTo60Sec": 5.8,
-        "horsepowerHp": 264,
+        "horsepowerHp": 271,
         "topSpeedMph": 125
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 170,
+        "maxDcKw": 225,
         "level2Kw": 7.7,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -14495,8 +14495,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        18,
-        19
+        18
       ],
       "seats": {
         "leatherAvailable": false,
@@ -14505,28 +14504,192 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 15,
-        "maxCubicFeet": 43,
+        "rearCubicFeet": 21,
+        "maxCubicFeet": null,
         "frunkCubicFeet": 3.1
       },
       "towCapacityLbs": 2200,
       "groundClearanceIn": 5.4,
       "links": {
         "manufacturerSpec": "https://www.tesla.com/model3/design",
-        "review": "https://www.edmunds.com/tesla/model-3/2026/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50251"
+        "review": "https://www.edmunds.com/tesla/model-3/2027/",
+        "epaWindowSticker": null
       },
-      "notes": "Tesla doesn't officially publish battery capacity, horsepower, 0-60 time, top speed, tow rating, or ground clearance for this model — those figures here are third-party estimates. MSRP, range, and MPGe are official EPA/manufacturer figures."
+      "notes": "MSRP excludes Tesla's destination and order fees. The cheapest Tesla. The range is Tesla's EPA figure on the standard 18-inch wheels; EPA hasn't listed the 2027 version itself yet. Battery size is left blank because Tesla doesn't publish it and press estimates disagree. Horsepower and peak charging speed are from press reports. The rear seats aren't heated. Folded-seat cargo space is left blank because Tesla doesn't publish it. Tesla's manual allows 2,200 lb with trailer brakes and 1,650 lb without, but Tesla doesn't offer a hitch when you order. Powering devices needs Tesla's $80 Outlet Adapter. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
-      "id": "tesla-model-3-2026-performance-awd",
-      "url": "https://evcompare.org/2026/model-3/performance-awd/",
+      "id": "tesla-model-3-2027-premium-rwd",
+      "url": "https://evcompare.org/2027/model-3/premium-rwd/",
+      "catalogId": 276,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Tesla",
+      "model": "Model 3",
+      "trim": "Premium RWD",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Midsize Car",
+      "onSaleDate": null,
+      "msrp": 42490,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 82,
+        "warrantyYears": 8,
+        "warrantyMiles": 120000
+      },
+      "range": {
+        "epaMiles": 363,
+        "source": "https://www.tesla.com/model3/design"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 295,
+        "topSpeedMph": 125
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 250,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Full Self-Driving (Supervised)",
+          "subscriptionUsdPerMonth": 99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 21,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 3.1
+      },
+      "towCapacityLbs": 2200,
+      "groundClearanceIn": 5.4,
+      "links": {
+        "manufacturerSpec": "https://www.tesla.com/model3/design",
+        "review": "https://www.edmunds.com/tesla/model-3/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes Tesla's destination and order fees. The longest-range Model 3. The range is Tesla's EPA figure on the standard 18-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower and battery size are from press reports; Tesla doesn't publish either. Folded-seat cargo space is left blank because Tesla doesn't publish it. Tesla's manual allows 2,200 lb with trailer brakes and 1,650 lb without, but Tesla doesn't offer a hitch when you order. Powering devices needs Tesla's $80 Outlet Adapter. Full Self-Driving (Supervised) needs constant driver attention."
+    },
+    {
+      "id": "tesla-model-3-2027-premium-awd",
+      "url": "https://evcompare.org/2027/model-3/premium-awd/",
+      "catalogId": 277,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Tesla",
+      "model": "Model 3",
+      "trim": "Premium AWD",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Midsize Car",
+      "onSaleDate": null,
+      "msrp": 47490,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 82,
+        "warrantyYears": 8,
+        "warrantyMiles": 120000
+      },
+      "range": {
+        "epaMiles": 346,
+        "source": "https://www.tesla.com/model3/design"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.8,
+        "horsepowerHp": 425,
+        "topSpeedMph": 125
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 250,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Full Self-Driving (Supervised)",
+          "subscriptionUsdPerMonth": 99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 21,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 3.1
+      },
+      "towCapacityLbs": 2200,
+      "groundClearanceIn": 5.4,
+      "links": {
+        "manufacturerSpec": "https://www.tesla.com/model3/design",
+        "review": "https://www.edmunds.com/tesla/model-3/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes Tesla's destination and order fees. Adds a second motor to the Premium, for quicker acceleration and less range. The range is Tesla's EPA figure on the standard 18-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower and battery size are from press reports; Tesla doesn't publish either. Folded-seat cargo space is left blank because Tesla doesn't publish it. Tesla's manual allows 2,200 lb with trailer brakes and 1,650 lb without, but Tesla doesn't offer a hitch when you order. Powering devices needs Tesla's $80 Outlet Adapter. Full Self-Driving (Supervised) needs constant driver attention."
+    },
+    {
+      "id": "tesla-model-3-2027-performance-awd",
+      "url": "https://evcompare.org/2027/model-3/performance-awd/",
       "catalogId": 109,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Tesla",
       "model": "Model 3",
       "trim": "Performance AWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Midsize Car",
       "onSaleDate": null,
@@ -14541,13 +14704,13 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 82.1,
+        "usableKwh": 82,
         "warrantyYears": 8,
         "warrantyMiles": 120000
       },
       "range": {
-        "epaMiles": 314,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50250"
+        "epaMiles": 316,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50861"
       },
       "performance": {
         "zeroTo60Sec": 2.9,
@@ -14559,7 +14722,7 @@
         "superchargerAccess": true,
         "maxDcKw": 250,
         "level2Kw": 11.5,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -14587,18 +14750,18 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 15,
-        "maxCubicFeet": 43,
+        "rearCubicFeet": 21,
+        "maxCubicFeet": null,
         "frunkCubicFeet": 3.1
       },
-      "towCapacityLbs": 2200,
-      "groundClearanceIn": 5.4,
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.0,
       "links": {
-        "manufacturerSpec": "https://www.tesla.com/model3-performance",
-        "review": "https://www.edmunds.com/tesla/model-3/2026/performance/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50250"
+        "manufacturerSpec": "https://www.tesla.com/model3/design",
+        "review": "https://www.edmunds.com/tesla/model-3/2027/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50861"
       },
-      "notes": "Battery capacity is a third-party estimate — Tesla doesn't officially publish it. Horsepower figures for Model 3 Performance vary by source (460-510 hp cited)."
+      "notes": "MSRP excludes Tesla's destination and order fees. The quickest Model 3, with adaptive suspension and ventilated sport seats. Horsepower and battery size are from press reports; Tesla doesn't publish either. Folded-seat cargo space is left blank because Tesla doesn't publish it. Listed as not rated to tow because Tesla's manual allows towing only on 18- or 19-inch tires, and this version comes on 20s. Powering devices needs Tesla's $80 Outlet Adapter. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
       "id": "tesla-model-y-2027-rwd",

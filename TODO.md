@@ -3179,6 +3179,17 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Tesla Model 3 (2026-12-29)
+
+- **Now the four versions Tesla sells**, all MY2027: RWD, Premium RWD (new), Premium AWD (new), Performance. Price, range, 0-60,
+  top speed and wheels from Tesla's configurator; trunk, clearance and towing from its US manual; warranty and home charging
+  from its support pages
+- **Corrected on the two we had**: trunk 21 cu ft (we said 15), V2L yes, Performance 316 mi and 5.0 in clearance
+- **Performance towing is now 0.** The manual lists only 18 and 19-inch tires for towing and says not to tow on any others
+- **Not from Tesla**: horsepower (CarsDirect), Premium battery 82 kWh (KBB), base RWD 225 kW (EVChargingStations.com, on the 2026)
+- [ ] Base RWD battery: we had 60 kWh, KBB says 64. Folded-seat cargo: our 43 cu ft had no source, now blank
+- [ ] EPA lists only the Performance (50861) for 2027. Add links for the other three when it does
+
 ## Tesla Model Y line (2026-12-29)
 
 - **Now the five versions Tesla sells**, all MY2027: RWD, Premium RWD (new), Premium AWD, L Premium AWD, Performance (new).
@@ -3188,8 +3199,7 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Not from Tesla**: horsepower (Autoblog), Premium battery 82 kWh (KBB), base RWD 225 kW (EVChargingStations.com)
 - [ ] Premium AWD horsepower: KBB says it rose, no figure found. Base RWD battery: estimates run 62 to about 70 kWh
 - [ ] EPA has no 2027 entry for any of these four. Add links when it does; the 2026 ones (50040, 49743, 49744, 50253) are other cars
-- [ ] **Recheck the Model 3 for 2027.** EPA lists a 2027 Performance (50861, 316 mi; we say 2026 / 314). Tesla also sells Premium
-  RWD and Premium AWD, which we don't list
+- [x] Recheck the Model 3 for 2027: done, see "Tesla Model 3" above
 
 ## Rivian R2 and Model Y L (2026-12-29)
 
@@ -3637,7 +3647,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **VinFast VF9** MY2025 → MY2027: EPA lists VF 9 Plus
 - [ ] **Volvo EX90** MY2026 → MY2027: EPA lists it
 
-No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electrified GV70, Lexus ES, Rivian R2, Volvo EX60, Tesla Model 3. (Tesla Model Y was here by mistake: see "Rivian R2 and Model Y L" above.)
+No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electrified GV70, Lexus ES, Rivian R2, Volvo EX60. (Tesla Model 3 and Model Y were here by mistake: both are now 2027s.)
 
 ## Watch: ending, paused or unclear
 
@@ -3686,6 +3696,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **276** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance). The audit now flags reuse.
+  have reused it. The next id is **278** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
