@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:14754569c7b554584fe5b326c4709de3c40f425d1a5b4acec9754f920e20dab7",
+  "hash": "sha256:21becede7dd8ae7863e2d2941315d14e2474f6bf7c4e0e64217cd0381f221c54",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 222,
+  "count": 223,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -13450,18 +13450,101 @@
       "notes": "Pickup truck with no conventional enclosed rear cargo/trunk area. Storage comes from an 11 cu ft powered frunk, an 11.7 cu ft 'Gear Tunnel' running through the cabin (65 in L x 18.1 in W x 20.3 in H, doors on both ends), and a 54.2 in long truck bed (51.1 in wide, extendable to 83.6 in with the tailgate down and seats folded). Adjustable air suspension means no single ground-clearance figure is published. Vegan/synthetic interior materials only; no Apple CarPlay/Android Auto support. Public sources for this trim are limited on top speed: Rivian does not publish one, and the spec databases carry only the first-generation R1T — 2025 is a second-generation truck with a different powertrain, so those figures do not transfer. EPA splits this trim by wheel: id 48755 is the 20-inch at 300mi, id 48756 the 22-inch at 329mi. The 329mi recorded here is the 22-inch figure, so the record is now cited to id 48756 and its range and source agree. OPEN: per the base-configuration rule in SCHEMA a record should describe the standard (cheapest) wheel, and if the 20-inch is standard this should become 300mi against id 48755. Rivian's own site could not be read to confirm which wheel is standard, so the existing sourced figure was kept rather than guessed."
     },
     {
+      "id": "rivian-r2-2027-premium-rwd",
+      "url": "https://evcompare.org/2027/r2/premium-rwd/",
+      "catalogId": 273,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Rivian",
+      "model": "R2",
+      "trim": "Premium RWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": "2026-12-15",
+      "msrp": 51990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 87.9,
+        "warrantyYears": 8,
+        "warrantyMiles": 120000
+      },
+      "range": {
+        "epaMiles": 345,
+        "estimated": true,
+        "source": "https://rivian.com/r2"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.6,
+        "horsepowerHp": 365,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 210,
+        "level2Kw": 11,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": null
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 28.7,
+        "maxCubicFeet": 79.4,
+        "frunkCubicFeet": 5.2
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 9.6,
+      "links": {
+        "manufacturerSpec": "https://rivian.com/r2",
+        "review": "https://ev.com/news/rivian-r2-premium-rwd-51990-awd-premium-2027",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,495). The cheapest R2 you can order. Rivian began inviting reservation holders to order on December 15, 2026, but hasn't given a delivery date. The 345-mile range is Rivian's own estimate on the standard 20-inch wheels, not an EPA rating. All-wheel drive is due in 2027 for $3,000 more. A Tow Package is $950. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian hasn't published a top speed for this version."
+    },
+    {
       "id": "rivian-r2-2027-premium-awd",
       "url": "https://evcompare.org/2027/r2/premium-awd/",
       "catalogId": 102,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Rivian",
       "model": "R2",
       "trim": "Premium AWD",
       "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
-      "onSaleDate": null,
-      "msrp": 53990,
+      "onSaleDate": "2027",
+      "msrp": 54990,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -13479,7 +13562,7 @@
       "range": {
         "epaMiles": 330,
         "estimated": true,
-        "source": "https://electrek.co/2026/03/12/rivian-reveals-full-r2-lineup-pricing-rwd-model/"
+        "source": "https://rivian.com/r2"
       },
       "performance": {
         "zeroTo60Sec": 4.6,
@@ -13490,7 +13573,7 @@
         "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 210,
-        "level2Kw": null,
+        "level2Kw": 11,
         "vehicleToLoad": null,
         "heatPump": true
       },
@@ -13501,23 +13584,22 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 28.7,
@@ -13531,20 +13613,20 @@
         "review": "https://electrek.co/2026/03/12/rivian-reveals-full-r2-lineup-pricing-rwd-model/",
         "epaWindowSticker": null
       },
-      "notes": "Rivian originally targeted late 2026 for Premium deliveries; company statements now point to early 2027 with no confirmed month. The 330-mile range is Rivian's own quoted figure for Premium, which shares Performance's battery pack. No Apple CarPlay/Android Auto on any Rivian model. Public sources for this trim are limited on top speed: a figure circulates for the R2 Performance but none is published for the Premium, and the spec databases do not yet carry the R2 at all."
+      "notes": "MSRP excludes destination ($1,495). Rivian first planned this version for late 2026 at $53,990; it now says 2027, with no month, and $54,990. Until then the Premium comes only with rear-wheel drive. The 330-mile range is Rivian's own estimate, not an EPA rating. Towing 4,400 lb needs the $950 Tow Package. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian hasn't published a top speed for this version."
     },
     {
       "id": "rivian-r2-2027-performance-awd",
       "url": "https://evcompare.org/2027/r2/performance-awd/",
       "catalogId": 103,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Rivian",
       "model": "R2",
       "trim": "Performance AWD",
       "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
-      "onSaleDate": "2026-06",
+      "onSaleDate": null,
       "msrp": 57990,
       "doors": 5,
       "rearDoorStyle": "Hinged",
@@ -13573,7 +13655,7 @@
         "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 210,
-        "level2Kw": null,
+        "level2Kw": 11,
         "vehicleToLoad": null,
         "heatPump": true
       },
@@ -13593,7 +13675,6 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
         21
       ],
       "seats": {
@@ -13614,7 +13695,7 @@
         "review": "https://www.motor1.com/news/789823/rivian-r2-specs-power-trim-details/",
         "epaWindowSticker": "https://fueleconomy.gov/feg/Find.do?action=sbs&id=50391"
       },
-      "notes": "Deliveries with the Launch Package began June 9, 2026. Rivian's optional Autonomy+ hands-free highway driving system costs $2,500 one-time or $49.99/month. No Apple CarPlay/Android Auto on any Rivian model. Tow rating requires the Tow Package (standard in Launch Package)."
+      "notes": "MSRP excludes destination ($1,495). The 330-mile range is on the standard 21-inch wheels; the optional 20-inch all-terrain wheels are rated at 307. The Launch Package is included for a limited time. It adds the Tow Package, needed for the 4,400 lb tow rating, and Autonomy+, Rivian's hands-free driving system, which otherwise costs $2,500 or $49.99 a month. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "subaru-solterra-2027-premium-awd",
@@ -18230,18 +18311,18 @@
       "notes": "MSRP excludes the $1,595 delivery fee. Adds ventilated front seats, a panoramic glass roof and JBL audio to the Woodland. Optional all-terrain tires cut the range to 260 miles. Seats are SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
     },
     {
-      "id": "tesla-model-y-2026-l",
-      "url": "https://evcompare.org/2026/model-y/l/",
+      "id": "tesla-model-y-2027-l-premium-awd",
+      "url": "https://evcompare.org/2027/model-y/l-premium-awd/",
       "catalogId": 148,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Tesla",
       "model": "Model Y",
-      "trim": "L",
-      "modelYear": 2026,
+      "trim": "L Premium AWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
-      "epaSizeClass": null,
+      "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 61990,
+      "msrp": 63990,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -18252,7 +18333,7 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 79,
+        "usableKwh": 83,
         "warrantyYears": 8,
         "warrantyMiles": 120000
       },
@@ -18262,7 +18343,7 @@
       },
       "performance": {
         "zeroTo60Sec": 4.4,
-        "horsepowerHp": 444,
+        "horsepowerHp": 496,
         "topSpeedMph": 125
       },
       "charging": {
@@ -18270,7 +18351,7 @@
         "superchargerAccess": true,
         "maxDcKw": 250,
         "level2Kw": 11.5,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -18289,8 +18370,7 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20
+        19
       ],
       "seats": {
         "leatherAvailable": false,
@@ -18299,17 +18379,18 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": null,
-        "maxCubicFeet": null,
-        "frunkCubicFeet": 4
+        "rearCubicFeet": 14.8,
+        "maxCubicFeet": 85.6,
+        "frunkCubicFeet": 4.1
       },
       "towCapacityLbs": 3500,
-      "groundClearanceIn": 6.6,
+      "groundClearanceIn": 6.5,
       "links": {
-        "manufacturerSpec": "https://www.tesla.com/modely",
-        "review": "https://tslna.com/en/tesla-model-y-l-guide-2026/"
+        "manufacturerSpec": "https://www.tesla.com/modely/design",
+        "review": "https://www.edmunds.com/car-news/2027-tesla-model-y-l-range-tested.html",
+        "epaWindowSticker": null
       },
-      "notes": "New long-wheelbase 3-row/6-seat variant of Model Y, launched July 2026 — a genuinely different body style from the standard 2-row Model Y, not just a trim/package. Horsepower (444 hp) is computed from Tesla's published combined motor output (194 kW rear + 137 kW front); Tesla doesn't publish an official combined hp figure directly. Cargo figures differ from the standard 2-row Model Y due to the stretched 3-row body; frunk and tow rating are shared with the standard Model Y."
+      "notes": "MSRP excludes Tesla's destination and order fees. A longer Model Y with six seats in three rows. It is sold only as the Launch Series, which includes a tow hitch, a power outlet adapter, 12 months of Full Self-Driving (Supervised) and 12 months of free Supercharging. The 332-mile range is Tesla's EPA figure on the standard 19-inch wheels; EPA's own listing covers only the 20-inch wheels, at 328. Cargo space is 14.8 cu ft behind the third row and 38 behind the second. It tows 3,500 lb with up to four people aboard, falling to 2,300 lb with six. Horsepower and battery size are from press reports; Tesla doesn't publish either. Full Self-Driving (Supervised) needs constant driver attention."
     }
   ]
 }

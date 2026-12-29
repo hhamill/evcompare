@@ -3179,6 +3179,20 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Rivian R2 and Model Y L (2026-12-29)
+
+- **R2 Premium**: on 2026-12-15 Rivian opened orders for a rear-wheel-drive Premium ($51,990, 365 hp, 345 mi), now added, and
+  moved the AWD Premium we listed to 2027 at $54,990 (was $53,990, late 2026). From rivian.com/r2, its builder, and ev.com
+- **R2, all**: 11 kW home charging from Rivian's own page. Hands-free was marked "no" on the Premium and is optional. Seat
+  heating, ventilation and the heated wheel filled in. Performance on-sale date cleared: Rivian says "Available now"
+- **Model Y L** is a 2027, not a 2026 (EPA id 50862). $63,990 (was $61,990), 496 hp (was 444, our own sum), 83 kWh (was 79),
+  V2L yes, 6.5 in clearance. Cargo and tow limits are from Tesla's US manual
+- [ ] **Rebase the other Model Ys to MY2027.** Tesla shows Model Y RWD $39,990 / 348 mi (we say 2026 / 321), Premium RWD $45,990 /
+  355 mi (missing), Premium AWD $49,990 (we say $48,990) and Performance $57,990 / 306 mi (missing). All can power devices;
+  we say no. KBB and Cars.com call them 2027s. Also recheck the Model 3: EPA lists a 2027 Performance (50861, 316 mi)
+- [ ] R2: top speed of both Premiums, V2L and wireless charging of all three
+- [ ] R2 Standard: "coming spring 2027", from $44,990, 275 mi. Add when it can be ordered
+
 ## Estimated-range marker (2026-12-29)
 
 `range.estimated: true` now marks ranges that are the maker's estimate rather than an EPA rating, shown as "450 mi (est.)".
@@ -3187,7 +3201,7 @@ Lexus RZ and TZ, C-HR XSE, Gravity GT-S, R2 Premium, R1S Quad 2025, Cyberbeast, 
 Trail Boss Extended, Hummer pickup 3X and EQS 450+ have no EPA link either, but their makers quote EPA figures, so they are not marked.
 
 - Model Y L range corrected from 325 to 332 mi: Tesla's page says "332 mi, Range (EPA est.)"; 325 came from a fan site
-- [ ] Recheck the rest of the Model Y L against tesla.com; its other specs still cite the same fan site
+- [x] Recheck the rest of the Model Y L against tesla.com: done, see "Rivian R2 and Model Y L" above
 - [ ] Ford Pro now shows a 2027 E-Transit; ours is 2026
 
 ## BMW i3, iX4 and iX5 (2026-12-29)
@@ -3351,7 +3365,7 @@ newsroom page, and the newsroom refuses `curl`; both work in the browser pane.
 - [ ] RZ AWD tow rating: the sheet prints 1,500 and 3,500 lb without explanation. We show 1,500
 - [ ] Lexus Drive Connect price: not found on lexus.com or support.lexus.com. Toyota's equivalent plan is $15 a month
 - [ ] TZ: front trunk and heat pump not confirmed. lexus.com shows "Parser Error" where the 3,500 lb tow package should be
-- [ ] Past on-sale dates still showing on cars now at dealers: Jeep Recon, Rivian R2 Performance, Volvo EX60 (4).
+- [ ] Past on-sale dates still showing on cars now at dealers: Jeep Recon, Volvo EX60 (4).
   Confirm each has arrived, then clear the date
 
 ## EPA links (2026-12-28)
@@ -3613,7 +3627,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **VinFast VF9** MY2025 → MY2027: EPA lists VF 9 Plus
 - [ ] **Volvo EX90** MY2026 → MY2027: EPA lists it
 
-No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electrified GV70, Lexus ES, Rivian R2, Volvo EX60, Tesla Model 3, Tesla Model Y.
+No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electrified GV70, Lexus ES, Rivian R2, Volvo EX60, Tesla Model 3. (Tesla Model Y was here by mistake: see "Rivian R2 and Model Y L" above.)
 
 ## Watch: ending, paused or unclear
 
@@ -3662,6 +3676,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **273** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5). The audit now flags reuse.
+  have reused it. The next id is **274** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
