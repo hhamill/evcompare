@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:e27a1660e3adc26420d64b6c32592b7dc39bd9b643b0d15144acd2e6d98536c7",
+  "hash": "sha256:3f215137954053bc659897012c199fc585fe64c9f68c6dd6bffc5e27394dd281",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 227,
+  "count": 232,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -13201,18 +13201,18 @@
       "notes": "938 hp / 2.3s 0-60 require the optional Sport Chrono push-to-pass launch control (up from 750 hp on the prior generation). Ships standard with the larger 97 kWh usable Performance Battery Plus and 21-inch Aero-Design wheels."
     },
     {
-      "id": "rivian-r1s-2025-dual-motor-awd-large-pack",
-      "url": "https://evcompare.org/2025/r1s/dual-motor-awd-large-pack/",
+      "id": "rivian-r1s-2027-premium",
+      "url": "https://evcompare.org/2027/r1s/premium/",
       "catalogId": 99,
-      "lastVerifiedDate": "2026-09-01",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Rivian",
       "model": "R1S",
-      "trim": "Dual-Motor AWD (Large Pack)",
-      "modelYear": 2025,
+      "trim": "Premium",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 82900,
+      "msrp": 83990,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -13223,25 +13223,25 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 109.4,
+        "usableKwh": 108.5,
         "warrantyYears": 8,
-        "warrantyMiles": 175000
+        "warrantyMiles": 150000
       },
       "range": {
         "epaMiles": 329,
-        "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Rivian&baseModel=R1S&srchtyp=ymm&pageno=1&rowLimit=50"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50670"
       },
       "performance": {
         "zeroTo60Sec": 4.5,
         "horsepowerHp": 533,
-        "topSpeedMph": 110
+        "topSpeedMph": null
       },
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 220,
         "level2Kw": 11.5,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -13251,16 +13251,15 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": "Highway Assist",
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
         22
       ],
       "seats": {
@@ -13272,26 +13271,190 @@
       "cargo": {
         "rearCubicFeet": 17.6,
         "maxCubicFeet": 90.7,
-        "frunkCubicFeet": 9.9
+        "frunkCubicFeet": 11.1
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://rivian.com/r1s",
-        "review": "https://www.caranddriver.com/rivian/r1s",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48746"
+        "manufacturerSpec": "https://rivian.com/r1s/premium",
+        "review": "https://www.edmunds.com/rivian/r1s/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50670"
       },
-      "notes": "3-row SUV; no captain's-chairs option in MY2025 (added for MY2027), so the 2nd-row bench gives 7-passenger seating. Rides on adjustable air suspension (roughly 8.3-14.6 in of travel depending on mode), so no single ground-clearance figure is published. Vegan/synthetic interior materials only — no leather offered. No Apple CarPlay/Android Auto support. Rivian's 'Highway Assist' is a hands-on/limited hands-free driver-assist feature, not full self-driving. EPA splits this trim by wheel: id 48745 is the 20-inch at 300mi, id 48746 the 22-inch at 329mi. The 329mi recorded here is the 22-inch figure, so the record is now cited to id 48746 and its range and source agree. OPEN: per the base-configuration rule in SCHEMA a record should describe the standard (cheapest) wheel, and if the 20-inch is standard this should become 300mi against id 48745. Rivian's own site could not be read to confirm which wheel is standard, so the existing sourced figure was kept rather than guessed."
+      "notes": "MSRP excludes destination ($1,895). The entry R1S, with two motors. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 289. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
-      "id": "rivian-r1s-2025-quad-motor-awd-max-pack",
-      "url": "https://evcompare.org/2025/r1s/quad-motor-awd-max-pack/",
-      "catalogId": 100,
-      "lastVerifiedDate": "2026-09-01",
+      "id": "rivian-r1s-2027-premium-long-range",
+      "url": "https://evcompare.org/2027/r1s/premium-long-range/",
+      "catalogId": 278,
+      "lastVerifiedDate": "2026-12-29",
       "make": "Rivian",
       "model": "R1S",
-      "trim": "Quad-Motor AWD (Max Pack)",
-      "modelYear": 2025,
+      "trim": "Premium Long Range",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 90990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 140,
+        "warrantyYears": 8,
+        "warrantyMiles": 150000
+      },
+      "range": {
+        "epaMiles": 410,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50673"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.5,
+        "horsepowerHp": 533,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 220,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 17.6,
+        "maxCubicFeet": 90.7,
+        "frunkCubicFeet": 11.1
+      },
+      "towCapacityLbs": 7700,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://rivian.com/r1s/premium",
+        "review": "https://www.edmunds.com/rivian/r1s/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50673"
+      },
+      "notes": "MSRP excludes destination ($1,895). The longest-range R1S: the Premium with a larger battery, for $7,000 more. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 370. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+    },
+    {
+      "id": "rivian-r1s-2027-performance",
+      "url": "https://evcompare.org/2027/r1s/performance/",
+      "catalogId": 279,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Rivian",
+      "model": "R1S",
+      "trim": "Performance",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 106990,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 140,
+        "warrantyYears": 8,
+        "warrantyMiles": 150000
+      },
+      "range": {
+        "epaMiles": 371,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50667"
+      },
+      "performance": {
+        "zeroTo60Sec": 2.9,
+        "horsepowerHp": 850,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 220,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 17.6,
+        "maxCubicFeet": 90.7,
+        "frunkCubicFeet": 11.1
+      },
+      "towCapacityLbs": 7700,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://rivian.com/r1s/performance",
+        "review": "https://www.edmunds.com/rivian/r1s/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50667"
+      },
+      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 329. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+    },
+    {
+      "id": "rivian-r1s-2027-quad",
+      "url": "https://evcompare.org/2027/r1s/quad/",
+      "catalogId": 100,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Rivian",
+      "model": "R1S",
+      "trim": "Quad",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
@@ -13306,14 +13469,13 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 141.5,
+        "usableKwh": 140,
         "warrantyYears": 8,
-        "warrantyMiles": 175000
+        "warrantyMiles": 150000
       },
       "range": {
         "epaMiles": 374,
-        "estimated": true,
-        "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Rivian&baseModel=R1S&srchtyp=ymm&pageno=1&rowLimit=50"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50676"
       },
       "performance": {
         "zeroTo60Sec": 2.6,
@@ -13325,7 +13487,7 @@
         "superchargerAccess": true,
         "maxDcKw": 220,
         "level2Kw": 11.5,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -13335,16 +13497,15 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": "Highway Assist",
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
         22
       ],
       "seats": {
@@ -13356,29 +13517,30 @@
       "cargo": {
         "rearCubicFeet": 17.6,
         "maxCubicFeet": 90.7,
-        "frunkCubicFeet": 9.9
+        "frunkCubicFeet": 11.1
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://rivian.com/r1s",
-        "review": "https://www.caranddriver.com/rivian/r1s"
+        "manufacturerSpec": "https://rivian.com/r1s/quad",
+        "review": "https://www.edmunds.com/rivian/r1s/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50676"
       },
-      "notes": "Top performance trim: four independently-controlled motors, 1,025 hp / 1,198 lb-ft, sub-2.6s 0-60 (2.5s possible with 22-inch Super Sport wheels + Launch mode). Range is Rivian's own claim for the shared 140 kWh Max pack. Same cargo, seating, and interior-material notes as the Dual-Motor Large Pack entry apply. epaSizeClass is taken from EPA's 2025 R1S Tri Max entry (id 48751, Standard Sport Utility Vehicle 4WD): EPA has certified no Quad-Motor R1S, and size class is a property of the vehicle rather than of its motor count, so the sibling entry settles it. No epaWindowSticker link, because no EPA entry describes this trim - the 374mi figure is Rivian's own claim, as noted above."
+      "notes": "MSRP excludes destination ($1,895). The top R1S, with a motor for each wheel. Buyers choose from three wheels at no extra cost. The 374-mile range is on the 22-inch Sport wheels; it drops to 338 on the 22-inch Super Sport and 325 on the 20-inch all-terrain. The 0-60 time is on the Super Sport wheels. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
-      "id": "rivian-r1t-2025-adventure-dual-motor-awd-large-pack",
-      "url": "https://evcompare.org/2025/r1t/adventure-dual-motor-awd-large-pack/",
+      "id": "rivian-r1t-2027-premium",
+      "url": "https://evcompare.org/2027/r1t/premium/",
       "catalogId": 101,
-      "lastVerifiedDate": "2026-09-01",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Rivian",
       "model": "R1T",
-      "trim": "Adventure Dual-Motor AWD (Large Pack)",
-      "modelYear": 2025,
+      "trim": "Premium",
+      "modelYear": 2027,
       "bodyStyle": "Truck",
       "epaSizeClass": "Standard Pickup",
       "onSaleDate": null,
-      "msrp": 76900,
+      "msrp": 79990,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -13389,13 +13551,13 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 109.4,
+        "usableKwh": 108.5,
         "warrantyYears": 8,
-        "warrantyMiles": 175000
+        "warrantyMiles": 150000
       },
       "range": {
-        "epaMiles": 329,
-        "source": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Rivian&baseModel=R1T&srchtyp=ymm&pageno=1&rowLimit=50"
+        "epaMiles": 300,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50681"
       },
       "performance": {
         "zeroTo60Sec": 4.5,
@@ -13407,7 +13569,7 @@
         "superchargerAccess": true,
         "maxDcKw": 220,
         "level2Kw": 11.5,
-        "vehicleToLoad": false,
+        "vehicleToLoad": true,
         "heatPump": true
       },
       "techFeatures": {
@@ -13417,16 +13579,179 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": "Highway Assist",
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11.1
+      },
+      "towCapacityLbs": 7700,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://rivian.com/r1t/premium",
+        "review": "https://www.edmunds.com/rivian/r1t/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50681"
+      },
+      "notes": "MSRP excludes destination ($1,895). The entry R1T, with two motors. The range is on the standard 20-inch wheels; optional 22-inch Range wheels raise it to 329. It tows 7,700 lb, against 11,000 lb for the Performance and Quad. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+    },
+    {
+      "id": "rivian-r1t-2027-premium-long-range",
+      "url": "https://evcompare.org/2027/r1t/premium-long-range/",
+      "catalogId": 280,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Rivian",
+      "model": "R1T",
+      "trim": "Premium Long Range",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 86990,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 140,
+        "warrantyYears": 8,
+        "warrantyMiles": 150000
+      },
+      "range": {
+        "epaMiles": 380,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50684"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.5,
+        "horsepowerHp": 533,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 220,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11.1
+      },
+      "towCapacityLbs": 7700,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://rivian.com/r1t/premium",
+        "review": "https://www.edmunds.com/rivian/r1t/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50684"
+      },
+      "notes": "MSRP excludes destination ($1,895). The Premium with a larger battery, for $7,000 more. The range is on the standard 20-inch wheels; optional 22-inch Range wheels raise it to 420, the most of any R1. It tows 7,700 lb, against 11,000 lb for the Performance and Quad. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+    },
+    {
+      "id": "rivian-r1t-2027-performance",
+      "url": "https://evcompare.org/2027/r1t/performance/",
+      "catalogId": 281,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Rivian",
+      "model": "R1T",
+      "trim": "Performance",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 100990,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 140,
+        "warrantyYears": 8,
+        "warrantyMiles": 150000
+      },
+      "range": {
+        "epaMiles": 371,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50679"
+      },
+      "performance": {
+        "zeroTo60Sec": 2.9,
+        "horsepowerHp": 850,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 220,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
         22
       ],
       "seats": {
@@ -13438,16 +13763,98 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 11
+        "frunkCubicFeet": 11.1
       },
       "towCapacityLbs": 11000,
       "groundClearanceIn": "N/A",
       "links": {
-        "manufacturerSpec": "https://rivian.com/r1t",
-        "review": "https://www.caranddriver.com/rivian/r1t",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48756"
+        "manufacturerSpec": "https://rivian.com/r1t/performance",
+        "review": "https://www.edmunds.com/rivian/r1t/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50679"
       },
-      "notes": "Pickup truck with no conventional enclosed rear cargo/trunk area. Storage comes from an 11 cu ft powered frunk, an 11.7 cu ft 'Gear Tunnel' running through the cabin (65 in L x 18.1 in W x 20.3 in H, doors on both ends), and a 54.2 in long truck bed (51.1 in wide, extendable to 83.6 in with the tailgate down and seats folded). Adjustable air suspension means no single ground-clearance figure is published. Vegan/synthetic interior materials only; no Apple CarPlay/Android Auto support. Public sources for this trim are limited on top speed: Rivian does not publish one, and the spec databases carry only the first-generation R1T — 2025 is a second-generation truck with a different powertrain, so those figures do not transfer. EPA splits this trim by wheel: id 48755 is the 20-inch at 300mi, id 48756 the 22-inch at 329mi. The 329mi recorded here is the 22-inch figure, so the record is now cited to id 48756 and its range and source agree. OPEN: per the base-configuration rule in SCHEMA a record should describe the standard (cheapest) wheel, and if the 20-inch is standard this should become 300mi against id 48755. Rivian's own site could not be read to confirm which wheel is standard, so the existing sourced figure was kept rather than guessed."
+      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the 22-inch Range wheels; the 20-inch all-season wheels, offered at the same price, cut it to 348. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+    },
+    {
+      "id": "rivian-r1t-2027-quad",
+      "url": "https://evcompare.org/2027/r1t/quad/",
+      "catalogId": 282,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Rivian",
+      "model": "R1T",
+      "trim": "Quad",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": "Standard Pickup",
+      "onSaleDate": null,
+      "msrp": 115990,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 140,
+        "warrantyYears": 8,
+        "warrantyMiles": 150000
+      },
+      "range": {
+        "epaMiles": 374,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50688"
+      },
+      "performance": {
+        "zeroTo60Sec": 2.5,
+        "horsepowerHp": 1025,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 220,
+        "level2Kw": 11.5,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Autonomy+",
+          "subscriptionUsdPerMonth": 49.99
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 11.1
+      },
+      "towCapacityLbs": 11000,
+      "groundClearanceIn": "N/A",
+      "links": {
+        "manufacturerSpec": "https://rivian.com/r1t/quad",
+        "review": "https://www.edmunds.com/rivian/r1t/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50688"
+      },
+      "notes": "MSRP excludes destination ($1,895). The top R1T, with a motor for each wheel. Buyers choose from three wheels at no extra cost. The 374-mile range is on the 22-inch Sport wheels; it drops to 338 on the 22-inch Super Sport and 325 on the 20-inch all-terrain. The 0-60 time is on the Super Sport wheels. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r2-2027-premium-rwd",

@@ -1426,6 +1426,70 @@
     "range": 317,
     "fetchedOn": "2026-12-28"
   },
+  "50667": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1S Performance (22in)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 371,
+    "fetchedOn": "2026-12-29"
+  },
+  "50670": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1S Premium (22in)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 329,
+    "fetchedOn": "2026-12-29"
+  },
+  "50673": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1S Premium Long Range (22in)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 410,
+    "fetchedOn": "2026-12-29"
+  },
+  "50676": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1S Quad (22in)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 374,
+    "fetchedOn": "2026-12-29"
+  },
+  "50679": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1T Performance (22in)",
+    "vclass": "Standard Pickup Trucks 4WD",
+    "range": 371,
+    "fetchedOn": "2026-12-29"
+  },
+  "50681": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1T Premium (20in)",
+    "vclass": "Standard Pickup Trucks 4WD",
+    "range": 300,
+    "fetchedOn": "2026-12-29"
+  },
+  "50684": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1T Premium Long Range (20in)",
+    "vclass": "Standard Pickup Trucks 4WD",
+    "range": 380,
+    "fetchedOn": "2026-12-29"
+  },
+  "50688": {
+    "year": 2027,
+    "make": "Rivian",
+    "model": "R1T Quad (22in)",
+    "vclass": "Standard Pickup Trucks 4WD",
+    "range": 374,
+    "fetchedOn": "2026-12-29"
+  },
   "50689": {
     "year": 2027,
     "make": "Subaru",

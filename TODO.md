@@ -3179,6 +3179,18 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Rivian R1S and R1T (2026-12-29)
+
+- **All eight 2027 versions**, up from three 2025s: Premium, Premium Long Range, Performance and Quad of each. Prices, power,
+  0-60, towing, wheels and storage from rivian.com and its builder; ranges from EPA's 2027 entries, matched to the standard wheel
+- **The old open question is settled**: the R1S comes standard on 22-inch wheels (329 mi) and the R1T on 20-inch (300 mi)
+- **R1T Premium tows 7,700 lb**, not 11,000. The higher figure is the Performance and Quad
+- **Battery warranty is 150,000 miles**, not 175,000 (that was the 2022-2024 Quad). R2 warranty checked: 120,000 is right
+- Hands-free is now "yes" (Autonomy+). 120-volt outlets count as V2L; the 1,500 W figure is from owners citing the Owner's Guide
+- Quad: three wheels at no extra cost. We list the 374 mi 22-inch Sport, the one in Rivian's advertised starting price
+- **Not from Rivian**: battery 108.5 and 140 kWh (EVChargingStations.com). Our old R1S top speed of 110 mph had no source, now blank
+- [ ] Top speed of the Premium and Performance
+
 ## Tesla Cybertruck (2026-12-29)
 
 - **Prices**: Cyberbeast $114,990 (was $99,990), AWD $82,490 (was $69,990)
@@ -3649,8 +3661,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Porsche Cayenne Electric** MY2026 → MY2027: S $126,300, Turbo $163,000; deliveries Q1 2027
 - [ ] **Porsche Macan Electric** MY2025 → MY2027: base $80,300, 4 $84,000 (dealer listing, verify)
 - [ ] **Porsche Taycan** MY2025 → MY2027: from $111,900
-- [ ] **Rivian R1S** MY2025 → MY2027: from $83,990; trims renamed Premium / Performance / Quad
-- [ ] **Rivian R1T** MY2025 → MY2027: from $79,990; same renaming
+- [x] **Rivian R1S**: done 2026-12-29, see "Rivian R1S and R1T" above
+- [x] **Rivian R1T**: done 2026-12-29, same section
 - [x] **Subaru Solterra** MY2025 → MY2027: done 2026-12-28, now all 4 trims (see "Subaru batch" above)
 - [x] **Subaru Uncharted** MY2026 → MY2027: done 2026-12-28, now all 3 trims (see "Subaru batch" above)
 - [x] **Toyota bZ** MY2026 → MY2027: done 2026-12-28, now all 5 trims (see "Toyota batch" above)
@@ -3708,6 +3720,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **278** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums). The audit now flags reuse.
+  have reused it. The next id is **283** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
