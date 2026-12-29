@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:3f50c6d54b19715b41b29a7a14c3155032fe0424b8efa76aa9a53278eb1767b1",
+  "hash": "sha256:d79bc7bb4a8aea5db45a657796eb5eff7b0d3e1a62d1117a426d08007ee4cb5f",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 217,
+  "count": 219,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -346,14 +346,14 @@
       "notes": "912 hp / 2.4s 0-60 are with launch control engaged. RS e-tron GT Performance is the only RS trim for 2025."
     },
     {
-      "id": "bmw-i5-2026-edrive40",
-      "url": "https://evcompare.org/2026/i5/edrive40/",
+      "id": "bmw-i5-2027-edrive40",
+      "url": "https://evcompare.org/2027/i5/edrive40/",
       "catalogId": 12,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "BMW",
       "model": "i5",
       "trim": "eDrive40",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Compact Car",
       "onSaleDate": null,
@@ -373,11 +373,11 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 310,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49613"
+        "epaMiles": 328,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50360"
       },
       "performance": {
-        "zeroTo60Sec": 5.7,
+        "zeroTo60Sec": 5.4,
         "horsepowerHp": 335,
         "topSpeedMph": 120
       },
@@ -396,8 +396,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Highway Assistant",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -405,15 +405,13 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20,
-        21
+        19
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 17.3,
@@ -424,20 +422,102 @@
       "groundClearanceIn": 5.7,
       "links": {
         "manufacturerSpec": "https://www.bmwusa.com/vehicles/bmw-i-series/i5/bmw-i5-overview.html",
-        "review": "https://www.edmunds.com/bmw/i5/2026/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49613"
+        "review": "https://www.edmunds.com/bmw/i5/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50360"
       },
-      "notes": "As of March 2026 production, BMW switched the entire i5 lineup to a native NACS charge port with bundled J1772 and CCS1 adapters; earlier-built 2026 cars shipped with CCS1 and got a software update enabling Supercharger access. Blind spot detection, lane keeping assistant, forward collision mitigation, and speed limit assistant are standard; full adaptive cruise and lane centering require the optional Driving Assistant Professional package. BMW offers no factory tow package on this model in North America and publishes no US tow rating, so it is recorded as 0 lb — not rated to tow here. The 1,600 kg / 2,000 kg figures that circulate are European ratings for markets where the factory hitch is sold."
+      "notes": "MSRP excludes destination ($1,550). The rear-wheel-drive i5. The 328-mile range is on the standard 19-inch wheels; 20-inch wheels drop it to 299 and 21-inch to 280. It has a NACS port, with CCS and J1772 adapters included. The seats are synthetic leather; leather is $2,450. A heated steering wheel ($200), ventilated front seats ($500) and heated rear seats ($500) are options. Adaptive cruise control needs the $2,250 Premium Package. Hands-free highway driving, up to 85 mph, comes with the $2,500 Driving Assistance Professional Package. BMW's website no longer offers that package on new builds of this trim, so look for a dealer car that has it. BMW gives no US towing rating."
     },
     {
-      "id": "bmw-i5-2026-m60-xdrive",
-      "url": "https://evcompare.org/2026/i5/m60-xdrive/",
-      "catalogId": 13,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "bmw-i5-2027-xdrive40",
+      "url": "https://evcompare.org/2027/i5/xdrive40/",
+      "catalogId": 268,
+      "lastVerifiedDate": "2026-12-29",
       "make": "BMW",
       "model": "i5",
-      "trim": "M60 xDrive",
-      "modelYear": 2026,
+      "trim": "xDrive40",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 70100,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 81.2,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 283,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50603"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 389,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 205,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Highway Assistant",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 17.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.7,
+      "links": {
+        "manufacturerSpec": "https://www.bmwusa.com/vehicles/bmw-i-series/i5/bmw-i5-overview.html",
+        "review": "https://www.edmunds.com/bmw/i5/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50603"
+      },
+      "notes": "MSRP excludes destination ($1,550). Adds a second motor and all-wheel drive to the eDrive40. The 283-mile range is on the standard 19-inch wheels; 20-inch wheels drop it to 273 and 21-inch to 262. It has a NACS port, with CCS and J1772 adapters included. The seats are synthetic leather; leather is $2,450. A heated steering wheel ($200), ventilated front seats ($500) and heated rear seats ($500) are options. Adaptive cruise control needs the $2,250 Premium Package. Hands-free highway driving, up to 85 mph, comes with the $2,500 Driving Assistance Professional Package. BMW's website no longer offers that package on new builds of this trim, so look for a dealer car that has it. BMW gives no US towing rating."
+    },
+    {
+      "id": "bmw-i5-2027-m60",
+      "url": "https://evcompare.org/2027/i5/m60/",
+      "catalogId": 13,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "BMW",
+      "model": "i5",
+      "trim": "M60",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Compact Car",
       "onSaleDate": null,
@@ -452,16 +532,16 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 80.7,
+        "usableKwh": 81.2,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
         "epaMiles": 277,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50194"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50837"
       },
       "performance": {
-        "zeroTo60Sec": 3.6,
+        "zeroTo60Sec": 3.7,
         "horsepowerHp": 593,
         "topSpeedMph": 143
       },
@@ -480,8 +560,8 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Highway Assistant",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -489,15 +569,13 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20,
-        21
+        19
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": true,
-        "heatedRearSeats": null
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 17.3,
@@ -508,24 +586,24 @@
       "groundClearanceIn": 5.4,
       "links": {
         "manufacturerSpec": "https://www.bmwusa.com/vehicles/m-series/bmw-i5-m60/bmw-i5-m60xdrive-overview.html",
-        "review": "https://www.edmunds.com/bmw/i5/2026/m60/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50194"
+        "review": "https://www.edmunds.com/bmw/i5/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50837"
       },
-      "notes": "The i5 M60 xDrive was the first BMW sold in the US with a native NACS charge port (added for 2026); it ships with adapters for legacy CCS1/J1772 equipment. BMW offers no factory tow package on this model in North America and publishes no US tow rating, so it is recorded as 0 lb — not rated to tow here. The 1,600 kg / 2,000 kg figures that circulate are European ratings for markets where the factory hitch is sold."
+      "notes": "MSRP excludes destination ($1,550). The performance i5, with an adaptive sport suspension and M styling. The 277-mile range is on the standard 19-inch wheels; 20-inch wheels drop it to 266 and 21-inch to 259. It has a NACS port, with CCS and J1772 adapters included. The seats are synthetic leather; leather is $2,450. A heated steering wheel ($200), ventilated front seats ($500) and heated rear seats ($500) are options. Adaptive cruise control needs the $2,250 Premium Package. Hands-free highway driving, up to 85 mph, comes with the $2,500 Driving Assistance Professional Package, which also needs the Premium Package. BMW gives no US towing rating."
     },
     {
-      "id": "bmw-i7-2026-xdrive60",
-      "url": "https://evcompare.org/2026/i7/xdrive60/",
-      "catalogId": 14,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "bmw-i7-2027-50-xdrive",
+      "url": "https://evcompare.org/2027/i7/50-xdrive/",
+      "catalogId": 269,
+      "lastVerifiedDate": "2026-12-29",
       "make": "BMW",
       "model": "i7",
-      "trim": "xDrive60",
-      "modelYear": 2026,
+      "trim": "50 xDrive",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Large Car",
       "onSaleDate": null,
-      "msrp": 124200,
+      "msrp": 106200,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -536,27 +614,26 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 101.7,
+        "usableKwh": 112.5,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 311,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49945"
+        "epaMiles": 373,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50840"
       },
       "performance": {
-        "zeroTo60Sec": 4.5,
-        "horsepowerHp": 536,
-        "topSpeedMph": 149
+        "zeroTo60Sec": 5.3,
+        "horsepowerHp": 449,
+        "topSpeedMph": 130
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 195,
+        "maxDcKw": 250,
         "level2Kw": 11,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 175 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -565,18 +642,16 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Highway & Commuting Assistant",
+          "subscriptionUsdPerMonth": 37.5
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20,
-        21
+        20
       ],
       "seats": {
         "leatherAvailable": true,
@@ -589,27 +664,109 @@
         "maxCubicFeet": null,
         "frunkCubicFeet": 0
       },
-      "towCapacityLbs": null,
-      "groundClearanceIn": 5.4,
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
       "links": {
         "manufacturerSpec": "https://www.bmwusa.com/vehicles/7-series/sedan/bmw-i7-sedan.html",
         "review": "https://www.edmunds.com/bmw/i7/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49945"
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50840"
       },
-      "notes": "Flagship long-wheelbase electric 7 Series sedan; rear seats don't fold, so there's no expanded cargo figure. Uses CCS1 for 2026 — BMW plans to add native NACS starting with the 2027 model year. Top speed and tow rating aren't published for the US market."
+      "notes": "MSRP excludes destination ($1,700). The entry i7. The 373-mile range is on the standard 20-inch summer tires; all-season tires cost nothing extra and drop it to 354. New for 2027: a bigger battery, faster charging and a NACS port, with CCS and J1772 adapters included. Leather, heated front and rear seats, ventilated front seats, a heated steering wheel and adaptive cruise control are standard. Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package, which also needs the $1,300 Premium Package. It includes four years of service, then costs $450 a year. The rear seats don't fold. BMW gives no US towing rating."
+    },
+    {
+      "id": "bmw-i7-2027-60-xdrive",
+      "url": "https://evcompare.org/2027/i7/60-xdrive/",
+      "catalogId": 14,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "BMW",
+      "model": "i7",
+      "trim": "60 xDrive",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Large Car",
+      "onSaleDate": null,
+      "msrp": 124700,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 112.5,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 362,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50608"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.6,
+        "horsepowerHp": 536,
+        "topSpeedMph": 149
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 250,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Highway & Commuting Assistant",
+          "subscriptionUsdPerMonth": 37.5
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 17.7,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.bmwusa.com/vehicles/7-series/sedan/bmw-i7-sedan.html",
+        "review": "https://www.edmunds.com/bmw/i7/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50608"
+      },
+      "notes": "MSRP excludes destination ($1,700). Adds power, four-wheel steering, and ventilated, massaging front and rear seats to the 50 xDrive. The 362-mile range is on the standard 20-inch summer tires; all-season tires cost nothing extra and drop it to 344. New for 2027: a bigger battery, faster charging and a NACS port, with CCS and J1772 adapters included. Leather, heated front and rear seats, ventilated front seats, a heated steering wheel and adaptive cruise control are standard. Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package, which also needs the $1,300 Premium Package. It includes four years of service, then costs $450 a year. The rear seats don't fold. BMW gives no US towing rating."
     },
     {
       "id": "bmw-ix3-2027-50-xdrive",
       "url": "https://evcompare.org/2027/ix3/50-xdrive/",
       "catalogId": 17,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-29",
       "make": "BMW",
       "model": "iX3",
       "trim": "50 xDrive",
       "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
-      "onSaleDate": "2026-09-25",
+      "onSaleDate": null,
       "msrp": 61500,
       "doors": 5,
       "rearDoorStyle": "Hinged",
@@ -626,8 +783,8 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 434,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50385"
+        "epaMiles": 383,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50384"
       },
       "performance": {
         "zeroTo60Sec": 4.7,
@@ -638,7 +795,7 @@
         "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 400,
-        "level2Kw": 19.2,
+        "level2Kw": 15.4,
         "vehicleToLoad": true,
         "heatPump": true
       },
@@ -649,38 +806,36 @@
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Highway & Commuting Assistant",
+          "subscriptionUsdPerMonth": 37.5
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        20,
-        21,
-        22
+        20
       ],
       "seats": {
         "leatherAvailable": true,
         "ventilatedAvailable": false,
-        "heatedSteeringWheel": true,
+        "heatedSteeringWheel": false,
         "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 30.4,
-        "maxCubicFeet": 65.4,
+        "maxCubicFeet": 65,
         "frunkCubicFeet": 2
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 4400,
       "groundClearanceIn": 6.9,
       "links": {
         "manufacturerSpec": "https://www.bmwusa.com/vehicles/x-series/ix3/bmw-ix3.html",
         "review": "https://carbuzz.com/2027-bmw-ix3-first-drive-review/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50385"
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50384"
       },
-      "notes": "First US 'Neue Klasse' platform BMW, on sale starting September 25, 2026. 800V architecture with 400 kW max DC charging (10-80% in ~21 min) and a native NACS port; supports bidirectional (V2L/V2H) charging. Base MSRP of $61,500 excludes $1,350 destination/handling. At launch, ventilated front seats and heated rear seats aren't yet available (expected to be added later)."
+      "notes": "MSRP excludes destination ($1,400). The 383-mile range is on the standard 20-inch all-season tires. Summer tires cost nothing extra and raise it to 434 miles; the 21-inch wheels get 398 or 399. It charges from 10% to 80% in about 21 minutes at the fastest stations, has a NACS port, and can power appliances (2.4 kW) or a home (3.6 kW). Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package. It includes four years of service, then costs $450 a year. A heated steering wheel ($200), heated rear seats ($500) and leather ($1,500) are options; ventilated seats aren't offered. Towing 4,400 lb needs the $750 trailer hitch."
     },
     {
       "id": "cadillac-escalade-iq-2027-luxury-sport-awd",

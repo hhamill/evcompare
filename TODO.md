@@ -3179,6 +3179,29 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## BMW i5 and i7 batch (2026-12-29)
+
+i5 rebased to MY2027 with the xDrive40 added, i7 rebased to MY2027 as 50 xDrive and 60 xDrive (the M70 is gone), and the iX3
+corrected. BMW's configurator opens a plain list of standard equipment for each trim, at
+`bmwusa.com/standard-features.iframe.standard-features.<code>.html` (i5 275T/275V/275U, i7 277R/277Q, iX3 27IK). Sections are
+collapsed, so read `textContent`. EPA ids and ranges were read from Energy Star.
+
+- **Standard tires decide the range.** The i7 ships on summer tires (373/362 mi), not the all-season figures (354/344) noted
+  in September. The iX3 is the reverse: all-season is standard (383 mi), and the 434 we showed needs no-cost summer tires.
+- **Hands-free** is real on all three: BMW describes "attentive hands-free driving at speeds up to 85 mph". The iX3 and i7
+  package costs $1,750 with four years included, then $450 a year ($37.50 a month here). The term and renewal are from BMWBlog
+  (2026-11-23); BMW's site only says "term limited".
+- **iX3 corrections**: home charging 15.4 kW (19.2 is DC from BMW's own wallbox), heated steering wheel optional rather than
+  standard, on-sale date cleared because US deliveries began in September, towing 4,400 lb and folded cargo 65 cu ft from
+  BMW's US release.
+- **Heated steering wheel** was marked standard on the i5 M60; it is a $200 option.
+- [ ] i5 0-60: BMW's 2027 configurator and model table say 5.4 / 4.9 / 3.7 s; its FAQ says 5.7 / 5.2 / 3.7. We use the first set
+- [ ] i5 usable battery: we show 81.2 kWh for all three. BMW USA lists an 84.5 kWh pack, and its 2024 release calls 84.3 "usable"
+- [ ] i5 home charging: BMW lists 11 kW on the M60 and 11.5 on the eDrive40. We show 11 for all three
+- [ ] i5 hands-free subscription: BMWBlog says four years included, but gives no i5 renewal price, so the monthly cost is blank
+- [ ] i5 eDrive40 and xDrive40: BMW says the 2027s are only in dealer inventory. A facelift is due for 2028, so recheck mid-2027
+- [ ] i7 ground clearance: secondhand figures disagree (136 and 145 mm) and BMW's data sheet links now redirect. Left unknown
+
 ## Mercedes G-Class and GLC batch (2026-12-29)
 
 G 580 rebased to MY2027 (one trim, keeps its id) and the new electric GLC added in the four trims Mercedes sells: standard,
@@ -3254,8 +3277,8 @@ SE. EPA ids and ranges were read from Energy Star.
 - **Range** is 216 mi (EPA 50374). MINI's configurator still shows the 2025 figure of 212. EPA lists 214 on 19-inch wheels (50664).
 - **No heated rear seats and no front trunk**: neither appears in MINI's equipment list or the manual.
 - [ ] The manual read was the 2025 edition; check the 2027 one if MINI posts it
-- [ ] BMW i5, i7 and iX3 are marked "no" for hands-free, and `SCHEMA.md` calls BMW Driving Assistant Professional
-  hands-on. This MINI uses BMW's system, so check BMW's US manuals when those cars are rebased
+- [x] BMW i5, i7 and iX3 were marked "no" for hands-free, and `SCHEMA.md` called BMW Driving Assistant Professional
+  hands-on. Both wrong, fixed 2026-12-29 from bmwusa.com
 
 ## Lucid batch (2026-12-28)
 
@@ -3299,7 +3322,7 @@ newsroom page, and the newsroom refuses `curl`; both work in the browser pane.
 - [ ] RZ AWD tow rating: the sheet prints 1,500 and 3,500 lb without explanation. We show 1,500
 - [ ] Lexus Drive Connect price: not found on lexus.com or support.lexus.com. Toyota's equivalent plan is $15 a month
 - [ ] TZ: front trunk and heat pump not confirmed. lexus.com shows "Parser Error" where the 3,500 lb tow package should be
-- [ ] Past on-sale dates still showing on cars now at dealers: BMW iX3, Jeep Recon, Rivian R2 Performance, Volvo EX60 (4).
+- [ ] Past on-sale dates still showing on cars now at dealers: Jeep Recon, Rivian R2 Performance, Volvo EX60 (4).
   Confirm each has arrived, then clear the date
 
 ## EPA links (2026-12-28)
@@ -3518,8 +3541,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Audi Q6 e-tron** MY2025 → MY2027: from $64,500. EPA lists it, so the older claim here that EPA has no 2027 Q6 is wrong
 - [ ] **Audi SQ6 e-tron** MY2025 → MY2027: EPA lists it
 - [ ] **Audi e-tron GT** MY2025 → MY2027: EPA lists S e-tron GT and RS performance
-- [ ] **BMW i5** MY2026 → MY2027: EPA lists it, plus an xDrive40 we lack
-- [ ] **BMW i7** MY2026 → MY2027: xDrive50 / xDrive60; half-sourced already (see the ranked list)
+- [x] **BMW i5** MY2026 → MY2027: done 2026-12-29, with the xDrive40 added (see "BMW i5 and i7 batch" above)
+- [x] **BMW i7** MY2026 → MY2027: done 2026-12-29, 50 xDrive and 60 xDrive (see "BMW i5 and i7 batch" above)
 - [x] **Cadillac Escalade IQ** MY2026 → MY2027: done 2026-12-28, three entries, plus three for the longer IQL (see "Second Cadillac batch" above)
 - [x] **Cadillac Lyriq** MY2025 → MY2027: done 2026-12-28, eight entries (see "Cadillac batch" above)
 - [x] **Cadillac Optiq** MY2025 → MY2027: done 2026-12-28, five entries (see "Cadillac batch" above)
@@ -3594,6 +3617,7 @@ Priced and orderable, deliveries about to start:
 - [ ] **Slate Truck**: $24,950 plus $1,450 destination. Production has started; no confirmed customer delivery yet
 - [ ] **BMW i3** 50 xDrive (2027): $61,500, up to 468 mi, deliveries Q1 2027. Replaces the i4
 - [ ] **BMW iX5** 60 xDrive (2027): $79,800, Q1 2027. Replaces the iX
+- [ ] **BMW iX4** (2027): $66,300 in BMW's configurator. Check EPA range and first deliveries
 - [ ] **Hyundai Ioniq 6 N** (2027): 641 hp, 245 mi, spring 2027, limited numbers, no US price yet
 
 Watch, don't add yet (supersedes the August watch list at the top of this file): Toyota Highlander EV and Subaru Getaway (both delayed),
@@ -3609,6 +3633,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **268** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC). The audit now flags reuse.
+  have reused it. The next id is **270** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

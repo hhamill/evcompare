@@ -1034,6 +1034,14 @@
     "range": 281,
     "fetchedOn": "2026-08-28"
   },
+  "50360": {
+    "year": 2027,
+    "make": "BMW",
+    "model": "i5 eDrive40 Sedan (19 inch Wheels)",
+    "vclass": "Compact Cars",
+    "range": 328,
+    "fetchedOn": "2026-12-29"
+  },
   "50365": {
     "year": 2027,
     "make": "Mercedes-Benz",
@@ -1073,6 +1081,14 @@
     "vclass": "Small Sport Utility Vehicle 4WD",
     "range": 216,
     "fetchedOn": "2026-12-28"
+  },
+  "50384": {
+    "year": 2027,
+    "make": "BMW",
+    "model": "iX3 50 xDrive (20 inch All-Season Tires)",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 383,
+    "fetchedOn": "2026-12-29"
   },
   "50385": {
     "year": 2027,
@@ -1121,6 +1137,22 @@
     "vclass": "Standard Pickup Trucks 4WD",
     "range": 325,
     "fetchedOn": "2026-08-28"
+  },
+  "50603": {
+    "year": 2027,
+    "make": "BMW",
+    "model": "i5 xDrive40 Sedan (19 inch Wheels)",
+    "vclass": "Compact Cars",
+    "range": 283,
+    "fetchedOn": "2026-12-29"
+  },
+  "50608": {
+    "year": 2027,
+    "make": "BMW",
+    "model": "i7 xDrive60 Sedan (20 inch Summer Tires)",
+    "vclass": "Large Cars",
+    "range": 362,
+    "fetchedOn": "2026-12-29"
   },
   "50612": {
     "year": 2027,
@@ -1465,6 +1497,22 @@
     "vclass": "Standard Sport Utility Vehicle 2WD",
     "range": 295,
     "fetchedOn": "2026-08-28"
+  },
+  "50837": {
+    "year": 2027,
+    "make": "BMW",
+    "model": "i5 M60 xDrive Sedan (19 inch Wheels)",
+    "vclass": "Compact Cars",
+    "range": 277,
+    "fetchedOn": "2026-12-29"
+  },
+  "50840": {
+    "year": 2027,
+    "make": "BMW",
+    "model": "i7 xDrive50 Sedan (20 inch Summer Tires)",
+    "vclass": "Large Cars",
+    "range": 373,
+    "fetchedOn": "2026-12-29"
   },
   "50841": {
     "year": 2027,
