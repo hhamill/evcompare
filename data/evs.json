@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:b30d35528865290855d9b222c8f13d6ca227829895f3b88d3dfd153e781d7a32",
+  "hash": "sha256:8172f5d12afbcb5f288652e12c28e598beaf1e9dfa8dcea479fb69aecc2bf8f1",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 183,
+  "count": 192,
   "models": [
     {
       "id": "audi-q6-e-tron-2025-premium-quattro",
@@ -8976,17 +8976,17 @@
       "notes": "MSRP excludes the $1,645 destination fee. Seats six, with second-row captain's chairs; reclining lounge seats are a $2,000 option. The 5,000 lb tow rating needs trailer brakes and a weight-distributing hitch; without that hitch it is 3,500 lb. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
     },
     {
-      "id": "lexus-es-2027-350e-fwd",
-      "url": "https://evcompare.org/2027/es/350e-fwd/",
+      "id": "lexus-es-2027-350e-premium-fwd",
+      "url": "https://evcompare.org/2027/es/350e-premium-fwd/",
       "catalogId": 67,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lexus",
       "model": "ES",
-      "trim": "350e FWD",
+      "trim": "350e Premium FWD",
       "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Midsize Car",
-      "onSaleDate": "2026-09",
+      "onSaleDate": null,
       "msrp": 47610,
       "doors": 4,
       "rearDoorStyle": "Hinged",
@@ -8999,8 +8999,8 @@
       "allWheelDriveAvailable": true,
       "battery": {
         "usableKwh": 74.7,
-        "warrantyYears": null,
-        "warrantyMiles": null
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
       },
       "range": {
         "epaMiles": 307,
@@ -9022,12 +9022,12 @@
       "techFeatures": {
         "appleCarPlay": true,
         "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Traffic Jam Assist",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -9035,14 +9035,13 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        21
+        19
       ],
       "seats": {
-        "leatherAvailable": null,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 13.3,
@@ -9052,24 +9051,106 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": null,
       "links": {
-        "manufacturerSpec": "https://pressroom.lexus.com/vehicle/2027-lexus-es-electric/",
-        "review": "https://pressroom.lexus.com/2027-lexus-es-battery-electric-models-return-with-up-to-307-miles-of-epa-estimated-total-range/",
+        "manufacturerSpec": "https://www.lexus.com/models/ES",
+        "review": "https://www.edmunds.com/lexus/es/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50450"
       },
-      "notes": "First-ever battery-electric ES, arriving at dealers September 2026 as part of the redesigned eighth-generation ES lineup (alongside a carryover-style 350h hybrid). Base \"Premium\" grade shown; a \"Luxury\" grade is also offered. 307-mile range is on standard 19-inch wheels (292 mi with optional 21-inch wheels). MSRP of $47,610 is before the $1,395 delivery fee. Lexus designates these BEV models MY2027 (press release of 2026-08-10) but EPA certified them under MY2026, as does Edmunds; modelYear follows Lexus. The EPA entry cited is the standard 19-inch configuration. Lexus does not publish whether a heat pump is fitted, and no independent source states it either, so that field is left blank rather than estimated."
+      "notes": "MSRP excludes the $1,395 delivery fee. The entry electric ES and the longest-range one. Heated and ventilated front seats and a heated steering wheel are standard. Seats are synthetic leather. Range is with the standard 19-inch wheels; the optional 21-inch wheels drop it to 292 miles. Traffic Jam Assist comes with the optional Convenience Package. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't publish ground clearance or say whether the electric ES has a heat pump."
     },
     {
-      "id": "lexus-es-2027-500e-awd",
-      "url": "https://evcompare.org/2027/es/500e-awd/",
-      "catalogId": 68,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "lexus-es-2027-350e-luxury-fwd",
+      "url": "https://evcompare.org/2027/es/350e-luxury-fwd/",
+      "catalogId": 232,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lexus",
       "model": "ES",
-      "trim": "500e AWD",
+      "trim": "350e Luxury FWD",
       "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Midsize Car",
-      "onSaleDate": "2026-09",
+      "onSaleDate": null,
+      "msrp": 56010,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 307,
+        "source": "https://pressroom.lexus.com/2027-lexus-es-battery-electric-models-return-with-up-to-307-miles-of-epa-estimated-total-range/"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.4,
+        "horsepowerHp": 221,
+        "topSpeedMph": 99
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 13.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/ES",
+        "review": "https://www.edmunds.com/lexus/es/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50450"
+      },
+      "notes": "MSRP excludes the $1,395 delivery fee. Adds semi-aniline leather, Mark Levinson audio, a head-up display and a 360-degree camera to the 350e Premium. Heated, ventilated and reclining rear seats come with the optional Executive Package. Range is with the standard 19-inch wheels; the optional 21-inch wheels drop it to 292 miles. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't publish ground clearance or say whether the electric ES has a heat pump."
+    },
+    {
+      "id": "lexus-es-2027-500e-premium-awd",
+      "url": "https://evcompare.org/2027/es/500e-premium-awd/",
+      "catalogId": 68,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "ES",
+      "trim": "500e Premium AWD",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Midsize Car",
+      "onSaleDate": null,
       "msrp": 50610,
       "doors": 4,
       "rearDoorStyle": "Hinged",
@@ -9082,8 +9163,8 @@
       "allWheelDriveAvailable": true,
       "battery": {
         "usableKwh": 74.7,
-        "warrantyYears": null,
-        "warrantyMiles": null
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
       },
       "range": {
         "epaMiles": 276,
@@ -9105,12 +9186,12 @@
       "techFeatures": {
         "appleCarPlay": true,
         "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
+          "available": true,
+          "name": "Traffic Jam Assist",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -9118,14 +9199,13 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        21
+        19
       ],
       "seats": {
-        "leatherAvailable": null,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 13.3,
@@ -9135,25 +9215,107 @@
       "towCapacityLbs": 0,
       "groundClearanceIn": null,
       "links": {
-        "manufacturerSpec": "https://pressroom.lexus.com/vehicle/2027-lexus-es-electric/",
-        "review": "https://pressroom.lexus.com/2027-lexus-es-battery-electric-models-return-with-up-to-307-miles-of-epa-estimated-total-range/",
+        "manufacturerSpec": "https://www.lexus.com/models/ES",
+        "review": "https://www.edmunds.com/lexus/es/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50452"
       },
-      "notes": "Dual-motor DIRECT4 AWD version of the first-ever battery-electric ES, arriving at dealers September 2026. Base \"Premium\" grade shown; a \"Luxury\" grade is also offered. 276-mile range is on standard 19-inch wheels (272 mi with optional 21-inch wheels). MSRP of $50,610 is before the $1,395 delivery fee. Lexus designates these BEV models MY2027 (press release of 2026-08-10) but EPA certified them under MY2026, as does Edmunds; modelYear follows Lexus. The EPA entry cited is the standard 19-inch configuration. Lexus does not publish whether a heat pump is fitted, and no independent source states it either, so that field is left blank rather than estimated."
+      "notes": "MSRP excludes the $1,395 delivery fee. The 350e Premium with a second motor, all-wheel drive and 338 hp. Heated and ventilated front seats and a heated steering wheel are standard. Seats are synthetic leather. Range is with the standard 19-inch wheels; the optional 21-inch wheels drop it to 272 miles. Traffic Jam Assist comes with the optional Convenience Package. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't publish ground clearance or say whether the electric ES has a heat pump."
     },
     {
-      "id": "lexus-rz-2026-350e-fwd",
-      "url": "https://evcompare.org/2026/rz/350e-fwd/",
+      "id": "lexus-es-2027-500e-luxury-awd",
+      "url": "https://evcompare.org/2027/es/500e-luxury-awd/",
+      "catalogId": 233,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "ES",
+      "trim": "500e Luxury AWD",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Midsize Car",
+      "onSaleDate": null,
+      "msrp": 59010,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.7,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 276,
+        "source": "https://pressroom.lexus.com/2027-lexus-es-battery-electric-models-return-with-up-to-307-miles-of-epa-estimated-total-range/"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.1,
+        "horsepowerHp": 338,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        19
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 13.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/ES",
+        "review": "https://www.edmunds.com/lexus/es/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50452"
+      },
+      "notes": "MSRP excludes the $1,395 delivery fee. Adds semi-aniline leather, Mark Levinson audio, a head-up display and a 360-degree camera to the 500e Premium. Range is with the standard 19-inch wheels; the optional 21-inch wheels drop it to 272 miles. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't publish ground clearance or say whether the electric ES has a heat pump."
+    },
+    {
+      "id": "lexus-rz-2027-350e-fwd",
+      "url": "https://evcompare.org/2027/rz/350e-fwd/",
       "catalogId": 69,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lexus",
       "model": "RZ",
       "trim": "350e FWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
-      "onSaleDate": null,
-      "msrp": 47395,
+      "onSaleDate": "2027",
+      "msrp": 46100,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -9165,17 +9327,17 @@
       "allWheelDriveAvailable": true,
       "battery": {
         "usableKwh": 74.69,
-        "warrantyYears": 10,
-        "warrantyMiles": 150000
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
       },
       "range": {
         "epaMiles": 301,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50291"
+        "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
-        "zeroTo60Sec": 7.2,
+        "zeroTo60Sec": 7.1,
         "horsepowerHp": 221,
-        "topSpeedMph": null
+        "topSpeedMph": 99
       },
       "charging": {
         "portType": "NACS",
@@ -9201,42 +9363,123 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        18,
-        20
+        18
       ],
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": true
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 34.1,
         "maxCubicFeet": null,
         "frunkCubicFeet": 0
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 1500,
       "groundClearanceIn": 7.9,
       "links": {
         "manufacturerSpec": "https://www.lexus.com/models/RZ",
-        "review": "https://pressroom.lexus.com/2026-lexus-rz-adds-more-power-and-performance-2/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50291"
+        "review": "https://www.edmunds.com/lexus/rz/",
+        "epaWindowSticker": null
       },
-      "notes": "Entry FWD trim of the redesigned-for-2026 RZ lineup (added alongside carryover 450e AWD and new 550e F SPORT AWD). Lexus Safety System+ 3.0 is standard: pre-collision system with pedestrian detection, adaptive cruise, and lane tracing assist. No frunk. 10-80% DC fast charge takes about 30 minutes. Battery warranty is 10 years / 150,000 miles (capacity retention above 70%). Interior is synthetic leather (not genuine) with a heated steering wheel standard; ventilated front seats and heated rear seats are available. Public sources for this trim are limited: neither Lexus nor the usual US spec databases publish a top speed or state whether a heat pump is fitted, so both are left blank rather than estimated."
+      "notes": "MSRP excludes the $1,395 delivery fee. Due at dealers in early 2027. The entry RZ and the longest-range one. Heated and ventilated front seats and a heated steering wheel are standard. Seats are synthetic leather. Range is Lexus's estimate; EPA hasn't listed the 2027 RZ yet. No front trunk. Lexus doesn't say whether it has a heat pump."
     },
     {
-      "id": "lexus-rz-2026-550e-f-sport-awd",
-      "url": "https://evcompare.org/2026/rz/550e-f-sport-awd/",
-      "catalogId": 70,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "lexus-rz-2027-350e-premium-fwd",
+      "url": "https://evcompare.org/2027/rz/350e-premium-fwd/",
+      "catalogId": 234,
+      "lastVerifiedDate": "2026-12-28",
       "make": "Lexus",
       "model": "RZ",
-      "trim": "550e F SPORT AWD",
-      "modelYear": 2026,
+      "trim": "350e Premium FWD",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
-      "onSaleDate": null,
-      "msrp": 58395,
+      "onSaleDate": "2027",
+      "msrp": 48575,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.69,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 301,
+        "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.1,
+        "horsepowerHp": 221,
+        "topSpeedMph": 99
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 34.9,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/RZ",
+        "review": "https://www.edmunds.com/lexus/rz/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes the $1,395 delivery fee. Due at dealers in early 2027. Adds a panoramic glass roof, a hands-free power liftgate and a 360-degree camera to the 350e. Seats are synthetic leather. The optional 20-inch wheels drop the range to 284 miles. Traffic Jam Assist is an option. It steers for you, under your supervision, below 25 mph on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Range is Lexus's estimate; EPA hasn't listed the 2027 RZ yet. No front trunk. Lexus doesn't say whether it has a heat pump."
+    },
+    {
+      "id": "lexus-rz-2027-450e-awd",
+      "url": "https://evcompare.org/2027/rz/450e-awd/",
+      "catalogId": 235,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "RZ",
+      "trim": "450e AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": "2027",
+      "msrp": 49600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -9247,18 +9490,18 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 76.96,
-        "warrantyYears": 10,
-        "warrantyMiles": 150000
+        "usableKwh": 74.69,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 229,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50220"
+        "epaMiles": 260,
+        "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
       },
       "performance": {
-        "zeroTo60Sec": 4.1,
-        "horsepowerHp": 402,
-        "topSpeedMph": null
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 308,
+        "topSpeedMph": 112
       },
       "charging": {
         "portType": "NACS",
@@ -9277,6 +9520,170 @@
         "handsFreeDriving": {
           "available": false,
           "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 34.1,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/RZ",
+        "review": "https://www.edmunds.com/lexus/rz/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes the $1,395 delivery fee. Due at dealers in early 2027. The 350e with a second motor, all-wheel drive and 308 hp. Seats are synthetic leather. Range is Lexus's estimate; EPA hasn't listed the 2027 RZ yet. Lexus lists 1,500 lb of towing for the all-wheel-drive RZ alongside a 3,500 lb figure it doesn't explain, so the lower one is shown. No front trunk. Lexus doesn't say whether it has a heat pump."
+    },
+    {
+      "id": "lexus-rz-2027-450e-premium-awd",
+      "url": "https://evcompare.org/2027/rz/450e-premium-awd/",
+      "catalogId": 236,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "RZ",
+      "trim": "450e Premium AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": "2027",
+      "msrp": 52075,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.69,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 260,
+        "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 308,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 34.9,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/RZ",
+        "review": "https://www.edmunds.com/lexus/rz/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes the $1,395 delivery fee. Due at dealers in early 2027. Adds a panoramic glass roof, a hands-free power liftgate and a 360-degree camera to the 450e. Seats are synthetic leather. The optional 20-inch wheels drop the range to 258 miles. Traffic Jam Assist is an option. It steers for you, under your supervision, below 25 mph on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Range is Lexus's estimate; EPA hasn't listed the 2027 RZ yet. Lexus lists 1,500 lb of towing for the all-wheel-drive RZ alongside a 3,500 lb figure it doesn't explain, so the lower one is shown. No front trunk. Lexus doesn't say whether it has a heat pump."
+    },
+    {
+      "id": "lexus-rz-2027-450e-luxury-awd",
+      "url": "https://evcompare.org/2027/rz/450e-luxury-awd/",
+      "catalogId": 237,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "RZ",
+      "trim": "450e Luxury AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": "2027",
+      "msrp": 57100,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 74.69,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 258,
+        "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.9,
+        "horsepowerHp": 308,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
           "subscriptionUsdPerMonth": null
         },
         "collisionAvoidanceAutoBrake": true,
@@ -9297,14 +9704,342 @@
         "maxCubicFeet": null,
         "frunkCubicFeet": 0
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 1500,
       "groundClearanceIn": 7.9,
       "links": {
         "manufacturerSpec": "https://www.lexus.com/models/RZ",
-        "review": "https://pressroom.lexus.com/2026-lexus-rz-adds-more-power-and-performance-2/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50220"
+        "review": "https://www.edmunds.com/lexus/rz/",
+        "epaWindowSticker": null
       },
-      "notes": "New top-performance dual-motor F SPORT trim for 2026, replacing the prior 450e as RZ's flagship (402 total system hp). Adds Mark Levinson 13-speaker audio, a head-up display, and Panoramic View Monitor over 350e/450e. No frunk. 10-80% DC fast charge takes about 30 minutes. Battery warranty is 10 years / 150,000 miles. Public sources for this trim are limited: neither Lexus nor the usual US spec databases publish a top speed or state whether a heat pump is fitted, so both are left blank rather than estimated."
+      "notes": "MSRP excludes the $1,395 delivery fee. Due at dealers in early 2027. Adds synthetic suede seats, heated rear seats, Mark Levinson audio, a head-up display and 20-inch wheels to the 450e Premium. Traffic Jam Assist is standard. It steers for you, under your supervision, below 25 mph on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Range is Lexus's estimate; EPA hasn't listed the 2027 RZ yet. Lexus lists 1,500 lb of towing for the all-wheel-drive RZ alongside a 3,500 lb figure it doesn't explain, so the lower one is shown. No front trunk. Lexus doesn't say whether it has a heat pump."
+    },
+    {
+      "id": "lexus-rz-2027-550e-f-sport-awd",
+      "url": "https://evcompare.org/2027/rz/550e-f-sport-awd/",
+      "catalogId": 70,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "RZ",
+      "trim": "550e F SPORT AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": "2027",
+      "msrp": 57375,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 76.96,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 229,
+        "source": "https://pressroom.lexus.com/2027-lexus-rz-brings-bold-energy-to-all-electric-luxury/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.1,
+        "horsepowerHp": 402,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 34.9,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 1500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/RZ",
+        "review": "https://www.edmunds.com/lexus/rz/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes the $1,395 delivery fee. Due at dealers in early 2027. The quickest RZ, with 402 hp and simulated gear shifts (M Mode). Synthetic suede seats, heated rear seats and a head-up display are standard. Traffic Jam Assist is an option. It steers for you, under your supervision, below 25 mph on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Range is Lexus's estimate; EPA hasn't listed the 2027 RZ yet. Lexus lists 1,500 lb of towing for the all-wheel-drive RZ alongside a 3,500 lb figure it doesn't explain, so the lower one is shown. No front trunk. Lexus doesn't say whether it has a heat pump."
+    },
+    {
+      "id": "lexus-tz-2027-450e-premium-awd",
+      "url": "https://evcompare.org/2027/tz/450e-premium-awd/",
+      "catalogId": 238,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "TZ",
+      "trim": "450e Premium AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 62500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 76.96,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 253,
+        "source": "https://www.lexus.com/models/TZ"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.2,
+        "horsepowerHp": 308,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 13.8,
+        "maxCubicFeet": 91.5,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 2400,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/TZ",
+        "review": "https://www.edmunds.com/lexus/tz/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes the $1,550 delivery fee. Lexus's first three-row electric SUV, in its entry trim. Heated and ventilated front seats, a heated steering wheel and a panoramic glass roof are standard. Seats are synthetic leather. Towing 2,400 lb needs the optional Convenience Package. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump."
+    },
+    {
+      "id": "lexus-tz-2027-450e-premium-touring-awd",
+      "url": "https://evcompare.org/2027/tz/450e-premium-touring-awd/",
+      "catalogId": 239,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "TZ",
+      "trim": "450e Premium Touring AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": "2027",
+      "msrp": 70500,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 95.82,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 315,
+        "source": "https://www.lexus.com/models/TZ"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.4,
+        "horsepowerHp": 308,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 13.8,
+        "maxCubicFeet": 91.5,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/TZ",
+        "review": "https://www.edmunds.com/lexus/tz/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds a larger battery, rear-wheel steering and more towing to the Premium, and has the longest range of any TZ. Seats are synthetic leather. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump."
+    },
+    {
+      "id": "lexus-tz-2027-450e-luxury-awd",
+      "url": "https://evcompare.org/2027/tz/450e-luxury-awd/",
+      "catalogId": 240,
+      "lastVerifiedDate": "2026-12-28",
+      "make": "Lexus",
+      "model": "TZ",
+      "trim": "450e Luxury AWD",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": "2027",
+      "msrp": 79000,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 95.82,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 279,
+        "source": "https://www.lexus.com/models/TZ"
+      },
+      "performance": {
+        "zeroTo60Sec": 6.5,
+        "horsepowerHp": 308,
+        "topSpeedMph": 112
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": true,
+          "name": "Traffic Jam Assist",
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        22
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 13.8,
+        "maxCubicFeet": 91.5,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 7.9,
+      "links": {
+        "manufacturerSpec": "https://www.lexus.com/models/TZ",
+        "review": "https://www.edmunds.com/lexus/tz/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds synthetic suede trim, second-row seats with heating, ventilation and footrests, a heated third row, Mark Levinson audio and 22-inch wheels to the Premium Touring. The larger wheels cut its range. Lexus plans a dealer-installed upgrade in 2027 that raises it to 402 hp and a 5.2-second 0-60. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump."
     },
     {
       "id": "lucid-air-2025-pure-rwd",

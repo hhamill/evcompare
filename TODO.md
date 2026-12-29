@@ -19,8 +19,7 @@ Remaining gaps across these 13 entries are now down to 25, concentrated in seat-
 - [ ] Mercedes-Benz EQS Sedan 580 4MATIC (2025) — `towCapacityLbs`, `groundClearanceIn`
 - [ ] Volvo EC40 Single Motor Extended Range RWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
 - [ ] Volvo EC40 Twin Motor AWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
-- [ ] Lexus RZ 350e FWD (2026) — `cargo.maxCubicFeet`, `towCapacityLbs`
-- [ ] Lexus RZ 550e F SPORT AWD (2026) — `cargo.maxCubicFeet`, `towCapacityLbs`
+- [ ] Lexus RZ (2027) — `cargo.maxCubicFeet` (tow filled 2026-12-28)
 - [ ] VinFast VF8 Eco AWD (2025) — `seats.ventilatedAvailable`, `seats.heatedRearSeats`
 - [ ] VinFast VF8 Plus AWD (2025) — `seats.ventilatedAvailable`, `seats.heatedRearSeats`
 - [ ] VinFast VF9 Plus AWD (2025) — `wheelSizesIn`, `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
@@ -1796,8 +1795,7 @@ matters: the Ioniq 5 SE Standard Range in this dataset is `false` while the Limi
 ### Batch E — Lexus, Toyota, Subaru (11 records)
 - [ ] 2027 Lexus ES — 350e FWD · _heat pump + top speed_
 - [ ] 2027 Lexus ES — 500e AWD · _heat pump + top speed_
-- [ ] 2026 Lexus RZ — 350e FWD · _heat pump + top speed_
-- [ ] 2026 Lexus RZ — 550e F SPORT AWD · _heat pump + top speed_
+- [ ] Lexus RZ (2027) · _heat pump_ (top speed filled 2026-12-28: 99 mph for the 350e, 112 for the rest)
 - [ ] 2026 Toyota bZ — XLE FWD · _top speed_
 - [ ] 2026 Toyota bZ — Limited AWD · _top speed_
 - [ ] 2026 Toyota bZ Woodland — Woodland · _heat pump + top speed_
@@ -3150,7 +3148,7 @@ specification, features and pricing pages plus kia.com's trim comparison.
   heated rear seats, and Wind had heated rear seats; Kia's 2027 sheets say otherwise. Level 2 is
   10.9 kW, not 11. Their "Review" link was Kia's own spec sheet; it is now Edmunds.
 - [ ] EV9 needs 2027 EPA links; Energy Star has none yet
-- [ ] Lexus ES (2) and RZ (2) also use a maker press release as their "Review" link
+- [x] Lexus ES and RZ used a maker press release as their "Review" link: now Edmunds (2026-12-28)
 
 ## Ioniq 5 batch (2026-12-28)
 
@@ -3180,6 +3178,29 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
   page says a 3,500 lb maximum, so check this again in the rebase.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
+
+## Lexus batch (2026-12-28)
+
+RZ rebased to MY2027 (2 trims to 6), TZ added (3 trims), and the ES filled out with its Luxury grades (2 trims to 4).
+Sources are lexus.com's trim comparison and the spec-sheet PDFs on pressroom.lexus.com. The PDFs only open from the
+newsroom page, and the newsroom refuses `curl`; both work in the browser pane.
+
+- **Battery warranty was wrong on the RZ**: we had 10 years / 150,000 miles, which is Lexus's hybrid battery
+  warranty. Lexus's service page and the 2026 RZ warranty guide say 8 years / 100,000 miles for electric cars.
+- **Lexus prices include delivery** on lexus.com and in its releases ($1,395 for ES and RZ, $1,550 for TZ). Ours don't.
+- **RZ cargo follows the grade, not the drivetrain**: 34.1 cu ft on the standard grade, 34.9 on the others.
+- **RZ heated rear seats** are only on the Luxury and F SPORT; the 2026 350e entry wrongly said yes.
+- **RZ battery**: the spec sheet says 74.69 kWh for every trim; lexus.com and the release say 76.96 for the 550e, which we use.
+- **TZ Luxury 0-60**: 6.5 s on lexus.com, 6.4 in the spec sheet. We use lexus.com.
+- **Traffic Jam Assist counts as hands-free**: Lexus's ES and TZ releases say "hands-free steering assistance". On the ES
+  Premium it is in the Convenience Package on lexus.com, though the August spec sheet says not offered.
+- **`onSaleDate` "2027"** is new, for cars whose maker says only "early 2027". Blank would display as "Available now".
+- [ ] RZ and TZ need 2027 EPA links, and the TZ an `epaSizeClass`; Energy Star has none yet
+- [ ] RZ AWD tow rating: the sheet prints 1,500 and 3,500 lb without explanation. We show 1,500
+- [ ] Lexus Drive Connect price: not found on lexus.com or support.lexus.com. Toyota's equivalent plan is $15 a month
+- [ ] TZ: front trunk and heat pump not confirmed. lexus.com shows "Parser Error" where the 3,500 lb tow package should be
+- [ ] Past on-sale dates still showing on cars now at dealers: BMW iX3, Jeep Recon, Rivian R2 Performance, Volvo EX60 (4).
+  Confirm each has arrived, then clear the date
 
 ## EPA links (2026-12-28)
 
@@ -3377,7 +3398,7 @@ Subaru's June 2026 price releases.
 - **0-60**: Solterra XT 4.8s and Uncharted GT 4.2s are Edmunds tests. The GT's old 4.7 had no source.
 - **Top speed**: Solterra XT 101 mph is Car and Driver's, as reported by Electrek.
 - The old Uncharted notes said it was on a different platform from the Solterra; that claim is gone.
-- [ ] Lexus ES/RZ may offer the same Traffic Jam Assist: check when rebasing (Toyota checked, see "Toyota batch")
+- [x] Lexus ES/RZ may offer the same Traffic Jam Assist: yes, checked 2026-12-28 (see "Lexus batch")
 - [ ] Solterra heat pump: was "no" on the 2025, not confirmed for the redesigned car, so blank
 - [ ] Uncharted: no source for a V2L outlet either way; Sport needs a 0-60 and top speed
 - [ ] Solterra Premium and Limited (233 hp) need a 0-60 and top speed
@@ -3418,7 +3439,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [ ] **Hyundai Ioniq 9** MY2026 → MY2027: waiting on Hyundai's price sheet. As of 2026-12-28 only press reports, for S $58,955, Calligraphy $74,990 and Black Ink $75,490 (replaces Calligraphy Design). The 2026 is now complete, see "Ioniq 9 batch" above
 - [x] **Kia EV6** MY2026 → MY2027: done 2026-12-28, now all 7 trims (see "Kia batch" above)
 - [x] **Kia EV9** MY2026 → MY2027: done 2026-12-28, now all 5 trims (see "Kia batch" above)
-- [ ] **Lexus RZ** MY2026 → MY2027: 350e $47,495 with delivery; dealers early 2027
+- [x] **Lexus RZ** MY2026 → MY2027: done 2026-12-28, all 6 trims (see "Lexus batch" above)
 - [ ] **Lucid Air** MY2025 → MY2027: prices unchanged
 - [ ] **Lucid Gravity** MY2026 → MY2027: Touring $79,900, Grand Touring $98,900
 - [ ] **MINI Countryman Electric** MY2025 → MY2027: SE ALL4 from $45,200, 216 mi
@@ -3460,7 +3481,7 @@ On sale in the US, or reported as arriving at dealers:
 - [x] **Kia EV3** (2027): done 2026-12-28, all 7 trims (see "Kia batch" above)
 - [x] **Subaru Trailseeker** (2027): done 2026-12-28, all 3 trims (see "Subaru batch" above)
 - [x] **Toyota C-HR** (2027): done 2026-12-28, both trims (see "Toyota batch" above)
-- [ ] **Lexus TZ** (2027), three-row: from $64,050 with destination, up to 315 mi
+- [x] **Lexus TZ** (2027), three-row: done 2026-12-28, all 3 trims (see "Lexus batch" above)
 - [ ] **Mercedes-Benz GLC Electric** (2027): GLC 400 4MATIC $63,500, 350 mi. Deliveries were due late 2026; confirm they began
 - [ ] **Mitsubishi Eclipse Sportback EV** (2027), Leaf-based: $37,745, 282 mi. Confirm it has reached dealers
 - [x] **Genesis GV60 Magma** (2027): done 2026-12-28 with the GV60 rebase
@@ -3487,6 +3508,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **232** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60). The audit now flags reuse.
+  have reused it. The next id is **241** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
