@@ -1386,6 +1386,22 @@
     "range": 306,
     "fetchedOn": "2026-12-28"
   },
+  "50639": {
+    "year": 2027,
+    "make": "VinFast",
+    "model": "VF 8 Eco",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 256,
+    "fetchedOn": "2026-12-28"
+  },
+  "50641": {
+    "year": 2027,
+    "make": "VinFast",
+    "model": "VF 9 Plus",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 287,
+    "fetchedOn": "2026-12-28"
+  },
   "50642": {
     "year": 2027,
     "make": "Hyundai",
@@ -1664,6 +1680,14 @@
     "model": "Equinox EV FWD",
     "vclass": "Small Sport Utility Vehicle 2WD",
     "range": 319,
+    "fetchedOn": "2026-12-28"
+  },
+  "50842": {
+    "year": 2027,
+    "make": "VinFast",
+    "model": "VF 8 Plus",
+    "vclass": "Standard Sport Utility Vehicle 4WD",
+    "range": 224,
     "fetchedOn": "2026-12-28"
   },
   "50844": {

@@ -20,9 +20,9 @@ Remaining gaps across these 13 entries are now down to 25, concentrated in seat-
 - [ ] Volvo EC40 Single Motor Extended Range RWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
 - [ ] Volvo EC40 Twin Motor AWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
 - [ ] Lexus RZ (2027) — `cargo.maxCubicFeet` (tow filled 2026-12-28)
-- [ ] VinFast VF8 Eco AWD (2025) — `seats.ventilatedAvailable`, `seats.heatedRearSeats`
-- [ ] VinFast VF8 Plus AWD (2025) — `seats.ventilatedAvailable`, `seats.heatedRearSeats`
-- [ ] VinFast VF9 Plus AWD (2025) — `wheelSizesIn`, `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
+- [ ] VinFast VF8 Eco (2027) — `seats.heatedRearSeats` (VinFast's own sources conflict)
+- [x] VinFast VF8 Plus: filled 2026-12-30 from VinFast's 2027 spec sheet
+- [x] VinFast VF9 Plus: filled 2026-12-30 from VinFast's 2027 spec sheet
 
 Not planning to chase these further without a specific reason to — each was already searched for this session and came up empty on a reliable, US-specific, real source (not a vague/conflicting claim). Only fill one in if a genuinely solid source turns up; check the box and note the source when it does.
 
@@ -3205,6 +3205,17 @@ join on their own. The data has gone from 149 to 250+ trims since they were last
 - [ ] Thresholds: makes get a page at 4 trims and body styles at 5. See which pages appeared or vanished
 - [ ] Spot-check the live pages and `sitemap.xml`, not only the local build
 
+## VinFast VF8 and VF9 (2026-12-30)
+
+- **Source**: the 2027 US spec sheets linked from vinfastauto.us, and prices from shop.vinfastauto.us. The 2027 VF8 sheet is short, so
+  cargo, tow, clearance, Android Auto, wireless charging and the heated steering wheel rest on the 2024 US sheet
+- **EPA**: 2027 ids 50639 (VF8 Eco), 50842 (VF8 Plus), 50641 (VF9 Plus) from the saved Energy Star list. EPA now calls them Standard SUVs
+- **VF9 price** is $62,900 on VinFast's own shop. Our old $75,000 was well out of date
+- [ ] VF8 Eco heated rear seats: the 2026-12-30 press release says standard, both spec sheets say no
+- [ ] VF9 heat pump: ArenaEV says yes, EV Database says no; the 2027 US sheet doesn't list one
+- [ ] Peak DC charging (150 kW) isn't on VinFast's sheets, and Autotrader.ca says 160 for the VF9
+- [ ] One blog claims the 2027 VF8 has a NACS port. VinFast says nothing about it, so we kept CCS
+
 ## Porsche Cayenne Electric (2026-12-30)
 
 - **Range**: porsche.com/usa/models/cayenne/cayenne-range/ is Porsche's own table of EPA figures by version. The configure page's "up to"
@@ -3760,8 +3771,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Subaru Uncharted** MY2026 → MY2027: done 2026-12-28, now all 3 trims (see "Subaru batch" above)
 - [x] **Toyota bZ** MY2026 → MY2027: done 2026-12-28, now all 5 trims (see "Toyota batch" above)
 - [x] **Toyota bZ Woodland** MY2026 → MY2027: done 2026-12-28, both trims (see "Toyota batch" above)
-- [ ] **VinFast VF8** MY2025 → MY2027: Eco $40,400, Plus $45,600
-- [ ] **VinFast VF9** MY2025 → MY2027: EPA lists VF 9 Plus
+- [x] **VinFast VF8**: done 2026-12-30 (see "VinFast VF8 and VF9" above)
+- [x] **VinFast VF9**: done 2026-12-30 (see "VinFast VF8 and VF9" above)
 - [ ] **Volvo EX90** MY2026 → MY2027: EPA lists it (300 mi, 310 on 21s) but on 2026-12-29 Volvo had no 2027 prices and none in its
   inventory. The Single Motor goes away for 2027. The 2026s are corrected, see "Volvo EX90 and EX60" above
 

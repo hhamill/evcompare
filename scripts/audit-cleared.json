@@ -23,18 +23,6 @@
     "why": "Not a converted European figure \u2014 MINI USA publishes exactly this. Its own specs page states 'a towing capacity of up to 2,645 pounds with the available factory-installed trailer hitch', and the same number appears in the page's FAQ structured data and a spec row. The factory hitch is offered in the US. Same pattern as the Porsche entries: round in kg (1,200) and still the manufacturer's own US spec.",
     "clearedOn": "2026-12-28"
   },
-  "unit-tell/vinfast-vf8-2025-eco-awd/tow3968": {
-    "why": "Not a converted European figure smuggled in \u2014 3,968 lb is VinFast's published US spec, carried consistently by KBB across model years and trims, Carweek and Edmunds. VinFast is a Vietnamese maker and its US material is metric-derived throughout, so round-in-kg is the house style rather than a sourcing error. Same pattern as the Porsche and MINI entries.",
-    "clearedOn": "2026-08-28"
-  },
-  "unit-tell/vinfast-vf8-2025-plus-awd/tow3968": {
-    "why": "Not a converted European figure smuggled in \u2014 3,968 lb is VinFast's published US spec, carried consistently by KBB across model years and trims, Carweek and Edmunds. VinFast is a Vietnamese maker and its US material is metric-derived throughout, so round-in-kg is the house style rather than a sourcing error. Same pattern as the Porsche and MINI entries.",
-    "clearedOn": "2026-08-28"
-  },
-  "unit-tell/vinfast-vf9-2025-plus-awd/tow3968": {
-    "why": "Not a converted European figure smuggled in \u2014 3,968 lb is VinFast's published US spec, carried consistently by KBB across model years and trims, Carweek and Edmunds. VinFast is a Vietnamese maker and its US material is metric-derived throughout, so round-in-kg is the house style rather than a sourcing error. Same pattern as the Porsche and MINI entries.",
-    "clearedOn": "2026-08-28"
-  },
   "unit-tell/mercedes-benz-glc-2027-400-4matic/tow5291": {
     "why": "Not a converted European figure we took by mistake: mbusa.com's own GLC 400 4MATIC Electric page lists a towing capacity of 5,291 lbs with the optional trailer hitch.",
     "clearedOn": "2026-12-29"
@@ -101,6 +89,18 @@
   },
   "unit-tell/porsche-cayenne-coupe-electric-2027-turbo/tow7716": {
     "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Cayenne Electric and Cayenne Coupe Electric list 7,716 lb for every trim.",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/vinfast-vf8-2027-eco/tow3968": {
+    "why": "Not a converted European figure we took by mistake: VinFast's own US spec sheets list 3,968 lb (braked) for the VF 8 (2024 sheet) and VF 9 (2027 sheet).",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/vinfast-vf8-2027-plus/tow3968": {
+    "why": "Not a converted European figure we took by mistake: VinFast's own US spec sheets list 3,968 lb (braked) for the VF 8 (2024 sheet) and VF 9 (2027 sheet).",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/vinfast-vf9-2027-plus/tow3968": {
+    "why": "Not a converted European figure we took by mistake: VinFast's own US spec sheets list 3,968 lb (braked) for the VF 8 (2024 sheet) and VF 9 (2027 sheet).",
     "clearedOn": "2026-12-30"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:8b620dc306eb6e2cdc4393407a86caec5f315a779fa2a13026bda3930d90d93e",
+  "hash": "sha256:ac54d4bcfd0ace0ec4453df2395fc95e82778337d9db19a7c74a28dcca462b02",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -17637,18 +17637,18 @@
       "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, synthetic suede seats, a power passenger seat and a 360-degree camera to the SE. Heated rear seats and a panoramic glass roof are options. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on controlled-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed, and we could not confirm whether it has a heat pump. Range is Toyota's estimate, not an EPA rating."
     },
     {
-      "id": "vinfast-vf8-2025-eco-awd",
-      "url": "https://evcompare.org/2025/vf8/eco-awd/",
+      "id": "vinfast-vf8-2027-eco",
+      "url": "https://evcompare.org/2027/vf8/eco/",
       "catalogId": 115,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "VinFast",
       "model": "VF8",
-      "trim": "Eco AWD",
-      "modelYear": 2025,
+      "trim": "Eco",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
-      "epaSizeClass": "Special Purpose",
+      "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 39900,
+      "msrp": 40400,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -17661,14 +17661,14 @@
       "battery": {
         "usableKwh": 87.7,
         "warrantyYears": 10,
-        "warrantyMiles": 125000
+        "warrantyMiles": null
       },
       "range": {
         "epaMiles": 256,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49086"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50639"
       },
       "performance": {
-        "zeroTo60Sec": 5.9,
+        "zeroTo60Sec": 6.4,
         "horsepowerHp": 349,
         "topSpeedMph": 124
       },
@@ -17679,12 +17679,15 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": false, "costUsd": null }
+        "nacsAdapter": {
+          "available": false,
+          "costUsd": null
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
-        "androidAuto": null,
-        "wirelessPhoneCharging": null
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -17701,7 +17704,7 @@
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
+        "ventilatedAvailable": false,
         "heatedSteeringWheel": true,
         "heatedRearSeats": null
       },
@@ -17713,25 +17716,25 @@
       "towCapacityLbs": 3968,
       "groundClearanceIn": 6.8,
       "links": {
-        "manufacturerSpec": "https://vinfastauto.us/vehicles/vf-8",
-        "review": "https://www.kbb.com/vinfast/vf-8/2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49086"
+        "manufacturerSpec": "https://static-cms-prod.vinfastauto.us/statics/specification-sheet/vf8/VF8-MY27-VFUS-Specification-1.4%201.pdf",
+        "review": "https://www.kbb.com/vinfast/vf-8/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50639"
       },
-      "notes": "VF8 is sold only as a dual-motor AWD vehicle in the US — no single-motor RWD trim is offered. 10-year/125,000-mile vehicle warranty, longer than most competitors'. Seats are vegan (synthetic) leather, not genuine."
+      "notes": "MSRP excludes the $1,390 destination fee. The entry VF8, with more range and less power than the Plus. Heated front seats are standard, in synthetic leather. We've left heated rear seats blank because VinFast disagrees with itself: a December 2026 press release says they're standard, but its 2027 spec sheet lists them only on the Plus. It has a CCS port, and VinFast doesn't offer a NACS adapter, so it can't use Tesla Superchargers. The vehicle warranty is 10 years or 125,000 miles; the battery is covered for 10 years with no mileage limit. The tow rating is for a trailer with its own brakes; without them it's 1,653 lb. Cargo, tow rating and ground clearance come from VinFast's 2024 spec sheet, as the 2027 one leaves them out."
     },
     {
-      "id": "vinfast-vf8-2025-plus-awd",
-      "url": "https://evcompare.org/2025/vf8/plus-awd/",
+      "id": "vinfast-vf8-2027-plus",
+      "url": "https://evcompare.org/2027/vf8/plus/",
       "catalogId": 116,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "VinFast",
       "model": "VF8",
-      "trim": "Plus AWD",
-      "modelYear": 2025,
+      "trim": "Plus",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
-      "epaSizeClass": "Special Purpose",
+      "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 44900,
+      "msrp": 45600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -17744,14 +17747,14 @@
       "battery": {
         "usableKwh": 87.7,
         "warrantyYears": 10,
-        "warrantyMiles": 125000
+        "warrantyMiles": null
       },
       "range": {
-        "epaMiles": 235,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49087"
+        "epaMiles": 224,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50842"
       },
       "performance": {
-        "zeroTo60Sec": 5.5,
+        "zeroTo60Sec": 5.6,
         "horsepowerHp": 402,
         "topSpeedMph": 124
       },
@@ -17762,12 +17765,15 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": false, "costUsd": null }
+        "nacsAdapter": {
+          "available": false,
+          "costUsd": null
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
-        "androidAuto": null,
-        "wirelessPhoneCharging": null
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -17784,9 +17790,9 @@
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
+        "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": null
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 13.2,
@@ -17796,25 +17802,25 @@
       "towCapacityLbs": 3968,
       "groundClearanceIn": 6.8,
       "links": {
-        "manufacturerSpec": "https://vinfastauto.us/vehicles/vf-8",
-        "review": "https://www.kbb.com/vinfast/vf-8/2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49087"
+        "manufacturerSpec": "https://static-cms-prod.vinfastauto.us/statics/specification-sheet/vf8/VF8-MY27-VFUS-Specification-1.4%201.pdf",
+        "review": "https://www.kbb.com/vinfast/vf-8/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50842"
       },
-      "notes": "Plus trim adds power (402 hp vs. 349 hp on Eco) but has slightly less EPA range (235 vs. 256 mi). 20-inch wheels vs. Eco's 19-inch."
+      "notes": "MSRP excludes the $1,390 destination fee. Adds power, 20-inch wheels, ventilated front seats, heated rear seats and a panoramic sunroof to the Eco, and gives up 32 miles of range. Seats are synthetic leather. It has a CCS port, and VinFast doesn't offer a NACS adapter, so it can't use Tesla Superchargers. The vehicle warranty is 10 years or 125,000 miles; the battery is covered for 10 years with no mileage limit. The tow rating is for a trailer with its own brakes; without them it's 1,653 lb. Cargo, tow rating and ground clearance come from VinFast's 2024 spec sheet, as the 2027 one leaves them out."
     },
     {
-      "id": "vinfast-vf9-2025-plus-awd",
-      "url": "https://evcompare.org/2025/vf9/plus-awd/",
+      "id": "vinfast-vf9-2027-plus",
+      "url": "https://evcompare.org/2027/vf9/plus/",
       "catalogId": 117,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "VinFast",
       "model": "VF9",
-      "trim": "Plus AWD",
-      "modelYear": 2025,
+      "trim": "Plus",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
-      "epaSizeClass": "Special Purpose",
+      "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 75000,
+      "msrp": 62900,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -17831,7 +17837,7 @@
       },
       "range": {
         "epaMiles": 287,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49088"
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50641"
       },
       "performance": {
         "zeroTo60Sec": 6.7,
@@ -17845,12 +17851,15 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": null,
-        "nacsAdapter": { "available": false, "costUsd": null }
+        "nacsAdapter": {
+          "available": false,
+          "costUsd": null
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
-        "androidAuto": null,
-        "wirelessPhoneCharging": null
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -17862,12 +17871,14 @@
         "laneKeepAssist": true,
         "adaptiveCruiseControl": true
       },
-      "wheelSizesIn": null,
+      "wheelSizesIn": [
+        21
+      ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 7.5,
@@ -17875,13 +17886,13 @@
         "frunkCubicFeet": 3.5
       },
       "towCapacityLbs": 3968,
-      "groundClearanceIn": 7.1,
+      "groundClearanceIn": 7.2,
       "links": {
-        "manufacturerSpec": "https://vinfastauto.us/vehicles/vf-9",
-        "review": "https://www.kbb.com/vinfast/vf-9/2025/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49088"
+        "manufacturerSpec": "https://static-cms-prod.vinfastauto.us/statics/specification-sheet/vf9/MY27_VF9_VFUS_SpecificationSheet_Sep2026%201.pdf",
+        "review": "https://www.kbb.com/vinfast/vf-9/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50641"
       },
-      "notes": "3-row, 7-passenger flagship SUV. The Eco trim (349 hp, EPA-rated 330 mi) starts around $62,900. Seats are vegan (synthetic) leather, not genuine. Public sources for this model are limited on heat pump, and they disagree: one overseas spec table lists the VF 9 as not having one while VinFast's general marketing describes heat-pump climate control across the range. The VF 8 is confirmed standard on both trims, but that is not evidence for this model, so the field is left blank."
+      "notes": "MSRP excludes the $1,390 destination fee. A three-row SUV with seven seats, or six with second-row captain's chairs for $1,250. The only VF9 on sale; VinFast lists a cheaper Eco as \"to be confirmed\". The first two rows have heated, ventilated and massaging seats, in synthetic leather. It has a CCS port, and VinFast doesn't offer a NACS adapter, so it can't use Tesla Superchargers. The vehicle warranty is 10 years or 125,000 miles. The tow rating is for a trailer with its own brakes; without them it's 1,653 lb. The trailer hitch is a dealer accessory. A power outlet is standard, but VinFast doesn't say how much power it gives, so we don't count it as V2L. Heat pump is blank because public sources disagree."
     },
     {
       "id": "volkswagen-id-buzz-2025-pro-s-rwd",
