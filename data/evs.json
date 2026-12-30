@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:f406a1e1801b0acbeda64ebb766392e1e922469e6fb14b680d9354c150fecf6d",
+  "hash": "sha256:8924c73fed584ad67254329839f3b5958c1ff530d776566494909305e4a7440f",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 271,
+  "count": 272,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -8511,7 +8511,7 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 94,
+        "usableKwh": 93.9,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
@@ -8575,18 +8575,18 @@
       "notes": "MSRP excludes the $1,995 destination fee; Jeep's website shows the $66,995 total. The Moab is the only version so far. It has removable doors, 33-inch all-terrain tires on 18-inch wheels, a locking rear axle and synthetic leather seats, with heated front seats and a heated steering wheel standard. Ventilated front seats and heated rear seats come in the $1,995 Comfort Package. The hitch for towing 3,300 lb is part of a $995 package. Jeep claims fast charging at up to 200 kW, or 5% to 80% in 28 minutes; one reviewer saw 160 kW. An Overland version with road tires and more range is expected in 2027, and 2027 models are reported to switch to a NACS port. We couldn't confirm whether it has a heat pump."
     },
     {
-      "id": "jeep-wagoneer-s-2025-launch-edition-awd",
-      "url": "https://evcompare.org/2025/wagoneer-s/launch-edition-awd/",
-      "catalogId": 60,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "jeep-wagoneer-s-2025-limited-awd",
+      "url": "https://evcompare.org/2025/wagoneer-s/limited-awd/",
+      "catalogId": 322,
+      "lastVerifiedDate": "2026-12-30",
       "make": "Jeep",
       "model": "Wagoneer S",
-      "trim": "Launch Edition AWD",
+      "trim": "Limited AWD",
       "modelYear": 2025,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
-      "msrp": 71995,
+      "msrp": 65200,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -8597,7 +8597,7 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 100.5,
+        "usableKwh": 93.9,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
@@ -8606,8 +8606,8 @@
         "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49093"
       },
       "performance": {
-        "zeroTo60Sec": 3.4,
-        "horsepowerHp": 600,
+        "zeroTo60Sec": 4,
+        "horsepowerHp": 500,
         "topSpeedMph": 124
       },
       "charging": {
@@ -8617,7 +8617,10 @@
         "level2Kw": 11,
         "vehicleToLoad": false,
         "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 230 }
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 230
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -8638,7 +8641,93 @@
         20
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 30.6,
+        "maxCubicFeet": 61,
+        "frunkCubicFeet": 3
+      },
+      "towCapacityLbs": 3400,
+      "groundClearanceIn": 6.4,
+      "links": {
+        "manufacturerSpec": "https://www.jeep.com/wagoneer-s/specs.html",
+        "review": "https://www.edmunds.com/jeep/wagoneer-s/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49093"
+      },
+      "notes": "MSRP excludes the $1,995 destination fee. This is still sold as a 2025 model from remaining stock. Heated front seats and a heated steering wheel are standard. Ventilated front seats come in the Comfort Package, and heated rear seats aren't offered. A paid Propulsion Boost Package raises power to 600 hp, matching the Launch Edition. Seats are synthetic leather. Range is 294 miles on the Falken tires, or 262 miles on the Pirelli tires. Jeep quotes 20% to 80% in 23 minutes at a fast charger. Using Tesla Superchargers takes an adapter."
+    },
+    {
+      "id": "jeep-wagoneer-s-2025-launch-edition-awd",
+      "url": "https://evcompare.org/2025/wagoneer-s/launch-edition-awd/",
+      "catalogId": 60,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Jeep",
+      "model": "Wagoneer S",
+      "trim": "Launch Edition AWD",
+      "modelYear": 2025,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 70200,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 93.9,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 294,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49093"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.4,
+        "horsepowerHp": 600,
+        "topSpeedMph": 124
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 203,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 230
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
         "heatedRearSeats": true
@@ -8655,7 +8744,7 @@
         "review": "https://insideevs.com/reviews/779744/2025-jeep-wagoneer-s-review/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49093"
       },
-      "notes": "EPA range varies by tire choice: 294 mi with standard Falken all-season tires, 262 mi with optional Pirelli tires."
+      "notes": "MSRP excludes the $1,995 destination fee. This is still sold as a 2025 model from remaining stock. The Launch Edition adds more power, ventilated and massaging front seats, heated and ventilated rear seats and a 19-speaker McIntosh sound system. Seats are synthetic leather. Range is 294 miles on the Falken tires, or 262 miles on the Pirelli tires. Jeep quotes 20% to 80% in 23 minutes at a fast charger. Using Tesla Superchargers takes an adapter."
     },
     {
       "id": "kia-ev3-2027-light-fwd",

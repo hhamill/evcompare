@@ -1861,7 +1861,7 @@ architecture, consistent with the Taycan and Macan records already `true` here.
 - [x] 2024 Acura ZDX — A-Spec RWD · **heat pump true**
 - [x] 2024 Acura ZDX — Type S AWD · **heat pump true**
 - [ ] 2026 Jeep Recon — Moab 4WD · _heat pump_
-- [ ] 2025 Jeep Wagoneer S — Launch Edition AWD · _heat pump_
+- [x] 2025 Jeep Wagoneer S — Launch Edition AWD · **heat pump true**
 - [ ] 2025 VinFast VF8 — Eco AWD · _heat pump_
 - [ ] 2025 VinFast VF8 — Plus AWD · _heat pump_
 - [ ] 2025 VinFast VF9 — Plus AWD · _heat pump_
@@ -3189,17 +3189,30 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
   (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
+## Jeep Wagoneer S recheck (2026-12-30)
+
+jeep.com and Edmunds still sell it as a 2025, in two trims. We only had the Launch Edition; the Limited is new (id 322). Sources are
+jeep.com's main and FAQ pages, Edmunds' trim page, Carvana's trim comparison and The Car Guide (Canada).
+
+- **Launch Edition price** was $71,995, which included an older destination fee. It is $70,200 without. The Limited is $65,200
+- **Battery** is 93.9 kWh usable (greencarscompare; evkx says 94), not 100.5. InsideEVs calls 100.5 usable, but it is the gross size
+- **Leather** is no on both: the seats are synthetic
+- **Heated rear seats on the Limited**: no. Jeep's FAQ implies they are standard, but Carvana and The Car Guide say otherwise
+- **Hands-free driving** stays no. Edmunds lists it, but jeep.com calls the system "hands-on-wheel"
+- **2026 model year**: EPA and KBB list one, but jeep.com and Edmunds don't sell it, so we stay on the 2025
+- [ ] Towing: we show 3,400 lb; Edmunds and The Car Guide say 3,500
+- [ ] Propulsion Boost Package price
+
 ## Jeep Recon recheck (2026-12-30)
 
 At dealers: Edmunds counted 673 new ones nationwide. Still a 2026, and still only the Moab. Sources are jeep.com's FAQ, Edmunds'
 trim page and GreenCars' review.
 
 - **Price** stays $65,000. Jeep's site and some reviews show $66,995, which includes the $1,995 destination fee
-- **Power** is 670 hp, not the 650 from the 2025 reveal. **Battery** is 94 kWh usable (CleanTechnica); 100.5 is the gross size
+- **Power** is 670 hp, not the 650 from the 2025 reveal. **Battery** is 93.9 kWh usable, the same pack as the Charger Daytona; 100.5 is the gross size
 - **Leather** is no: the seats are synthetic. **Peak charging** (200 kW) is Jeep's claim, quoted by GreenCars
 - **Ground clearance** stays 9.1 in, though the reveal said 9.4
-- [ ] **Wagoneer S battery**: we show 100.5 kWh, probably the same gross-for-usable mistake. The Charger Daytona shares the pack
-  and we list 93.9
+- [x] **Wagoneer S battery**: had the same gross-for-usable mistake. Fixed, see above
 - [ ] **2027 Recon**: Overland trim (about 240 mi expected, no price) and a NACS port, both reported but not announced on jeep.com
 - [ ] Heat pump and V2L
 
@@ -3838,7 +3851,7 @@ No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electr
 - [ ] **Chevrolet Bolt**: production reported to end 2027-01-15; GM will not confirm the date. Retire once it does
 - [ ] **Tesla Cybertruck**: production due to run through the end of summer 2027 (Musk; first said mid-2027). Only the Cyberbeast can be ordered. At the next data check, retire the AWD if inventory is gone, and the Cyberbeast once orders close
 - [ ] **Hyundai Kona Electric**: skipped MY2026 on 2025 stock. A 2027 return is reported, but EPA lists none yet
-- [ ] **Jeep Wagoneer S**: skipped MY2026; Jeep promised a 2027 with NACS, no date found
+- [ ] **Jeep Wagoneer S**: rechecked 2026-12-30. jeep.com still sells the 2025 ("limited quantities"). No 2027 date found. Retire if stock runs out first
 - [ ] **Volkswagen ID. Buzz**: US return slipped from 2027 to 2028, so nothing new is being shipped here. VW says it is coming back, so it stays for now
 - [x] **Jeep Recon**: at dealers, rechecked 2026-12-30 (see "Jeep Recon recheck" above)
 - [ ] **Ford E-Transit**: Ford says no successor, but no end date. 2027 status not found
@@ -3879,6 +3892,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **322** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
+  have reused it. The next id is **323** (322 went to the Wagoneer S Limited, 155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
