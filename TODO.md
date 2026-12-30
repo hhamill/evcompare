@@ -62,7 +62,7 @@ Also still open from the Volvo EC40 research above: **Volvo EX40 is a real, dist
 
 - **Kia EV4** — full specs exist but US launch delayed indefinitely (tariffs/demand), no confirmed on-sale date.
 - **Scout Traveler / Terra** — specs still "estimated," not final; production doesn't start until end of 2027 as **2028** models.
-- **Slate Truck** — timing TBD, no confirmed specs yet.
+- **Slate Truck** — added 2026-12-30.
 - **Acura RSX** — confirmed electric coupe-SUV, launching H2 2026, but no published pricing yet.
 - **BMW i3 (Neue Klasse sedan)** and **BMW iX4** — confirmed specs, 2027 MY, US pricing not yet finalized.
 - **VW ID. Buzz Tourer 4Motion** — confirmed for MY2027 return after a 2026 hiatus, but no pricing/specs published yet.
@@ -3189,6 +3189,20 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
   (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
+## Slate Truck (2026-12-30)
+
+One record (id 321), the two-seat pickup, added before deliveries like the BMW iX5: it has a price, open orders and the maker's
+own range estimate. Slate posted on December 21 that production had started. No customer delivery had been reported by December 30.
+
+- **On sale date** is July 2027, the earliest Slate's preorder page offers someone ordering now
+- **Peak charging** is 120 kW, from Slate's FAQ. Edmunds says 90
+- **Top speed, ground clearance and 17-inch wheels** come from evkx.net; the 11 kW home charging is from Wikipedia. Slate's own
+  spec chart gives none of them
+- [ ] EPA rating: replace the 205-mile estimate and remove `estimated`
+- [ ] First customer deliveries, then recheck the on sale date
+- [ ] **Squareback SUV** ($29,950) and **Fastback SUV** ($31,950), five seats, spring 2027. Add once Slate confirms their range
+- [ ] V2L, heat pump, and whether the $500 "leather" seat covers are real leather
+
 ## Mercedes GLB Electric (2026-12-30)
 
 Six new records (ids 315 to 320): the 250+ and 350 4MATIC, each as standard, Exclusive (+$2,500) and Pinnacle (+$6,050).
@@ -3833,7 +3847,7 @@ On sale in the US, or reported as arriving at dealers:
 
 Priced and orderable, deliveries about to start:
 
-- [ ] **Slate Truck**: $24,950 plus $1,450 destination. Production has started; no confirmed customer delivery yet
+- [x] **Slate Truck** (2027): added 2026-12-30 on Slate's range estimate (see "Slate Truck" above)
 - [x] **BMW i3** 50 xDrive (2027): added 2026-12-29 on BMW's range estimate (see "BMW i3, iX4 and iX5" above)
 - [x] **BMW iX5** 60 xDrive (2027): added 2026-12-29 on BMW's range estimate
 - [x] **BMW iX4** 50 xDrive (2027): added 2026-12-29 on BMW's range estimate
@@ -3852,6 +3866,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **321** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
+  have reused it. The next id is **322** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

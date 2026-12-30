@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:cb7a2fca12a6c0c80876064d93ba09a2939f8ca116d19f341ff355b9a843d5f9",
+  "hash": "sha256:47c0bc809733d673e6b4ad23b51689619792cef985e85216e9280cbf4a7edef2",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 270,
+  "count": 271,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -15747,6 +15747,89 @@
         "epaWindowSticker": "https://fueleconomy.gov/feg/Find.do?action=sbs&id=50391"
       },
       "notes": "MSRP excludes destination ($1,495). The 330-mile range is on the standard 21-inch wheels; the optional 20-inch all-terrain wheels are rated at 307. The Launch Package is included for a limited time. It adds the Tow Package, needed for the 4,400 lb tow rating, and Autonomy+, Rivian's hands-free driving system, which otherwise costs $2,500 or $49.99 a month. No Apple CarPlay or Android Auto on any Rivian."
+    },
+    {
+      "id": "slate-truck-2027-blank-slate-rwd",
+      "url": "https://evcompare.org/2027/truck/blank-slate/",
+      "catalogId": 321,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Slate",
+      "model": "Truck",
+      "trim": "Blank Slate",
+      "modelYear": 2027,
+      "bodyStyle": "Truck",
+      "epaSizeClass": null,
+      "onSaleDate": "2027-07",
+      "msrp": 24950,
+      "doors": 2,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 1,
+      "maxPassengers": 2,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 63,
+        "warrantyYears": 10,
+        "warrantyMiles": 110000
+      },
+      "range": {
+        "epaMiles": 205,
+        "estimated": true,
+        "source": "https://www.slate.auto/en/specs"
+      },
+      "performance": {
+        "zeroTo60Sec": 8,
+        "horsepowerHp": 181,
+        "topSpeedMph": 90
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 120,
+        "level2Kw": 11,
+        "vehicleToLoad": null,
+        "heatPump": null
+      },
+      "techFeatures": {
+        "appleCarPlay": false,
+        "androidAuto": false,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": false,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        17
+      ],
+      "seats": {
+        "leatherAvailable": null,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": "N/A",
+        "maxCubicFeet": "N/A",
+        "frunkCubicFeet": 7
+      },
+      "towCapacityLbs": 2000,
+      "groundClearanceIn": 7.8,
+      "links": {
+        "manufacturerSpec": "https://www.slate.auto/en/specs",
+        "review": "https://www.edmunds.com/slate/truck/",
+        "epaWindowSticker": null
+      },
+      "notes": "Preorder only. Production started in December 2026 and early reservation holders are first in line; Slate says new orders could arrive as soon as July 2027. The $300 deposit is not refundable. The 205-mile range is Slate's own estimate, not an EPA rating. MSRP excludes destination ($1,450). A deliberately basic two-seat pickup with a 5-foot bed (35.1 cubic feet): it has crank windows and a phone mount, but no touchscreen, speakers or paint. Speakers, color wraps and many other extras are sold separately. Automatic emergency braking is standard. Slate's safety list doesn't include adaptive cruise or lane keeping. The 8-second 0-60 time is Slate's estimate. A J1772 adapter for Level 2 chargers is included; a CCS adapter is sold separately. Slate also plans five-seat SUV versions from $29,950, due in spring 2027, but hasn't confirmed their range."
     },
     {
       "id": "subaru-solterra-2027-premium-awd",
