@@ -3994,4 +3994,5 @@ EQS SUV and GLB. All 55 three-row trims were changed; two-row cars are untouched
 
 - **R1S**: 46.7 also turns up. It belongs to an older set (17.6 / 46.7 / 88.2); 48.6 goes with today's 90.7.
 - **VF9**: 32.7 was listed as the maximum. That is far too small for a car this size with both rear rows folded.
-- **R1S frunk**: Rivian's page now says 9.9 cu ft. We list 11.1.
+- **R1S and R1T frunk**: 9.9 cu ft on all eight trims, not 11.1. Rivian's six 2027 pages (Premium, Performance and Quad of each) all say 9.9, in
+  the storage carousel rather than the spec table. 11.1 is the first-generation figure, which reviews still repeat.

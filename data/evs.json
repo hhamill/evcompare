@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:aa87bbac7573033953da3d8384ab248fbc7920d78f4c2eb7d10c7cfda432e1e9",
+  "hash": "sha256:4558625c609caebea672b35644a8f596372b6a7cb38ce65cd249011db027b0c0",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -15205,7 +15205,7 @@
         "thirdRowCubicFeet": 17.6,
         "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
@@ -15288,7 +15288,7 @@
         "thirdRowCubicFeet": 17.6,
         "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
@@ -15371,7 +15371,7 @@
         "thirdRowCubicFeet": 17.6,
         "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
@@ -15454,7 +15454,7 @@
         "thirdRowCubicFeet": 17.6,
         "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
@@ -15469,7 +15469,7 @@
       "id": "rivian-r1t-2027-premium",
       "url": "https://evcompare.org/2027/r1t/premium/",
       "catalogId": 101,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1T",
       "trim": "Premium",
@@ -15536,7 +15536,7 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
@@ -15551,7 +15551,7 @@
       "id": "rivian-r1t-2027-premium-long-range",
       "url": "https://evcompare.org/2027/r1t/premium-long-range/",
       "catalogId": 280,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1T",
       "trim": "Premium Long Range",
@@ -15618,7 +15618,7 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 7700,
       "groundClearanceIn": "N/A",
@@ -15633,7 +15633,7 @@
       "id": "rivian-r1t-2027-performance",
       "url": "https://evcompare.org/2027/r1t/performance/",
       "catalogId": 281,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1T",
       "trim": "Performance",
@@ -15700,7 +15700,7 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 11000,
       "groundClearanceIn": "N/A",
@@ -15715,7 +15715,7 @@
       "id": "rivian-r1t-2027-quad",
       "url": "https://evcompare.org/2027/r1t/quad/",
       "catalogId": 282,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1T",
       "trim": "Quad",
@@ -15782,7 +15782,7 @@
       "cargo": {
         "rearCubicFeet": "N/A",
         "maxCubicFeet": "N/A",
-        "frunkCubicFeet": 11.1
+        "frunkCubicFeet": 9.9
       },
       "towCapacityLbs": 11000,
       "groundClearanceIn": "N/A",
