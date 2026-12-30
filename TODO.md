@@ -3179,6 +3179,36 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Check the landing pages against this session's additions
+
+Pages like `/electric-suvs-with-three-rows/` are rules in `js/hubs.js`, rebuilt from `data/evs.json` on every deploy, so new cars
+join on their own. The data has gone from 149 to 250+ trims since they were last reviewed. Do this after the remaining rebases:
+
+- [ ] Compare each page's list with what we've added: is anything missing that belongs, or listed that doesn't?
+- [ ] Find cars left off because a field is blank. A `null` tow rating, cargo volume, 0-60 or charging speed drops the car
+  silently, and a `null` or "Pending" range keeps it off the 300-mile page
+- [ ] Three rows: check `isThreeRow` on every model where the third row is optional or only on some trims
+- [ ] Re-read the fixed titles, blurbs and intros. "Every ... sold in the US" is a strong claim, and an intro names one car even when
+  several trims tie
+- [ ] Supercharger page: the count of cars with a free adapter depends on `costUsd: 0`. Audi's was wrong (now fixed)
+- [ ] Repetition: we now list many trims per model. Check that pages aren't filled with near-identical entries
+- [ ] Thresholds: makes get a page at 4 trims and body styles at 5. See which pages appeared or vanished
+- [ ] Spot-check the live pages and `sitemap.xml`, not only the local build
+
+## Porsche Macan and Taycan (2026-12-29)
+
+- **Source**: porsche.com/usa's configure pages. `#technical-data-<code>` opens the full US spec sheet for each trim (read through the
+  shadow DOM). Prices are the configurator's base MSRP
+- **NACS ports**: Porsche's June 2026 release says so for the Taycan. For the Macan it's the spec sheet, which includes a "CCS DC Adapter",
+  plus an owner's report. A Milwaukee dealer page still says a NACS adapter is included, which was true of the 2026
+- **Home charging is 9.6 kW** (19.2 on the Macan GTS and Turbo), not 11
+- **Tow**: Porsche lists 5,512 lb for every Macan but the base (4,409)
+- The Taycan wagons aren't on Porsche's US site for 2027
+- Undid a mistake from the Audi batch: the e-tron GTs' ground clearance is 4.9 in again, not "N/A"
+- [ ] EPA links for both models. Energy Star had no 2027 Porsches; the ranges are the EPA figures on Porsche's site
+- [ ] Trunk size of the two Taycan Turbo GTs (KBB's columns look swapped)
+- [ ] Which side the Macan's NACS port is on rests on one owner's report
+
 ## Audi Sportbacks, S6 and A6 (2026-12-29)
 
 - **Added**: Q6 Sportback e-tron (Premium, Premium Plus, Prestige), SQ6 Sportback e-tron and S6 e-tron (Premium Plus, Prestige).
@@ -3204,7 +3234,7 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] Q6 and SQ6 Sportback added, see above
 - [x] A6 e-tron rechecked and S6 added, see above
 - [ ] S e-tron GT MY2027, if Audi releases one
-- [ ] Porsche shows its adapter as included too. Check when rebasing
+- [x] Porsche's adapter really was included on the 2025s and 2026s. The 2027s have a NACS port instead
 
 ## Volvo EX90 and EX60 (2026-12-29)
 
@@ -3698,8 +3728,8 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Mercedes-Benz EQS Sedan** MY2025 → MY2027: done 2026-12-28, all 9 trims (see "Mercedes EQS batch" above)
 - [x] **Nissan Leaf** MY2026 → MY2027: done 2026-12-28, SV+ and Platinum+; S+ retired (see "Leaf batch" above)
 - [ ] **Porsche Cayenne Electric** MY2026 → MY2027: S $126,300, Turbo $163,000; deliveries Q1 2027
-- [ ] **Porsche Macan Electric** MY2025 → MY2027: base $80,300, 4 $84,000 (dealer listing, verify)
-- [ ] **Porsche Taycan** MY2025 → MY2027: from $111,900
+- [x] **Porsche Macan Electric**: done 2026-12-29, all five trims (see "Porsche Macan and Taycan" above)
+- [x] **Porsche Taycan**: done 2026-12-29, all eight trims (see "Porsche Macan and Taycan" above)
 - [x] **Rivian R1S**: done 2026-12-29, see "Rivian R1S and R1T" above
 - [x] **Rivian R1T**: done 2026-12-29, same section
 - [x] **Subaru Solterra** MY2025 → MY2027: done 2026-12-28, now all 4 trims (see "Subaru batch" above)
@@ -3760,6 +3790,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **301** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis). The audit now flags reuse.
+  have reused it. The next id is **310** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 309 to the Porsches). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

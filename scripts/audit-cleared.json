@@ -23,14 +23,6 @@
     "why": "Not a converted European figure \u2014 Porsche's own US site publishes exactly this number. porsche.com/usa quotes 7,716 lbs for the Cayenne Electric with the optional tow hitch. The heuristic is right that it is round in metric (3,500 kg); it is wrong that this makes it non-US. Some makers publish the metric-derived figure as their US spec.",
     "clearedOn": "2026-08-28"
   },
-  "unit-tell/porsche-macan-electric-2025-4-awd/tow4409": {
-    "why": "Not a converted European figure \u2014 Porsche USA publishes 4,409 lbs for the Macan Electric, matching the combustion Macan's rating. Correct for MY2025; note Porsche raised the Macan 4, 4S and Turbo to 5,500 lbs for MY2026, so this value must not be carried forward if these records move to 2026.",
-    "clearedOn": "2026-08-28"
-  },
-  "unit-tell/porsche-macan-electric-2025-turbo-awd/tow4409": {
-    "why": "Not a converted European figure \u2014 Porsche USA publishes 4,409 lbs for the Macan Electric, matching the combustion Macan's rating. Correct for MY2025; note Porsche raised the Macan 4, 4S and Turbo to 5,500 lbs for MY2026, so this value must not be carried forward if these records move to 2026.",
-    "clearedOn": "2026-08-28"
-  },
   "unit-tell/mini-countryman-electric-2027-se-all4-signature-plus/tow2645": {
     "why": "Not a converted European figure \u2014 MINI USA publishes exactly this. Its own specs page states 'a towing capacity of up to 2,645 pounds with the available factory-installed trailer hitch', and the same number appears in the page's FAQ structured data and a spec row. The factory hitch is offered in the US. Same pattern as the Porsche entries: round in kg (1,200) and still the manufacturer's own US spec.",
     "clearedOn": "2026-12-28"
@@ -73,6 +65,26 @@
   },
   "unit-tell-mixed/Volvo-EX90/3307+4850+4850+4850+4850": {
     "why": "Not a converted European figure we took by mistake: Volvo's own US EX90 specifications page lists 3,307 lb for the Single Motor and 4,850 lb for both Twin Motors.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/porsche-macan-electric-2027-base-rwd/tow4409": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Macan Electric list 4,409 lb for the base model and 5,512 lb for the 4, 4S, GTS and Turbo.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/porsche-macan-electric-2027-4-awd/tow5512": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Macan Electric list 4,409 lb for the base model and 5,512 lb for the 4, 4S, GTS and Turbo.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/porsche-macan-electric-2027-4s-awd/tow5512": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Macan Electric list 4,409 lb for the base model and 5,512 lb for the 4, 4S, GTS and Turbo.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/porsche-macan-electric-2027-gts-awd/tow5512": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Macan Electric list 4,409 lb for the base model and 5,512 lb for the 4, 4S, GTS and Turbo.",
+    "clearedOn": "2026-12-29"
+  },
+  "unit-tell/porsche-macan-electric-2027-turbo-awd/tow5512": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Macan Electric list 4,409 lb for the base model and 5,512 lb for the 4, 4S, GTS and Turbo.",
     "clearedOn": "2026-12-29"
   }
 }

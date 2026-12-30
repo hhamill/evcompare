@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:9584cb7c695473298e9fddaef55f96aeb662efc6aac5ad5a2054375072b42f85",
+  "hash": "sha256:5fc9066ecdc863db561bca75c4114a88657205864c1d51cd37f70803c6053339",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 250,
+  "count": 259,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -969,13 +969,13 @@
         "frunkCubicFeet": 1.8
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": "N/A",
+      "groundClearanceIn": 4.9,
       "links": {
         "manufacturerSpec": "https://www.audiusa.com/en/models/e-tron-gt/s-e-tron-gt/2026/overview/",
         "review": "https://cars.usnews.com/cars-trucks/audi/e-tron-gt",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50185"
       },
-      "notes": "MSRP excludes destination ($1,395). The entry e-tron GT. Audi was still selling it as a 2026 in late December 2026. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 294 miles. The $4,300 Full leather interior brings ventilated front seats with massage. Ground clearance varies with the air suspension. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+      "notes": "MSRP excludes destination ($1,395). The entry e-tron GT. Audi was still selling it as a 2026 in late December 2026. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 294 miles. The $4,300 Full leather interior brings ventilated front seats with massage. Ground clearance is the normal height; the air suspension can raise it. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
       "id": "audi-s-e-tron-gt-2026-prestige-quattro",
@@ -1057,13 +1057,13 @@
         "frunkCubicFeet": 1.8
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": "N/A",
+      "groundClearanceIn": 4.9,
       "links": {
         "manufacturerSpec": "https://www.audiusa.com/en/models/e-tron-gt/s-e-tron-gt/2026/overview/",
         "review": "https://cars.usnews.com/cars-trucks/audi/e-tron-gt",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50185"
       },
-      "notes": "MSRP excludes destination ($1,395). Adds heated rear seats, a head-up display and a glass roof with adjustable tint. Audi was still selling it as a 2026 in late December 2026. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 294 miles. The $4,300 Full leather interior brings ventilated front seats with massage. Ground clearance varies with the air suspension. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+      "notes": "MSRP excludes destination ($1,395). Adds heated rear seats, a head-up display and a glass roof with adjustable tint. Audi was still selling it as a 2026 in late December 2026. The range is on the standard 20-inch wheels; optional 21-inch wheels cut it to 294 miles. The $4,300 Full leather interior brings ventilated front seats with massage. Ground clearance is the normal height; the air suspension can raise it. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
       "id": "audi-rs-e-tron-gt-2027-performance",
@@ -1143,13 +1143,13 @@
         "frunkCubicFeet": 1.8
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": "N/A",
+      "groundClearanceIn": 4.9,
       "links": {
         "manufacturerSpec": "https://www.audiusa.com/en/models/e-tron-gt/rs-e-tron-gt/2027/overview/",
         "review": "https://cars.usnews.com/cars-trucks/audi/e-tron-gt",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50600"
       },
-      "notes": "MSRP excludes destination ($1,395). The quickest e-tron GT, with ventilated and massaging leather front seats and a head-up display as standard. Ground clearance varies with the air suspension. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
+      "notes": "MSRP excludes destination ($1,395). The quickest e-tron GT, with ventilated and massaging leather front seats and a head-up display as standard. Ground clearance is the normal height; the air suspension can raise it. Horsepower and 0-60 are with launch control. The adapter for fast charging at Tesla Superchargers is $200. Scheduled maintenance is included for 3 years or 30,000 miles."
     },
     {
       "id": "bmw-i5-2027-edrive40",
@@ -13672,14 +13672,99 @@
       "notes": "MSRP excludes the $1,575 destination fee. Adds 19-inch wheels, a dimming panoramic roof, heated front and rear seats, a heated steering wheel, a head-up display and Bose audio to the SV+. A V2L outlet is built into the cargo area; using V2L from the J1772 port needs an adapter. Both trims have the same battery and motor. Two charge ports: NACS for fast charging and J1772 for home charging, which is faster for 2027 (11 kW, up from 7). The 0-60 time is Edmunds' test. Nissan announced 2027 prices on December 17, 2026 without a dealer arrival date, so some dealers may still only have the 2026."
     },
     {
-      "id": "porsche-macan-electric-2025-4-awd",
-      "url": "https://evcompare.org/2025/macan-electric/4/",
+      "id": "porsche-macan-electric-2027-base-rwd",
+      "url": "https://evcompare.org/2027/macan-electric/base/",
+      "catalogId": 301,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Macan Electric",
+      "trim": "Base",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 80300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 95,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 332,
+        "wheelSizeIn": 20,
+        "source": "https://www.porsche.com/usa/models/macan/configure/#technical-data-XABAA1"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.4,
+        "horsepowerHp": 355,
+        "topSpeedMph": 137
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 18.0,
+        "maxCubicFeet": 46.5,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 4409,
+      "groundClearanceIn": 7.3,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/macan/macan-electric-models/macan-electric/",
+        "review": "https://www.kbb.com/porsche/macan-electric/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The entry Macan Electric and the only rear-wheel-drive one. The range is on the standard 20-inch wheels; the 2026 model was rated 309 miles on larger ones. Home charging is 9.6 kW, or 19.2 kW with an optional charger. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the driver's side, with a J1772 port on the other side for home charging. A CCS adapter is included. Ventilated front seats ($680) and heated rear seats ($610) are options. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-macan-electric-2027-4-awd",
+      "url": "https://evcompare.org/2027/macan-electric/4/",
       "catalogId": 95,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-29",
       "make": "Porsche",
       "model": "Macan Electric",
       "trim": "4",
-      "modelYear": 2025,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
@@ -13699,8 +13784,9 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 308,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48727"
+        "epaMiles": 324,
+        "wheelSizeIn": 20,
+        "source": "https://www.porsche.com/usa/models/macan/configure/#technical-data-XABBB1"
       },
       "performance": {
         "zeroTo60Sec": 4.9,
@@ -13708,13 +13794,12 @@
         "topSpeedMph": 137
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 270,
-        "level2Kw": 11,
+        "level2Kw": 9.6,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -13733,41 +13818,42 @@
       },
       "wheelSizesIn": [
         20,
-        21
+        21,
+        22
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": false,
-        "heatedSteeringWheel": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 19.1,
-        "maxCubicFeet": 47.6,
-        "frunkCubicFeet": 3
+        "rearCubicFeet": 18.0,
+        "maxCubicFeet": 46.5,
+        "frunkCubicFeet": 2.9
       },
-      "towCapacityLbs": 4409,
+      "towCapacityLbs": 5512,
       "groundClearanceIn": 7.3,
       "links": {
         "manufacturerSpec": "https://www.porsche.com/usa/models/macan/macan-electric-models/macan-4-electric/",
-        "review": "https://www.edmunds.com/porsche/macan/2025/electric/",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48727"
+        "review": "https://www.kbb.com/porsche/macan-electric/2027/",
+        "epaWindowSticker": null
       },
-      "notes": "Shares the PPE platform and 800V architecture with the Audi Q6 e-tron. Ground clearance varies 6.1-8.8 in with adaptive air suspension drive mode; 7.3 in is the standard figure."
+      "notes": "MSRP excludes destination ($2,350). The entry all-wheel-drive Macan Electric. The range is on the standard 20-inch wheels; the 2026 model was rated 304 miles on larger ones. Home charging is 9.6 kW, or 19.2 kW with an optional charger. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the driver's side, with a J1772 port on the other side for home charging. A CCS adapter is included. Ventilated front seats ($680) and heated rear seats ($610) are options. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
     },
     {
-      "id": "porsche-macan-electric-2025-turbo-awd",
-      "url": "https://evcompare.org/2025/macan-electric/turbo/",
-      "catalogId": 96,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "porsche-macan-electric-2027-4s-awd",
+      "url": "https://evcompare.org/2027/macan-electric/4s/",
+      "catalogId": 302,
+      "lastVerifiedDate": "2026-12-29",
       "make": "Porsche",
       "model": "Macan Electric",
-      "trim": "Turbo",
-      "modelYear": 2025,
+      "trim": "4S",
+      "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 107295,
+      "msrp": 89900,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -13783,22 +13869,105 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 288,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48729"
+        "epaMiles": 290,
+        "source": "https://www.porsche.com/usa/models/macan/configure/#technical-data-XABDC1"
       },
       "performance": {
-        "zeroTo60Sec": 3.1,
-        "horsepowerHp": 630,
-        "topSpeedMph": 162
+        "zeroTo60Sec": 3.9,
+        "horsepowerHp": 509,
+        "topSpeedMph": 149
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 270,
-        "level2Kw": 11,
+        "level2Kw": 9.6,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 17.2,
+        "maxCubicFeet": 45.8,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 5512,
+      "groundClearanceIn": 7.3,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/macan/macan-electric-models/macan-4s-electric/",
+        "review": "https://www.kbb.com/porsche/macan-electric/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). A quicker, more powerful Macan 4. Home charging is 9.6 kW, or 19.2 kW with an optional charger. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the driver's side, with a J1772 port on the other side for home charging. A CCS adapter is included. Ventilated front seats ($680) and heated rear seats ($610) are options. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-macan-electric-2027-gts-awd",
+      "url": "https://evcompare.org/2027/macan-electric/gts/",
+      "catalogId": 303,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Macan Electric",
+      "trim": "GTS",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 105300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 95,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 294,
+        "source": "https://www.porsche.com/usa/models/macan/configure/#technical-data-XABDE1"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.6,
+        "horsepowerHp": 563,
+        "topSpeedMph": 155
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 270,
+        "level2Kw": 19.2,
+        "vehicleToLoad": false,
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -13823,66 +13992,65 @@
         "leatherAvailable": true,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": true
+        "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 19.1,
-        "maxCubicFeet": 47.6,
-        "frunkCubicFeet": 3
+        "rearCubicFeet": 18.3,
+        "maxCubicFeet": 46.8,
+        "frunkCubicFeet": 3.0
       },
-      "towCapacityLbs": 4409,
-      "groundClearanceIn": 7.3,
+      "towCapacityLbs": 5512,
+      "groundClearanceIn": 6.9,
       "links": {
-        "manufacturerSpec": "https://www.porsche.com/usa/models/macan/macan-electric-models/macan-electric/",
-        "review": "https://www.edmunds.com/car-news/2025-porsche-macan-turbo-electric-tested-feature.html",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48729"
+        "manufacturerSpec": "https://www.porsche.com/usa/models/macan/macan-electric-models/macan-gts-electric/",
+        "review": "https://www.kbb.com/porsche/macan-electric/2027/",
+        "epaWindowSticker": null
       },
-      "notes": "Top Macan Electric trim: 630 hp / 833 lb-ft dual-motor. Curb weight is approximately 5,393 lb."
+      "notes": "MSRP excludes destination ($2,350). The sporty Macan Electric, sitting slightly lower than the others. 19.2 kW home charging is standard. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the driver's side, with a J1772 port on the other side for home charging. A CCS adapter is included. Ventilated front seats ($680) and heated rear seats ($610) are options. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
     },
     {
-      "id": "porsche-taycan-2025-base-rwd",
-      "url": "https://evcompare.org/2025/taycan/taycan-performance-battery-rwd/",
-      "catalogId": 97,
-      "lastVerifiedDate": "2026-08-21",
+      "id": "porsche-macan-electric-2027-turbo-awd",
+      "url": "https://evcompare.org/2027/macan-electric/turbo/",
+      "catalogId": 96,
+      "lastVerifiedDate": "2026-12-29",
       "make": "Porsche",
-      "model": "Taycan",
-      "trim": "Taycan (Performance Battery, RWD)",
-      "modelYear": 2025,
-      "bodyStyle": "Sedan",
-      "epaSizeClass": "Compact Car",
+      "model": "Macan Electric",
+      "trim": "Turbo",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
       "onSaleDate": null,
-      "msrp": 101395,
-      "doors": 4,
+      "msrp": 112700,
+      "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
       "isThreeRow": false,
       "seatingRows": 2,
-      "maxPassengers": 4,
+      "maxPassengers": 5,
       "builtInBoosterSeats": false,
-      "drivetrain": "RWD",
+      "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 82,
+        "usableKwh": 95,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 274,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48415"
+        "epaMiles": 293,
+        "source": "https://www.porsche.com/usa/models/macan/configure/#technical-data-XABFD1"
       },
       "performance": {
-        "zeroTo60Sec": 4.5,
-        "horsepowerHp": 402,
-        "topSpeedMph": 143
+        "zeroTo60Sec": 3.1,
+        "horsepowerHp": 630,
+        "topSpeedMph": 162
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 320,
-        "level2Kw": 11,
+        "maxDcKw": 270,
+        "level2Kw": 19.2,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -13900,42 +14068,463 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        19,
-        20
+        20,
+        21,
+        22
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": false,
-        "heatedSteeringWheel": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 15.9,
+        "maxCubicFeet": 44.4,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 5512,
+      "groundClearanceIn": 7.3,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/macan/macan-electric-models/macan-turbo-electric/",
+        "review": "https://www.kbb.com/porsche/macan-electric/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The quickest and most powerful Macan Electric. 19.2 kW home charging and Bose audio are standard. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the driver's side, with a J1772 port on the other side for home charging. A CCS adapter is included. Ventilated front seats ($680) and heated rear seats ($610) are options. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-taycan-2027-base-rwd",
+      "url": "https://evcompare.org/2027/taycan/base/",
+      "catalogId": 97,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Taycan",
+      "trim": "Base",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 111900,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 318,
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1AAI1"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.5,
+        "horsepowerHp": 429,
+        "topSpeedMph": 143
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        19,
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
         "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 14.3,
         "maxCubicFeet": null,
-        "frunkCubicFeet": 3
+        "frunkCubicFeet": 2.9
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 5,
       "links": {
-        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/taycan-range/",
-        "review": "https://cars.usnews.com/cars-trucks/porsche/taycan/interior",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48415"
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
       },
-      "notes": "Base Taycan is a standard 4-seat configuration. Ships with an 89 kWh gross (~82 kWh usable) 'Performance Battery'; the larger 105 kWh gross (~97 kWh usable) 'Performance Battery Plus' is optional and raises range to 318 mi. Adaptive cruise control (InnoDrive) is an optional package, not standard. The redesigned 2025 model gets a new heat pump as standard equipment. Not tow-rated in the US."
+      "notes": "MSRP excludes destination ($2,350). The entry Taycan and the only rear-wheel-drive one. The larger battery, optional before, is now standard. Ventilated front seats ($900) and heated rear seats ($380) are options. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
     },
     {
-      "id": "porsche-taycan-2025-turbo-s-awd",
-      "url": "https://evcompare.org/2025/taycan/turbo-s/",
-      "catalogId": 98,
-      "lastVerifiedDate": "2026-08-28",
+      "id": "porsche-taycan-2027-4-awd",
+      "url": "https://evcompare.org/2027/taycan/4/",
+      "catalogId": 304,
+      "lastVerifiedDate": "2026-12-29",
       "make": "Porsche",
       "model": "Taycan",
-      "trim": "Turbo S",
-      "modelYear": 2025,
+      "trim": "4",
+      "modelYear": 2027,
       "bodyStyle": "Sedan",
       "epaSizeClass": "Compact Car",
       "onSaleDate": null,
-      "msrp": 210995,
+      "msrp": 116000,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 315,
+        "wheelSizeIn": 19,
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1ABN1"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.4,
+        "horsepowerHp": 429,
+        "topSpeedMph": 143
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        19,
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 14.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The entry all-wheel-drive Taycan. The larger battery, optional before, is now standard. The range is on the standard 19-inch wheels; the 2026 model was rated 294 miles on larger ones. Ventilated front seats ($900) and heated rear seats ($380) are options. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-taycan-2027-4s-awd",
+      "url": "https://evcompare.org/2027/taycan/4s/",
+      "catalogId": 305,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Taycan",
+      "trim": "4S",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 131800,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 315,
+        "wheelSizeIn": 19,
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1ADJ1"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.5,
+        "horsepowerHp": 590,
+        "topSpeedMph": 155
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        19,
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 14.3,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). A quicker, more powerful Taycan 4. The larger battery, optional before, is now standard. The range is on the standard 19-inch wheels; the 2026 model was rated 295 miles on larger ones. Ventilated front seats ($900) and heated rear seats ($380) are options. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-taycan-2027-gts-awd",
+      "url": "https://evcompare.org/2027/taycan/gts/",
+      "catalogId": 306,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Taycan",
+      "trim": "GTS",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 157000,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 293,
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1ADK1"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.1,
+        "horsepowerHp": 690,
+        "topSpeedMph": 155
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 12.9,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The sporty Taycan, between the 4S and Turbo. Ventilated front seats ($900) and heated rear seats ($380) are options. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-taycan-2027-turbo-awd",
+      "url": "https://evcompare.org/2027/taycan/turbo/",
+      "catalogId": 307,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Taycan",
+      "trim": "Turbo",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 184600,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 317,
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1AFL1"
+      },
+      "performance": {
+        "zeroTo60Sec": 2.5,
+        "horsepowerHp": 871,
+        "topSpeedMph": 162
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        20,
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 12.9,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). A leather interior and heated rear seats are standard. Ventilated front seats are a $900 option. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-taycan-2027-turbo-s-awd",
+      "url": "https://evcompare.org/2027/taycan/turbo-s/",
+      "catalogId": 98,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Taycan",
+      "trim": "Turbo S",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 221400,
       "doors": 4,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -13952,7 +14541,7 @@
       },
       "range": {
         "epaMiles": 266,
-        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48739"
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1AFM1"
       },
       "performance": {
         "zeroTo60Sec": 2.3,
@@ -13960,13 +14549,12 @@
         "topSpeedMph": 162
       },
       "charging": {
-        "portType": "CCS1",
+        "portType": "NACS",
         "superchargerAccess": true,
         "maxDcKw": 320,
-        "level2Kw": 11,
+        "level2Kw": 9.6,
         "vehicleToLoad": false,
-        "heatPump": true,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "heatPump": true
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -13981,7 +14569,7 @@
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
-        "adaptiveCruiseControl": true
+        "adaptiveCruiseControl": false
       },
       "wheelSizesIn": [
         21
@@ -13993,18 +14581,186 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 14.3,
+        "rearCubicFeet": 12.9,
         "maxCubicFeet": null,
-        "frunkCubicFeet": 3
+        "frunkCubicFeet": 2.9
       },
       "towCapacityLbs": 0,
-      "groundClearanceIn": 4.9,
+      "groundClearanceIn": 5,
       "links": {
-        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/taycan-range/",
-        "review": "https://cars.usnews.com/cars-trucks/porsche/taycan/interior",
-        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48739"
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
       },
-      "notes": "938 hp / 2.3s 0-60 require the optional Sport Chrono push-to-pass launch control (up from 750 hp on the prior generation). Ships standard with the larger 97 kWh usable Performance Battery Plus and 21-inch Aero-Design wheels."
+      "notes": "MSRP excludes destination ($2,350). A leather interior and heated rear seats are standard. Ventilated front seats are a $900 option. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-taycan-2027-turbo-gt-awd",
+      "url": "https://evcompare.org/2027/taycan/turbo-gt/",
+      "catalogId": 308,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Taycan",
+      "trim": "Turbo GT",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 243700,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 276,
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1AFT1"
+      },
+      "performance": {
+        "zeroTo60Sec": 2.2,
+        "horsepowerHp": 1019,
+        "topSpeedMph": 180
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": null,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The most powerful Taycan, tuned for the track. Heated rear seats are a no-cost option and ventilated front seats cost $900. Adaptive cruise control isn't standard. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+    },
+    {
+      "id": "porsche-taycan-2027-turbo-gt-weissach-awd",
+      "url": "https://evcompare.org/2027/taycan/turbo-gt-with-weissach-package/",
+      "catalogId": 309,
+      "lastVerifiedDate": "2026-12-29",
+      "make": "Porsche",
+      "model": "Taycan",
+      "trim": "Turbo GT with Weissach Package",
+      "modelYear": 2027,
+      "bodyStyle": "Sedan",
+      "epaSizeClass": "Compact Car",
+      "onSaleDate": null,
+      "msrp": 243700,
+      "doors": 4,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 1,
+      "maxPassengers": 2,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 97,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 269,
+        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1AFP1"
+      },
+      "performance": {
+        "zeroTo60Sec": 2.1,
+        "horsepowerHp": 1019,
+        "topSpeedMph": 190
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 0
+        }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": false
+      },
+      "wheelSizesIn": [
+        21
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": null,
+        "maxCubicFeet": null,
+        "frunkCubicFeet": 2.9
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/taycan/configure/",
+        "review": "https://www.kbb.com/porsche/taycan/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The Turbo GT stripped for the track: two seats, with carbon fiber storage in place of the back seats. It costs the same as the Turbo GT. The only 2027 Taycan that keeps a CCS port; a NACS adapter for Tesla Superchargers is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
     },
     {
       "id": "rivian-r1s-2027-premium",
