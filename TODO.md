@@ -5,8 +5,8 @@ data check, follow [MONTHLY-CHECK.md](MONTHLY-CHECK.md). Update this list at the
 
 **Dated: look at these first**
 
-- **Chevrolet Bolt**: production reported to end 2027-01-15. GM hasn't confirmed it
-- **Rivian R2 Premium RWD**: its on-sale date (2026-12-15) has passed. Confirm it's being delivered, then clear the date
+- **Chevrolet Bolt**: production reported to end 2027-01-15. GM hasn't confirmed it. The source is unnamed
+  people quoted by GM Authority (early December)
 - **Other cars with an on-sale date**: BMW iX4 (2027-03), Slate (2027-07); BMW i3 and iX5, Lexus RZ and TZ, R2 Premium AWD and Volvo EX60 P6
   (all just "2027"). Clear each date once the car reaches customers
 - **fueleconomy.gov**: down since mid-December 2026. When it's back, see "EPA" in MONTHLY-CHECK.md
@@ -15,6 +15,9 @@ data check, follow [MONTHLY-CHECK.md](MONTHLY-CHECK.md). Update this list at the
 
 - 2027 prices: Volvo EX90, Hyundai Ioniq 5 N, Hyundai Ioniq 9. 2027 range: Ford Mustang Mach-E
 - New versions due in 2027: Hyundai Ioniq 6 N, Rivian R2 Standard, Slate SUVs, Jeep Recon Overland, M60 versions of the BMW i3 and iX4
+- Volkswagen ID. Buzz returns in the first half of 2027 as a 2028 model, VW told dealers in September
+- Hyundai Kona Electric: a 2027 return was promised in February, but it was missing from Hyundai's November list of 2027 cars
+- Rivian R2 Premium RWD: orders opened 2026-12-15 and Rivian says "available now", but gives no delivery date or EPA rating yet
 - Mercedes hands-free driving, due on some models in spring 2027
 
 **Might end**
@@ -24,8 +27,7 @@ data check, follow [MONTHLY-CHECK.md](MONTHLY-CHECK.md). Update this list at the
 
 **Data gaps moved here from old sections**
 
-- [ ] Recheck the six entries last verified in August 2026: Bolt, Kona Electric and ID. Buzz (two each). Confirm `heatedSteeringWheel` and
-  `heatedRearSeats` mean *standard*, not optional; these six predate that rule being checked
+- [ ] Bolt: whether it can power a home, and frunk space (probably none). Chevrolet's page mentions neither
 - [ ] Lexus RZ: cargo with the seats folded, and heat pump
 - [ ] Lexus ES: ground clearance and heat pump
 - [ ] Hyundai Kona Electric: 0-60 and heat pump. Sources conflict or cover other years, so don't search again without a new one
@@ -3128,6 +3130,21 @@ confirm the trim is real before it is written.
       shrug. Found incidentally while sourcing the xDrive40.
 
 ---
+
+# TODO: R2, Bolt, Kona Electric and ID. Buzz recheck (2026-12-30)
+
+All four are still on sale, so nothing was retired. Five missing trims were added (ids 323 to 327).
+
+- **Bolt**: prices included the $1,395 destination fee ($28,995 and $32,995; now $27,600 and $31,600). chevrolet.com's model page leaves
+  the fee out, but its configurator includes it. On the LT, the heated steering wheel is an option. Wireless charging is an option on both
+  trims. The LT can have Super Cruise too. Equipment is from Edmunds' trims page
+- **Kona Electric**: SEL and N Line added. Hyundai's compare-specs page has the full table, but it's hidden: read the page's `textContent`.
+  It lists V2L as standard (adapter extra), heated front seats only, and no tow rating. The Limited's seats are synthetic leather. Hyundai's
+  site only prices the SE now, so the other prices are Edmunds' minus the $1,495 fee. The free NACS adapter ended with cars bought by 2025-01-31
+- **ID. Buzz**: Pro S Plus and both 1st Editions added. Our AWD price ($68,990) was for two-tone paint; VW's builder starts at $67,995.
+  VW's spec PDFs and press kit agree with our other figures. Edmunds had about 30 new ones nationwide
+- **R2 Premium RWD**: `onSaleDate` cleared, because Rivian's announcement says "available now". The note says there's no delivery date
+- [ ] Price of Hyundai's NACS adapter for new buyers
 
 # TODO: Lineup review (2026-12-28)
 

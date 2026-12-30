@@ -48,14 +48,15 @@ If only an unofficial source has a fact, say so in TODO.md. If you can't confirm
 
 Things that have caught us out:
 
-- **Destination fees.** `msrp` leaves them out. Jeep's site, Edmunds' headline price and TrueCar include them.
+- **Destination fees.** `msrp` leaves them out. Jeep's site, Chevrolet's configurator, Edmunds' trims pages and TrueCar include them.
 - **Canadian and European figures.** Trims, equipment and range differ. Porsche's range table lists a wagon sold only in Canada.
 - **Battery size.** We want usable, not total. News stories mix them up.
 - **Launch numbers.** Horsepower, range and clearance often change before a car goes on sale.
 - **Made-up 2027 pages.** Many sites named after a brand plus "unveil", "new models" or "release date" invent specs.
 - **Search summaries.** Open the page itself before using a number.
 - **Pages with hidden parts.** Ford's specs are in collapsed sections. Porsche's open by adding `#technical-data-<code>` to the configure page.
-  Jeep's specs page can come up empty, but its FAQ page has the numbers. Mercedes pop-ups may not open. TODO.md has more under each make.
+  Jeep's specs page can come up empty, but its FAQ page has the numbers. Mercedes pop-ups may not open. Hyundai's spec
+  tables are hidden until expanded, but `document.body.textContent` has them all. TODO.md has more under each make.
 
 ### EPA
 

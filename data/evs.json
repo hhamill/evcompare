@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:6466be2a2ee6e49619f52a678d2b6919ad93a96ffd7446278671337cce0a278b",
+  "hash": "sha256:c4c83daa841c3de40c853b7021321012529d601fd8a52564a732b6ce6e7d08e7",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 272,
+  "count": 277,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -4128,7 +4128,7 @@
       "id": "chevrolet-bolt-2027-lt",
       "url": "https://evcompare.org/2027/bolt/lt/",
       "catalogId": 28,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Chevrolet",
       "model": "Bolt",
       "trim": "LT",
@@ -4136,7 +4136,7 @@
       "bodyStyle": "Hatchback",
       "epaSizeClass": "Small Wagon",
       "onSaleDate": null,
-      "msrp": 28995,
+      "msrp": 27600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4171,13 +4171,13 @@
       "techFeatures": {
         "appleCarPlay": false,
         "androidAuto": false,
-        "wirelessPhoneCharging": true
+        "wirelessPhoneCharging": false
       },
       "driverAssist": {
         "handsFreeDriving": {
-          "available": false,
-          "name": null,
-          "subscriptionUsdPerMonth": null
+          "available": true,
+          "name": "Super Cruise",
+          "subscriptionUsdPerMonth": 39.99
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
@@ -4189,8 +4189,8 @@
       "seats": {
         "leatherAvailable": false,
         "ventilatedAvailable": true,
-        "heatedSteeringWheel": true,
-        "heatedRearSeats": null
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 16.2,
@@ -4204,13 +4204,13 @@
         "review": "https://electrek.co/2026/03/09/2027-chevy-bolt-review-whys-this-great-budget-ev-only-here-for-a-limited-time/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50372"
       },
-      "notes": "First deliveries began around March 2026. Uses a new 65 kWh LFP (CATL) pack in a cell-to-pack design with a native NACS port. No Apple CarPlay/Android Auto — this generation uses built-in Google infotainment instead. Super Cruise is confirmed as an optional hands-free highway driver-assist package on RS; whether it's also offered on LT hasn't been confirmed."
+      "notes": "MSRP excludes the $1,395 destination fee. Seats are cloth. The $995 Comfort Package adds heated front seats and a heated steering wheel, and the Evotex Package adds synthetic leather and ventilated front seats. Wireless phone charging comes in the Technology Package. Super Cruise hands-free driving is also an option. Built with Google's infotainment system, so there's no Apple CarPlay or Android Auto."
     },
     {
       "id": "chevrolet-bolt-2027-rs",
       "url": "https://evcompare.org/2027/bolt/rs/",
       "catalogId": 29,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Chevrolet",
       "model": "Bolt",
       "trim": "RS",
@@ -4218,7 +4218,7 @@
       "bodyStyle": "Hatchback",
       "epaSizeClass": "Small Wagon",
       "onSaleDate": null,
-      "msrp": 32995,
+      "msrp": 31600,
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
@@ -4253,7 +4253,7 @@
       "techFeatures": {
         "appleCarPlay": false,
         "androidAuto": false,
-        "wirelessPhoneCharging": true
+        "wirelessPhoneCharging": false
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -4272,7 +4272,7 @@
         "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": null
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 16.2,
@@ -4286,7 +4286,7 @@
         "review": "https://electrek.co/2026/03/09/2027-chevy-bolt-review-whys-this-great-budget-ev-only-here-for-a-limited-time/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50372"
       },
-      "notes": "Mechanically identical to LT — RS is primarily an appearance package (gloss-black grille and roof rails, unique 17-inch gloss-black wheels), plus an optional Super Cruise hands-free highway driver-assist package. No Apple CarPlay/Android Auto — this generation uses built-in Google infotainment instead."
+      "notes": "MSRP excludes the $1,395 destination fee. The sportier-looking Bolt, with the same motor and battery as the LT. Heated and ventilated front seats, a heated steering wheel and synthetic leather are standard. Wireless phone charging comes in the optional Technology Package, and Super Cruise hands-free driving is also an option. Built with Google's infotainment system, so there's no Apple CarPlay or Android Auto."
     },
     {
       "id": "chevrolet-equinox-ev-2027-lt-1-fwd",
@@ -8326,7 +8326,7 @@
       "id": "hyundai-kona-electric-2025-se-fwd",
       "url": "https://evcompare.org/2025/kona-electric/se-fwd/",
       "catalogId": 57,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Kona Electric",
       "trim": "SE FWD",
@@ -8363,14 +8363,14 @@
         "superchargerAccess": true,
         "maxDcKw": 100,
         "level2Kw": 11,
-        "vehicleToLoad": null,
+        "vehicleToLoad": true,
         "heatPump": null,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "nacsAdapter": { "available": true, "costUsd": null}
       },
       "techFeatures": {
         "appleCarPlay": true,
         "androidAuto": true,
-        "wirelessPhoneCharging": null
+        "wirelessPhoneCharging": false
       },
       "driverAssist": {
         "handsFreeDriving": {
@@ -8387,29 +8387,193 @@
       ],
       "seats": {
         "leatherAvailable": false,
-        "ventilatedAvailable": null,
-        "heatedSteeringWheel": null,
-        "heatedRearSeats": null
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 25.5,
         "maxCubicFeet": 63.7,
         "frunkCubicFeet": 1
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 0,
       "groundClearanceIn": 5.9,
       "links": {
         "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/kona-electric/se",
         "review": "https://www.edmunds.com/hyundai/kona-electric/2025/features-specs/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48359"
       },
-      "notes": "Kona Electric is FWD-only in the US; no AWD variant is offered. SE uses the smaller 48.6 kWh standard-range battery/133-hp motor; Limited and N Line use the 64.8 kWh long-range pack/201-hp motor. Public sources for this trim are limited on heat pump, and they disagree along regional lines: UK and Canadian material says a heat pump is standard on all Kona Electrics, while a US first-drive review states the North American car does without one. Hyundai's US trim pages do not mention the feature at all, so the field is left blank rather than taking an overseas spec for the US car."
+      "notes": "MSRP excludes the $1,495 destination fee. Still sold as a 2025 from remaining stock; Hyundai skipped the 2026 model year. The cheapest Kona Electric, with a smaller battery and less power than the others. Seats are cloth, with no heating. Powering external devices (V2L) needs an adapter, sold separately. Hyundai's free Tesla Supercharger adapter was only for cars bought by January 31, 2025; ask a dealer about buying one. We couldn't confirm whether US cars have a heat pump."
+    },
+    {
+      "id": "hyundai-kona-electric-2025-sel-fwd",
+      "url": "https://evcompare.org/2025/kona-electric/sel-fwd/",
+      "catalogId": 323,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "trim": "SEL FWD",
+      "modelYear": 2025,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 36975,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 64.8,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 261,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48357"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 201,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 100,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null,
+        "nacsAdapter": { "available": true, "costUsd": null}
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        17
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 25.5,
+        "maxCubicFeet": 63.7,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.9,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/kona-electric/sel",
+        "review": "https://www.edmunds.com/hyundai/kona-electric/2025/features-specs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48357"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. Still sold as a 2025 from remaining stock; Hyundai skipped the 2026 model year. The cheapest way to get the bigger battery and stronger motor. Heated front seats are standard, and seats are cloth. Powering external devices (V2L) needs an adapter, sold separately. Hyundai's free Tesla Supercharger adapter was only for cars bought by January 31, 2025; ask a dealer about buying one. We couldn't confirm whether US cars have a heat pump."
+    },
+    {
+      "id": "hyundai-kona-electric-2025-n-line-fwd",
+      "url": "https://evcompare.org/2025/kona-electric/n-line-fwd/",
+      "catalogId": 324,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "trim": "N Line FWD",
+      "modelYear": 2025,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Small SUV",
+      "onSaleDate": null,
+      "msrp": 38375,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 64.8,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 230,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48358"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 201,
+        "topSpeedMph": 106
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 100,
+        "level2Kw": 11,
+        "vehicleToLoad": true,
+        "heatPump": null,
+        "nacsAdapter": { "available": true, "costUsd": null}
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [19],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 25.5,
+        "maxCubicFeet": 63.7,
+        "frunkCubicFeet": 1
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.9,
+      "links": {
+        "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/kona-electric/n-line",
+        "review": "https://www.edmunds.com/hyundai/kona-electric/2025/features-specs/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48358"
+      },
+      "notes": "MSRP excludes the $1,495 destination fee. Still sold as a 2025 from remaining stock; Hyundai skipped the 2026 model year. The sporty-looking version. Its 19-inch wheels cut the range to 230 miles, from 261 on the SEL and Limited. Heated front seats are standard, and seats are synthetic leather and Alcantara. Powering external devices (V2L) needs an adapter, sold separately. Hyundai's free Tesla Supercharger adapter was only for cars bought by January 31, 2025; ask a dealer about buying one. We couldn't confirm whether US cars have a heat pump."
     },
     {
       "id": "hyundai-kona-electric-2025-limited-fwd",
       "url": "https://evcompare.org/2025/kona-electric/limited-fwd/",
       "catalogId": 58,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Kona Electric",
       "trim": "Limited FWD",
@@ -8446,9 +8610,9 @@
         "superchargerAccess": true,
         "maxDcKw": 100,
         "level2Kw": 11,
-        "vehicleToLoad": null,
+        "vehicleToLoad": true,
         "heatPump": null,
-        "nacsAdapter": { "available": true, "costUsd": 0 }
+        "nacsAdapter": { "available": true, "costUsd": null}
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -8469,24 +8633,24 @@
         17
       ],
       "seats": {
-        "leatherAvailable": true,
+        "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": true
+        "heatedRearSeats": false
       },
       "cargo": {
         "rearCubicFeet": 25.5,
         "maxCubicFeet": 63.7,
         "frunkCubicFeet": 1
       },
-      "towCapacityLbs": null,
+      "towCapacityLbs": 0,
       "groundClearanceIn": 5.9,
       "links": {
         "manufacturerSpec": "https://www.hyundaiusa.com/us/en/vehicles/kona-electric/limited",
         "review": "https://www.edmunds.com/hyundai/kona-electric/2025/features-specs/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48357"
       },
-      "notes": "Kona Electric is FWD-only in the US; no AWD variant is offered. Limited uses the 64.8 kWh long-range pack (261 mi on standard 17-in wheels; 230 mi with optional 19-in wheels). Public sources for this trim are limited on heat pump, and they disagree along regional lines: UK and Canadian material says a heat pump is standard on all Kona Electrics, while a US first-drive review states the North American car does without one. Hyundai's US trim pages do not mention the feature at all, so the field is left blank rather than taking an overseas spec for the US car."
+      "notes": "MSRP excludes the $1,495 destination fee. Still sold as a 2025 from remaining stock; Hyundai skipped the 2026 model year. Heated and ventilated front seats and a heated steering wheel are standard. Seats are synthetic leather. Powering external devices (V2L) needs an adapter, sold separately. Hyundai's free Tesla Supercharger adapter was only for cars bought by January 31, 2025; ask a dealer about buying one. We couldn't confirm whether US cars have a heat pump."
     },
     {
       "id": "jeep-recon-2026-moab-4wd",
@@ -15598,14 +15762,14 @@
       "id": "rivian-r2-2027-premium-rwd",
       "url": "https://evcompare.org/2027/r2/premium-rwd/",
       "catalogId": 273,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R2",
       "trim": "Premium RWD",
       "modelYear": 2027,
       "bodyStyle": "SUV",
       "epaSizeClass": "Standard SUV",
-      "onSaleDate": "2026-12-15",
+      "onSaleDate": null,
       "msrp": 51990,
       "doors": 5,
       "rearDoorStyle": "Hinged",
@@ -18156,7 +18320,7 @@
       "id": "volkswagen-id-buzz-2025-pro-s-rwd",
       "url": "https://evcompare.org/2025/id-buzz/pro-s/",
       "catalogId": 118,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Volkswagen",
       "model": "ID. Buzz",
       "trim": "Pro S",
@@ -18219,7 +18383,7 @@
         "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": null
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 18.6,
@@ -18233,13 +18397,96 @@
         "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/st-401990543/features-specs/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
       },
-      "notes": "MSRP excludes the $1,550 destination charge (total $61,545). No frunk — the front compartment holds only the washer-fluid reservoir, no cargo space. Front seats get heating, ventilation, and massage as standard. No built-in/integrated booster seat option."
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The cheapest ID. Buzz, with rear-wheel drive and seven seats. Two-tone paint is $995 extra. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+    },
+    {
+      "id": "volkswagen-id-buzz-2025-pro-s-plus-rwd",
+      "url": "https://evcompare.org/2025/id-buzz/pro-s-plus/",
+      "catalogId": 325,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Volkswagen",
+      "model": "ID. Buzz",
+      "trim": "Pro S Plus",
+      "modelYear": 2025,
+      "bodyStyle": "Minivan",
+      "epaSizeClass": "Minivan",
+      "onSaleDate": null,
+      "msrp": 63495,
+      "doors": 5,
+      "rearDoorStyle": "Sliding",
+      "slidingDoors": true,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 86,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 234,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.4,
+        "horsepowerHp": 282,
+        "topSpeedMph": 99
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 200,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 200 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 18.6,
+        "maxCubicFeet": 145.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 2600,
+      "groundClearanceIn": 6.3,
+      "links": {
+        "manufacturerSpec": "https://media.vw.com/press-kits/2025-id-buzz-press-kit",
+        "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
+      },
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. Adds a tow hitch, a head-up display, a surround-view camera and a better stereo to the Pro S. It seats seven, or six with the optional captain's chairs. Two-tone paint is $995 extra, and a glass roof is optional. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
     },
     {
       "id": "volkswagen-id-buzz-2025-pro-s-plus-4motion-awd",
       "url": "https://evcompare.org/2025/id-buzz/pro-s-plus-4motion/",
       "catalogId": 119,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Volkswagen",
       "model": "ID. Buzz",
       "trim": "Pro S Plus 4MOTION",
@@ -18247,7 +18494,7 @@
       "bodyStyle": "Minivan",
       "epaSizeClass": "Minivan",
       "onSaleDate": null,
-      "msrp": 68990,
+      "msrp": 67995,
       "doors": 5,
       "rearDoorStyle": "Sliding",
       "slidingDoors": true,
@@ -18302,7 +18549,7 @@
         "leatherAvailable": false,
         "ventilatedAvailable": true,
         "heatedSteeringWheel": true,
-        "heatedRearSeats": null
+        "heatedRearSeats": true
       },
       "cargo": {
         "rearCubicFeet": 18.6,
@@ -18313,10 +18560,176 @@
       "groundClearanceIn": 6.3,
       "links": {
         "manufacturerSpec": "https://www.vw.com/idhub/content/dam/onehub_pkw/importers/us/en/showrooms/id-buzz/2025/tech-specs/ID_Buzz_Pro_S_Plus_with_4MOTION_Technical_Data.pdf",
-        "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/st-402061745/features-specs/",
+        "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48445"
       },
-      "notes": "MSRP excludes the $1,550 destination charge (total $70,540). VW's own spec sheet lists 0-60 mph as 6.0s; Car and Driver's independent test clocked this AWD trim at 5.5s. No frunk. Captain's-chair 2nd row seats 6 total, vs. the RWD Pro S's 7-passenger bench seat."
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The cheapest ID. Buzz with all-wheel drive. Second-row captain's chairs are standard, so it seats six. Two-tone paint is $995 extra, and a glass roof is optional. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+    },
+    {
+      "id": "volkswagen-id-buzz-2025-1st-edition-rwd",
+      "url": "https://evcompare.org/2025/id-buzz/1st-edition/",
+      "catalogId": 326,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Volkswagen",
+      "model": "ID. Buzz",
+      "trim": "1st Edition",
+      "modelYear": 2025,
+      "bodyStyle": "Minivan",
+      "epaSizeClass": "Minivan",
+      "onSaleDate": null,
+      "msrp": 65495,
+      "doors": 5,
+      "rearDoorStyle": "Sliding",
+      "slidingDoors": true,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 86,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 234,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.4,
+        "horsepowerHp": 282,
+        "topSpeedMph": 99
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 200,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 200 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 18.6,
+        "maxCubicFeet": 145.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 2600,
+      "groundClearanceIn": 6.3,
+      "links": {
+        "manufacturerSpec": "https://media.vw.com/press-kits/2025-id-buzz-press-kit",
+        "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
+      },
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The launch version, with two-tone paint, a glass roof and special wheels as standard. It seats seven. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+    },
+    {
+      "id": "volkswagen-id-buzz-2025-1st-edition-4motion-awd",
+      "url": "https://evcompare.org/2025/id-buzz/1st-edition-4motion/",
+      "catalogId": 327,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Volkswagen",
+      "model": "ID. Buzz",
+      "trim": "1st Edition 4MOTION",
+      "modelYear": 2025,
+      "bodyStyle": "Minivan",
+      "epaSizeClass": "Minivan",
+      "onSaleDate": null,
+      "msrp": 69995,
+      "doors": 5,
+      "rearDoorStyle": "Sliding",
+      "slidingDoors": true,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 6,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 86,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 231,
+        "source": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48445"
+      },
+      "performance": {
+        "zeroTo60Sec": 6,
+        "horsepowerHp": 335,
+        "topSpeedMph": 99
+      },
+      "charging": {
+        "portType": "CCS1",
+        "superchargerAccess": true,
+        "maxDcKw": 200,
+        "level2Kw": 11,
+        "vehicleToLoad": false,
+        "heatPump": true,
+        "nacsAdapter": { "available": true, "costUsd": 200 }
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 18.6,
+        "maxCubicFeet": 145.5,
+        "frunkCubicFeet": 0
+      },
+      "towCapacityLbs": 3500,
+      "groundClearanceIn": 6.3,
+      "links": {
+        "manufacturerSpec": "https://media.vw.com/press-kits/2025-id-buzz-press-kit",
+        "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
+        "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48445"
+      },
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The launch version with all-wheel drive. Two-tone paint, a glass roof and special wheels are standard. Second-row captain's chairs are standard, so it seats six. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
     },
     {
       "id": "volvo-ex60-2027-p6-plus",

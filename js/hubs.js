@@ -305,7 +305,8 @@ const MAKE_MIN = 4;   // below this a make page is too thin to be worth indexing
 // 404 at an indexed URL. A make with no cars left can't be kept: give it a redirect in
 // prerender.mjs instead, as Polestar has.
 const MAKE_KEEP = new Set(["Nissan", "Volkswagen"]);
-const BODY_MIN = 5;   // Minivan (2) and Van (1) fall out; their cars are covered by make hubs
+const BODY_MIN = 5;   // Van (1) falls out; its car is covered by its make hub
+const BODY_MIN_MODELS = 2;   // so does Minivan: five trims, but all ID. Buzz, so it would repeat the VW page
 
 const slugify = str => String(str).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const plural = { SUV: "SUVs", Sedan: "sedans", Truck: "trucks", Hatchback: "hatchbacks",
@@ -367,7 +368,8 @@ function bodyHub(body, n) {
 export function buildHubs(cars) {
   const makes = [...groupBy(cars, c => c.make)].filter(([m, l]) => l.length >= MAKE_MIN || MAKE_KEEP.has(m))
     .sort((a, b) => a[0].localeCompare(b[0])).map(([m, l]) => makeHub(m, l.length));
-  const bodies = [...groupBy(cars, c => c.bodyStyle)].filter(([, l]) => l.length >= BODY_MIN)
+  const bodies = [...groupBy(cars, c => c.bodyStyle)]
+    .filter(([, l]) => l.length >= BODY_MIN && models(l).length >= BODY_MIN_MODELS)
     .sort((a, b) => b[1].length - a[1].length).map(([b, l]) => bodyHub(b, l.length));
   return { practical: PRACTICAL_HUBS, bodies, makes, all: [...PRACTICAL_HUBS, ...bodies, ...makes] };
 }
