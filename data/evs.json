@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:151b03de75c0326d92b2f077a9833de8312af304d24e013d32a9d604989f8a4b",
+  "hash": "sha256:cb7a2fca12a6c0c80876064d93ba09a2939f8ca116d19f341ff355b9a843d5f9",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 264,
+  "count": 270,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -20028,6 +20028,498 @@
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50854"
       },
       "notes": "MSRP excludes destination ($1,450). The electric G-Class has four motors, one for each wheel, on a ladder frame, with a selectable low range for off-road driving. It can rotate in place on loose surfaces (G-Turn). New for 2027: 10 more miles of range, and a NACS port for fast charging in place of the 2026 car's CCS port. It also has a J1772 port for home charging and an included CCS adapter. Nappa leather, a heated steering wheel and heated front and rear seats are standard; ventilated front seats are optional. The standard tires are summer tires. Mercedes gives no US towing rating. No front trunk."
+    },
+    {
+      "id": "mercedes-benz-glb-2027-250-plus",
+      "url": "https://evcompare.org/2027/glb/250-electric/",
+      "catalogId": 315,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "trim": "250+ Electric",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 49900,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": null,
+        "warrantyMiles": null
+      },
+      "range": {
+        "epaMiles": 328,
+        "source": "https://electronmotion.com/2026/11/29/mercedes-ev-prices-range-2027/"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.1,
+        "horsepowerHp": 268,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28.9,
+        "maxCubicFeet": 68.3,
+        "frunkCubicFeet": 4.3
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb250e",
+        "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,450). The entry electric GLB, with rear-wheel drive and the longest range. A panoramic glass roof, heated front seats, a power liftgate and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+    },
+    {
+      "id": "mercedes-benz-glb-2027-250-plus-exclusive",
+      "url": "https://evcompare.org/2027/glb/250-electric-exclusive/",
+      "catalogId": 316,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "trim": "250+ Electric Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 52400,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": null,
+        "warrantyMiles": null
+      },
+      "range": {
+        "epaMiles": 328,
+        "source": "https://electronmotion.com/2026/11/29/mercedes-ev-prices-range-2027/"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.1,
+        "horsepowerHp": 268,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28.9,
+        "maxCubicFeet": 68.3,
+        "frunkCubicFeet": 4.3
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb250e",
+        "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds dual-zone climate control, wireless phone charging, automated parking, keyless entry and start, flush door handles, a hands-free liftgate and 64-color ambient lighting to the base car. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+    },
+    {
+      "id": "mercedes-benz-glb-2027-250-plus-pinnacle",
+      "url": "https://evcompare.org/2027/glb/250-electric-pinnacle/",
+      "catalogId": 317,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "trim": "250+ Electric Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 55950,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "RWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": null,
+        "warrantyMiles": null
+      },
+      "range": {
+        "epaMiles": 328,
+        "source": "https://electronmotion.com/2026/11/29/mercedes-ev-prices-range-2027/"
+      },
+      "performance": {
+        "zeroTo60Sec": 7.1,
+        "horsepowerHp": 268,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28.9,
+        "maxCubicFeet": 68.3,
+        "frunkCubicFeet": 4.3
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb250e",
+        "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,450). The top GLB trim. Adds a three-screen dashboard with a passenger display to the Exclusive. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+    },
+    {
+      "id": "mercedes-benz-glb-2027-350-4matic",
+      "url": "https://evcompare.org/2027/glb/350-4matic-electric/",
+      "catalogId": 318,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "trim": "350 4MATIC Electric",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 52600,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": null,
+        "warrantyMiles": null
+      },
+      "range": {
+        "epaMiles": 282,
+        "source": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb350e4"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.2,
+        "horsepowerHp": 349,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": false
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28.9,
+        "maxCubicFeet": 68.3,
+        "frunkCubicFeet": 4.3
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb350e4",
+        "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,450). The quicker GLB, with two motors and all-wheel drive. A panoramic glass roof, heated front seats, a power liftgate and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+    },
+    {
+      "id": "mercedes-benz-glb-2027-350-4matic-exclusive",
+      "url": "https://evcompare.org/2027/glb/350-4matic-electric-exclusive/",
+      "catalogId": 319,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "trim": "350 4MATIC Electric Exclusive",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 55100,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": null,
+        "warrantyMiles": null
+      },
+      "range": {
+        "epaMiles": 282,
+        "source": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb350e4"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.2,
+        "horsepowerHp": 349,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28.9,
+        "maxCubicFeet": 68.3,
+        "frunkCubicFeet": 4.3
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb350e4",
+        "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,450). Adds dual-zone climate control, wireless phone charging, automated parking, keyless entry and start, flush door handles, a hands-free liftgate and 64-color ambient lighting to the base car. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+    },
+    {
+      "id": "mercedes-benz-glb-2027-350-4matic-pinnacle",
+      "url": "https://evcompare.org/2027/glb/350-4matic-electric-pinnacle/",
+      "catalogId": 320,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "trim": "350 4MATIC Electric Pinnacle",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 58650,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 85,
+        "warrantyYears": null,
+        "warrantyMiles": null
+      },
+      "range": {
+        "epaMiles": 282,
+        "source": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb350e4"
+      },
+      "performance": {
+        "zeroTo60Sec": 5.2,
+        "horsepowerHp": 349,
+        "topSpeedMph": 130
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 320,
+        "level2Kw": 9.6,
+        "vehicleToLoad": null,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": false,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 28.9,
+        "maxCubicFeet": 68.3,
+        "frunkCubicFeet": 4.3
+      },
+      "towCapacityLbs": null,
+      "groundClearanceIn": null,
+      "links": {
+        "manufacturerSpec": "https://www.mbusa.com/en/vehicles/model/glb/suv/glb350e4",
+        "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($1,450). The top GLB trim. Adds a three-screen dashboard with a passenger display to the Exclusive. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
     },
     {
       "id": "mercedes-benz-glc-2027-400-4matic",

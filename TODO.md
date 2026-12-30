@@ -3189,6 +3189,22 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
   (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
+## Mercedes GLB Electric (2026-12-30)
+
+Six new records (ids 315 to 320): the 250+ and 350 4MATIC, each as standard, Exclusive (+$2,500) and Pinnacle (+$6,050).
+Sources are mbusa.com's model and configurator pages. Both versions are in stock (Mercedes-Benz of Valencia listed seven).
+
+- **250+ range** (328 mi) isn't on Mercedes's site. electronmotion.com read 328 (code 83R) and 286 from EPA's November 19 listing.
+  Canada's ratings match to the mile: 528 km on 18-inch summer tires, 460 km on 19-inch all-seasons
+- **350 range** (282 mi) is on Mercedes's own page
+- **Cargo** (28.9/68.3) is mbusa.com's figure. The December 2025 release says 19.1/60.6, measured the way that also gives the old
+  GLB 20 instead of the 27 mbusa.com lists
+- **Second-row sliding seats** are a $360 option, though the model page also lists them as standard
+- [ ] EPA links and size class: Energy Star doesn't list the GLB yet
+- [ ] Pinnacle contents: Mercedes's pop-up won't open for us. The Superscreen comes from a Canadian price article
+- [ ] Tow rating, battery warranty, V2L and ground clearance: no US source found. Australia rates towing at 1,500/2,000 kg
+- [ ] Whether the third row requires the Exclusive trim in the US, as it does in Canada
+
 ## Mitsubishi Eclipse Sportback EV (2026-12-30)
 
 - **One record** (id 314): Mitsubishi sells one trim, and calls the Tech Package an option even though its site gives it a column
@@ -3810,8 +3826,7 @@ On sale in the US, or reported as arriving at dealers:
 - [x] **Toyota C-HR** (2027): done 2026-12-28, both trims (see "Toyota batch" above)
 - [x] **Lexus TZ** (2027), three-row: done 2026-12-28, all 3 trims (see "Lexus batch" above)
 - [x] **Mercedes-Benz GLC Electric** (2027): done 2026-12-29, all 4 trims (see "Mercedes G-Class and GLC batch" above)
-- [ ] **Mercedes-Benz GLB Electric** (2027): GLB 250+ $49,900 and GLB 350 4MATIC $52,600 have order pages on mbusa.com, but no
-  EPA range yet and no sign of dealer stock (checked 2026-12-29). Add it once EPA lists a range
+- [x] **Mercedes-Benz GLB Electric** (2027): done 2026-12-30, all 6 versions (see "Mercedes GLB Electric" above)
 - [x] **Mitsubishi Eclipse Sportback EV** (2027): added 2026-12-30 (see "Mitsubishi Eclipse Sportback EV" above)
 - [x] **Genesis GV60 Magma** (2027): done 2026-12-28 with the GV60 rebase
 - [x] **Volvo EX40**: not adding. Volvo's US site says it is no longer available new (2026-12-29)
@@ -3837,6 +3852,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **315** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
+  have reused it. The next id is **321** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
