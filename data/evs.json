@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:8924c73fed584ad67254329839f3b5958c1ff530d776566494909305e4a7440f",
+  "hash": "sha256:9b7bfb1a7f8995e49fc3cdd406061fdcb8acdeb81569f4bc6c85791d0ac77cf0",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -13635,9 +13635,9 @@
         "source": "https://media.mitsubishicars.com/en-US/releases/2027-mitsubishi-eclipse-sportback-priced-from-37745"
       },
       "performance": {
-        "zeroTo60Sec": null,
+        "zeroTo60Sec": 7,
         "horsepowerHp": 214,
-        "topSpeedMph": null
+        "topSpeedMph": 99
       },
       "charging": {
         "portType": "NACS",
@@ -13674,7 +13674,7 @@
       "cargo": {
         "rearCubicFeet": 20,
         "maxCubicFeet": 55.5,
-        "frunkCubicFeet": null
+        "frunkCubicFeet": 0
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 5.3,
@@ -13682,7 +13682,7 @@
         "manufacturerSpec": "https://www.mitsubishicars.com/cars-and-suvs/eclipse-sportback-ev/specs",
         "review": "https://www.edmunds.com/mitsubishi/eclipse-sportback/"
       },
-      "notes": "MSRP excludes the $1,995 destination fee ($2,120 in Hawaii and Alaska). Built by Nissan on the Leaf's platform, with the same battery and a near-identical motor. There's one trim and one option: a $2,600 Tech Package with a dimming panoramic roof, 10-speaker Bose audio, a hands-free power liftgate and roof rails. Heated front and rear seats and a heated steering wheel are standard, in synthetic leather. Two charge ports: NACS for fast charging and J1772 for home charging. Powering external devices (V2L) from the charge port needs an accessory adapter; there are also 120-volt outlets in the cargo area and second row. Not rated for towing. The 282-mile range is the EPA figure Mitsubishi gives; EPA hasn't listed the car yet. Mitsubishi doesn't publish a 0-60 time or top speed. Edmunds timed the related Leaf Platinum+ at 7.2 seconds. Mitsubishi says availability is limited."
+      "notes": "MSRP excludes the $1,995 destination fee ($2,120 in Hawaii and Alaska). Built by Nissan on the Leaf's platform, with the same battery and a near-identical motor. There's one trim and one option: a $2,600 Tech Package with a dimming panoramic roof, 10-speaker Bose audio, a hands-free power liftgate and roof rails. Heated front and rear seats and a heated steering wheel are standard, in synthetic leather. Two charge ports: NACS for fast charging and J1772 for home charging. Powering external devices (V2L) from the charge port needs an accessory adapter; there are also 120-volt outlets in the cargo area and second row. Not rated for towing. The 282-mile range is the EPA figure Mitsubishi gives; EPA hasn't listed the car yet. Mitsubishi doesn't publish a 0-60 time. Reviewers put it at about 7 seconds, and Edmunds timed the related Leaf Platinum+ at 7.2. Mitsubishi says availability is limited."
     },
     {
       "id": "nissan-leaf-2027-sv-plus-fwd",

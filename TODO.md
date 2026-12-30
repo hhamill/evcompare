@@ -3254,7 +3254,12 @@ Sources are mbusa.com's model and configurator pages. Both versions are in stock
 - **7.2 kW home charging** is from EVchargingStations, and fits Mitsubishi's 6.5 hours for 20-80%. The Leaf went to 11 kW for 2027
 - **V2L adapter and no tow rating** come from first drives (WardsAuto, The Green Car Guy). Mitsubishi's pages don't cover either
 - [ ] EPA link and size class: not on Energy Star yet
-- [ ] 0-60, top speed and front trunk. Mitsubishi's press kit may have them, but it's a file download we haven't opened
+- [x] 0-60, top speed and front trunk, filled 2026-12-30. Mitsubishi's spec page has none of them
+  - 0-60 is 7: "about 7 seconds" in WardsAuto and The Green Car Guy. Swap in a measured time if one appears
+  - Top speed is 99 mph: Plug'n Drive (Canada) lists 160 km/h, electronically limited, and the Leaf is the same
+  - No front trunk, from one dealer's write-up (Ole Ben Franklin Mitsubishi). The Leaf has none either
+- [ ] **Top speed is never shown on the site.** We have it for 201 of 272 trims, but no page uses it; only `audit-data.mjs` reads it. Add a row
+  (and maybe a filter), or stop collecting it. 26 cars' notes mention top speed, so check those either way
 
 ## Landing page check (done 2026-12-30)
 
