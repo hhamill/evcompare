@@ -67,7 +67,7 @@ Also still open from the Volvo EC40 research above: **Volvo EX40 is a real, dist
 - **BMW i3 (Neue Klasse sedan)** and **BMW iX4** — confirmed specs, 2027 MY, US pricing not yet finalized.
 - **VW ID. Buzz Tourer 4Motion** — confirmed for MY2027 return after a 2026 hiatus, but no pricing/specs published yet.
 - **Volvo ES90** — confirmed coming to the US, only European pricing exists so far, no US configurator live.
-- **Mitsubishi Eclipse Sportback EV** — real (Leaf-based), Mitsubishi hasn't published pricing/specs yet ("coming in the near future").
+- **Mitsubishi Eclipse Sportback EV** — added 2026-12-30.
 - **Polestar 5 / 6** — real models but not sold in the US (Polestar restricted from selling vehicles with Chinese-origin software/hardware; company refocused on Europe).
 
 ## 2026-08-20 audit: 14 confirmed gaps + 3 naming fixes, queued in batches of 3
@@ -3189,6 +3189,16 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
   (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
+## Mitsubishi Eclipse Sportback EV (2026-12-30)
+
+- **One record** (id 314): Mitsubishi sells one trim, and calls the Tech Package an option even though its site gives it a column
+- **On sale**: Build & Price and offers are live, and Edmunds shows cars at dealers (about 50 new ones nationwide)
+- **Hatchback**, to match the Leaf it's based on, though Mitsubishi calls it an SUV
+- **7.2 kW home charging** is from EVchargingStations, and fits Mitsubishi's 6.5 hours for 20-80%. The Leaf went to 11 kW for 2027
+- **V2L adapter and no tow rating** come from first drives (WardsAuto, The Green Car Guy). Mitsubishi's pages don't cover either
+- [ ] EPA link and size class: not on Energy Star yet
+- [ ] 0-60, top speed and front trunk. Mitsubishi's press kit may have them, but it's a file download we haven't opened
+
 ## Landing page check (done 2026-12-30)
 
 - [x] Every page's list and intro read against the data. New cars had joined on their own
@@ -3802,7 +3812,7 @@ On sale in the US, or reported as arriving at dealers:
 - [x] **Mercedes-Benz GLC Electric** (2027): done 2026-12-29, all 4 trims (see "Mercedes G-Class and GLC batch" above)
 - [ ] **Mercedes-Benz GLB Electric** (2027): GLB 250+ $49,900 and GLB 350 4MATIC $52,600 have order pages on mbusa.com, but no
   EPA range yet and no sign of dealer stock (checked 2026-12-29). Add it once EPA lists a range
-- [ ] **Mitsubishi Eclipse Sportback EV** (2027), Leaf-based: $37,745, 282 mi. Confirm it has reached dealers
+- [x] **Mitsubishi Eclipse Sportback EV** (2027): added 2026-12-30 (see "Mitsubishi Eclipse Sportback EV" above)
 - [x] **Genesis GV60 Magma** (2027): done 2026-12-28 with the GV60 rebase
 - [x] **Volvo EX40**: not adding. Volvo's US site says it is no longer available new (2026-12-29)
 
@@ -3827,6 +3837,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **314** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
+  have reused it. The next id is **315** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:e12bacec12c62cd86ef1015f9e49fa7a7997488845fdc1c42e7a728839bf307e",
+  "hash": "sha256:151b03de75c0326d92b2f077a9833de8312af304d24e013d32a9d604989f8a4b",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 263,
+  "count": 264,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -13508,6 +13508,87 @@
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50853"
       },
       "notes": "MSRP excludes destination ($1,450). The top trim. Adds ventilated rear seats, a fragrance system and quieter, heat-reducing glass to the Exclusive. New for 2027: a bigger battery and an 800-volt system. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It charges at up to 175 kW at 400-volt stations, which include most Tesla Superchargers. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. No hands-free driving yet: Mercedes no longer offers Drive Pilot, and plans hands-free highway driving for some models in spring 2027. No front trunk."
+    },
+    {
+      "id": "mitsubishi-eclipse-sportback-ev-2027-base-fwd",
+      "url": "https://evcompare.org/2027/eclipse-sportback-ev/base/",
+      "catalogId": 314,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Mitsubishi",
+      "model": "Eclipse Sportback EV",
+      "trim": "Base",
+      "modelYear": 2027,
+      "bodyStyle": "Hatchback",
+      "epaSizeClass": null,
+      "onSaleDate": null,
+      "msrp": 37745,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "FWD",
+      "allWheelDriveAvailable": false,
+      "battery": {
+        "usableKwh": 75.1,
+        "warrantyYears": 10,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 282,
+        "source": "https://media.mitsubishicars.com/en-US/releases/2027-mitsubishi-eclipse-sportback-priced-from-37745"
+      },
+      "performance": {
+        "zeroTo60Sec": null,
+        "horsepowerHp": 214,
+        "topSpeedMph": null
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 150,
+        "level2Kw": 7.2,
+        "vehicleToLoad": true,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        18
+      ],
+      "seats": {
+        "leatherAvailable": false,
+        "ventilatedAvailable": false,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 20,
+        "maxCubicFeet": 55.5,
+        "frunkCubicFeet": null
+      },
+      "towCapacityLbs": 0,
+      "groundClearanceIn": 5.3,
+      "links": {
+        "manufacturerSpec": "https://www.mitsubishicars.com/cars-and-suvs/eclipse-sportback-ev/specs",
+        "review": "https://www.edmunds.com/mitsubishi/eclipse-sportback/"
+      },
+      "notes": "MSRP excludes the $1,995 destination fee ($2,120 in Hawaii and Alaska). Built by Nissan on the Leaf's platform, with the same battery and a near-identical motor. There's one trim and one option: a $2,600 Tech Package with a dimming panoramic roof, 10-speaker Bose audio, a hands-free power liftgate and roof rails. Heated front and rear seats and a heated steering wheel are standard, in synthetic leather. Two charge ports: NACS for fast charging and J1772 for home charging. Powering external devices (V2L) from the charge port needs an accessory adapter; there are also 120-volt outlets in the cargo area and second row. Not rated for towing. The 282-mile range is the EPA figure Mitsubishi gives; EPA hasn't listed the car yet. Mitsubishi doesn't publish a 0-60 time or top speed. Edmunds timed the related Leaf Platinum+ at 7.2 seconds. Mitsubishi says availability is limited."
     },
     {
       "id": "nissan-leaf-2027-sv-plus-fwd",
