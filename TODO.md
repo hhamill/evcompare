@@ -1,3 +1,39 @@
+# Open now (updated 2026-12-30)
+
+**Start here.** This list is current; everything below it is a log of past work, kept for its sources and reasoning. For the regular
+data check, follow [MONTHLY-CHECK.md](MONTHLY-CHECK.md). Update this list at the end of each check.
+
+**Dated: look at these first**
+
+- **Chevrolet Bolt**: production reported to end 2027-01-15. GM hasn't confirmed it
+- **Rivian R2 Premium RWD**: its on-sale date (2026-12-15) has passed. Confirm it's being delivered, then clear the date
+- **Other cars with an on-sale date**: BMW iX4 (2027-03), Slate (2027-07); BMW i3 and iX5, Lexus RZ and TZ, R2 Premium AWD and Volvo EX60 P6
+  (all just "2027"). Clear each date once the car reaches customers
+- **fueleconomy.gov**: down since mid-December 2026. When it's back, see "EPA" in MONTHLY-CHECK.md
+
+**Waiting on the maker**
+
+- 2027 prices: Volvo EX90, Hyundai Ioniq 5 N, Hyundai Ioniq 9. 2027 range: Ford Mustang Mach-E
+- New versions due in 2027: Hyundai Ioniq 6 N, Rivian R2 Standard, Slate SUVs, Jeep Recon Overland, M60 versions of the BMW i3 and iX4
+- Mercedes hands-free driving, due on some models in spring 2027
+
+**Might end**
+
+- Chevrolet Bolt, Tesla Cybertruck, Hyundai Kona Electric, Jeep Wagoneer S, Volkswagen ID. Buzz, Ford E-Transit. Details are under
+  "Watch: ending, paused or unclear"
+
+**Data gaps moved here from old sections**
+
+- [ ] Recheck the six entries last verified in August 2026: Bolt, Kona Electric and ID. Buzz (two each). Confirm `heatedSteeringWheel` and
+  `heatedRearSeats` mean *standard*, not optional; these six predate that rule being checked
+- [ ] Lexus RZ: cargo with the seats folded, and heat pump
+- [ ] Lexus ES: ground clearance and heat pump
+- [ ] Hyundai Kona Electric: 0-60 and heat pump. Sources conflict or cover other years, so don't search again without a new one
+
+Smaller gaps are listed under each car below. To see them all: `grep -n "^ *- \[ \]" TODO.md`. Most have been searched for already.
+
+---
+
 # TODO: Data coverage
 
 `data/evs.json` now covers **29 makes / 81 models / 149 trims** — up from 9 makes / 16 models / 30 trims. Every make identified in the original survey below (German luxury, other premium/EV-native, mainstream, trucks, and the 2027-ready batch) has been researched and merged in, each trim sourced from manufacturer spec pages + fueleconomy.gov + a review link, following `data/SCHEMA.md`.
@@ -13,14 +49,14 @@
 
 Remaining gaps across these 13 entries are now down to 25, concentrated in seat-comfort booleans (heated steering wheel/rear seats, ventilated seats) and a few tow-capacity/ground-clearance figures — the same category of "genuinely hard to source per-trim" data that's a known, accepted gap throughout the rest of this dataset. Itemized below so this list is checkable without re-running the audit script:
 
-- [ ] Mercedes-Benz EQE SUV 500 4MATIC (2025) — `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
-- [ ] Mercedes-Benz EQS SUV 450+ (2025) — `towCapacityLbs`
-- [ ] Mercedes-Benz EQS Sedan 450+ (2025) — `towCapacityLbs`, `groundClearanceIn`
-- [ ] Mercedes-Benz EQS Sedan 580 4MATIC (2025) — `towCapacityLbs`, `groundClearanceIn`
-- [ ] Volvo EC40 Single Motor Extended Range RWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
-- [ ] Volvo EC40 Twin Motor AWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
-- [ ] Lexus RZ (2027) — `cargo.maxCubicFeet` (tow filled 2026-12-28)
-- [ ] VinFast VF8 Eco (2027) — `seats.heatedRearSeats` (VinFast's own sources conflict)
+- [x] *(Closed 2026-12-30: car retired)* Mercedes-Benz EQE SUV 500 4MATIC (2025) — `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
+- [x] *(Closed 2026-12-30: car retired)* Mercedes-Benz EQS SUV 450+ (2025) — `towCapacityLbs`
+- [x] *(Closed 2026-12-30: now the 2027; ground clearance is tracked in "Mercedes EQS batch")* Mercedes-Benz EQS Sedan 450+ (2025) — `towCapacityLbs`, `groundClearanceIn`
+- [x] *(Closed 2026-12-30: now the 2027; ground clearance is tracked in "Mercedes EQS batch")* Mercedes-Benz EQS Sedan 580 4MATIC (2025) — `towCapacityLbs`, `groundClearanceIn`
+- [x] *(Closed 2026-12-30: car retired)* Volvo EC40 Single Motor Extended Range RWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
+- [x] *(Closed 2026-12-30: car retired)* Volvo EC40 Twin Motor AWD (2026) — `seats.ventilatedAvailable`, `seats.heatedSteeringWheel`, `seats.heatedRearSeats`
+- [x] *(Closed 2026-12-30: moved to "Open now")* Lexus RZ (2027) — `cargo.maxCubicFeet` (tow filled 2026-12-28)
+- [x] *(Closed 2026-12-30: tracked in "VinFast VF8 and VF9")* VinFast VF8 Eco (2027) — `seats.heatedRearSeats` (VinFast's own sources conflict)
 - [x] VinFast VF8 Plus: filled 2026-12-30 from VinFast's 2027 spec sheet
 - [x] VinFast VF9 Plus: filled 2026-12-30 from VinFast's 2027 spec sheet
 
@@ -779,7 +815,7 @@ Note it resolves the exact case in dispute: EX30 and Mach-E land in the *same* c
 - [x] **Size-class filtering done 2026-08-28.** `epaSizeClass` registered in `FIELDS`, which
       surfaces it in the sidebar filter, the compare table, the detail modal and the
       prerendered spec tables in one change. Verified: filtering to "Small SUV" gives 43 of 149.
-- [ ] **Size-class hubs still to do.** Now trivial — `/small-electric-suvs/` is
+- [x] *(Closed 2026-12-30: both size pages are live)* **Size-class hubs still to do.** Now trivial — `/small-electric-suvs/` is
       `c => c.bodyStyle === "SUV" && c.epaSizeClass === "Small SUV"`, or just the class alone.
       Candidates by size: Small SUV 43, Standard SUV 33, Large Car 11, Midsize Car 9. Note 25
       records have no `epaSizeClass` (no EPA id), so any size hub silently excludes them —
@@ -801,14 +837,14 @@ Updated 2026-08-28. Every count below is what remains **after** the ground clear
 and top speed batches; each remaining record has a `notes` line explaining why it is blank, so
 these are the hard residue rather than unstarted work.
 
-- [ ] **`performance.zeroTo60Sec` — 6 null** (was 15).
-- [ ] **`performance.topSpeedMph` — 17 null** (was 38). Roughly half are GM, which publishes no
+- [x] *(Closed 2026-12-30: counts out of date; run `npm run check-site` and see "Open now")* **`performance.zeroTo60Sec` — 6 null** (was 15).
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* **`performance.topSpeedMph` — 17 null** (was 38). Roughly half are GM, which publishes no
       top speed at all; the rest are new models the spec databases have not picked up.
-- [ ] **`charging.heatPump` — 11 null** (was 56). What is left is mostly cases where sources
+- [x] *(Closed 2026-12-30: counts out of date; run `npm run check-site` and see "Open now")* **`charging.heatPump` — 11 null** (was 56). What is left is mostly cases where sources
       actively contradict each other, not cases nobody has looked at — Kona Electric (US review
       says no, UK/Canada say yes), VF9, Lexus RZ/ES, Ariya.
-- [ ] **`groundClearanceIn` — 10 null** (was 49), +8 correctly `"N/A"` for air suspension.
-- [ ] **`epaSizeClass` — 14 null.** Blocked on the 15 records with no EPA id; `npm run
+- [x] *(Closed 2026-12-30: counts out of date; run `npm run check-site` and see "Open now")* **`groundClearanceIn` — 10 null** (was 49), +8 correctly `"N/A"` for air suspension.
+- [x] *(Closed 2026-12-30: counts out of date; run `npm run check-site` and see "Open now")* **`epaSizeClass` — 14 null.** Blocked on the 15 records with no EPA id; `npm run
       find-epa-id` proposes candidates, and most of those 15 are simply absent from EPA.
 
 Follow-on, harder:
@@ -847,11 +883,11 @@ and only the second is worth deleting.
 Model coverage is strong (29 makes / 83 models). **The real gap is trim depth: 1.8 trims per
 model** — 19 models list a single trim, only 2 list three. Real lineups run 3–5.
 
-- [ ] **Volvo EX40** — already flagged in the 2026-08-20 EC40 research above as a real,
+- [x] *(Closed 2026-12-30: car retired)* **Volvo EX40** — already flagged in the 2026-08-20 EC40 research above as a real,
       distinct, on-sale model (~$55,150) missing entirely. Still missing. Worth doing first
       since it's already researched enough to know it belongs.
-- [ ] **Kia EV4** — sedan, was slated for early-2026 US dealerships. Verify it actually shipped.
-- [ ] Trim-depth pass on the 19 single-trim models, prioritising high-volume ones
+- [x] *(Closed 2026-12-30: on the watch list under "New EVs to add")* **Kia EV4** — sedan, was slated for early-2026 US dealerships. Verify it actually shipped.
+- [x] *(Closed 2026-12-30: done model by model in the December 2026 updates)* Trim-depth pass on the 19 single-trim models, prioritising high-volume ones
       (Rivian R1T has one trim; BMW iX3, Jeep Wagoneer S, Genesis GV70/G80 likewise).
 
 ## 4. Scope decision: BEV only — EREV and PHEV are out
@@ -905,9 +941,9 @@ Tick each box and record the value + source as it lands, so this is resumable mi
 - [x] `cadillac-optiq-2025-sport-awd` — **5.9s** (same 300hp AWD powertrain as Luxury)
 
 ### Batch B — GM trucks (3)
-- [ ] `chevrolet-silverado-ev-2026-wt-standard-range` — **left null.** Only figure findable is
+- [x] *(Closed 2026-12-30: car retired)* `chevrolet-silverado-ev-2026-wt-standard-range` — **left null.** Only figure findable is
       "under 6 seconds, per company representatives" — a bound, not a number. Don't guess 5.9.
-- [ ] `gmc-hummer-ev-2026-pickup-3x` — **left null, and flagged a separate problem.** Figures
+- [x] *(Closed 2026-12-30: now the 2027; tracked in "GMC batch")* `gmc-hummer-ev-2026-pickup-3x` — **left null, and flagged a separate problem.** Figures
       found were 3.3s (measured, a 3X test vehicle) and 2.8s (Carbon Fiber Edition, 24-module
       battery) — different configurations, neither cleanly ours. See the horsepower note below.
 - [x] `gmc-sierra-ev-2026-denali-extended-range` — **4.5s** (GMC, tied explicitly to the 645hp
@@ -915,10 +951,10 @@ Tick each box and record the value + source as it lands, so this is resumable mi
 
 ### Batch C — Hyundai (3)
 - [x] `hyundai-ioniq-9-2026-s-rwd` — **8.4s** (stated for the 215hp single-motor RWD S)
-- [ ] `hyundai-kona-electric-2025-se-fwd` — **left null.** No published figure found for the
+- [x] *(Closed 2026-12-30: moved to "Open now")* `hyundai-kona-electric-2025-se-fwd` — **left null.** No published figure found for the
       133hp/48.6kWh standard-range car at all, in any model year. Don't re-search without a
       new source.
-- [ ] `hyundai-kona-electric-2025-limited-fwd` — **left null, borderline.** Found 7.0s for the
+- [x] *(Closed 2026-12-30: moved to "Open now")* `hyundai-kona-electric-2025-limited-fwd` — **left null, borderline.** Found 7.0s for the
       201hp car, but from a *2024* InsideEVs test. Powertrain is reportedly unchanged for 2025,
       so this is probably right — but that's inference, and the repo's own precedent (the
       2026-08-20 Mach-E note) is to leave a cross-model-year figure null. Fill it if a
@@ -930,13 +966,13 @@ Tick each box and record the value + source as it lands, so this is resumable mi
 
 ### Batch E — Toyota bZ / Subaru Uncharted (2)
 - [x] `toyota-bz-2026-xle-fwd` — **8.0s** (stated for the 168hp base FWD)
-- [ ] `subaru-uncharted-2026-premium` — **left null; no figure exists.** Subaru did not provide
+- [x] *(Closed 2026-12-30: now the 2027; tracked in "Subaru batch")* `subaru-uncharted-2026-premium` — **left null; no figure exists.** Subaru did not provide
       an acceleration estimate for the FWD Premium and no FWD car was available at the press
       launch. Only the dual-motor Sport has a figure (~just under 5s). **Do not re-search** —
       this isn't a gap in our research, it's unpublished.
 
 ### Batch F — Acura (1)
-- [ ] `acura-zdx-2024-a-spec-rwd` — **left null.** Every figure found is for the dual-motor
+- [x] *(Closed 2026-12-30: car retired)* `acura-zdx-2024-a-spec-rwd` — **left null.** Every figure found is for the dual-motor
       cars (Type S 4.6s, "under 5s" for dual-motor generally). Nothing published for the
       single-motor 358hp RWD, including in Acura's own spec release.
 
@@ -975,7 +1011,7 @@ Only the Sierra closed. The other two are correct outcomes, not failures:
 - **Hummer EV Pickup 3X** — every figure found belongs to a different configuration: 3.3s for a
   measured 3X test vehicle, 2.8s for the Carbon Fiber Edition with the 24-module battery.
 
-- [ ] **Root cause found 2026-08-27, and it isn't the horsepower — it's the model year.**
+- [x] *(Closed 2026-12-30: replaced by the 2027 entries)* **Root cause found 2026-08-27, and it isn't the horsepower — it's the model year.**
       Both Hummer records are labelled **MY2026** but cite **MY2025** EPA stickers
       (`id=48344` pickup, `id=48348` SUV, both of which return "2025 GMC Hummer EV ... 3X").
       Every figure on those records — 1,000hp, 205kWh, 312mi — is correct *for the 2025 car*
@@ -1102,7 +1138,7 @@ The remaining SUV/Crossover work is unblocked.
 
 ## Six records whose model year disagrees with their own source
 
-- [ ] **Cadillac Optiq ×2** — we say MY2025, source is the *2026* Optiq entry (id 49951). This
+- [x] *(Closed 2026-12-30: replaced by the 2027 entries)* **Cadillac Optiq ×2** — we say MY2025, source is the *2026* Optiq entry (id 49951). This
       one is genuinely mixed, not just mislabelled: the record carries **2025 horsepower
       (300hp)** and the **2026 EPA range (303mi)**. The 2026 car is 440hp. So either the EPA
       link is wrong for a 2025 record, or the record is a 2026 car with stale power and price.
@@ -1110,8 +1146,8 @@ The remaining SUV/Crossover work is unblocked.
       as labelled** (MY2025 / 300hp) and was explicitly checked against the year at the time. If
       these get reclassified to MY2026, 0-60, horsepower, and price all change together — the
       0-60 isn't a separate error.
-- [ ] **Ford F-150 Lightning Flash and Platinum** — we say MY2026, sources are 2025 entries.
-- [ ] **GMC Hummer EV Pickup 3X and SUV 3X** — we say MY2026, sources are 2025 entries. Already
+- [x] *(Closed 2026-12-30: car retired)* **Ford F-150 Lightning Flash and Platinum** — we say MY2026, sources are 2025 entries.
+- [x] *(Closed 2026-12-30: replaced by the 2027 entries)* **GMC Hummer EV Pickup 3X and SUV 3X** — we say MY2026, sources are 2025 entries. Already
       root-caused on 2026-08-27; now confirmed as part of a pattern rather than a one-off.
 
 **Still needs your decision, unchanged from yesterday:** relabelling to the source year changes
@@ -1121,9 +1157,9 @@ consistently — worth picking one policy and applying it to all six.
 
 ## Two range disagreements
 
-- [ ] **Tesla Model 3 Performance AWD** — we say 346mi, its EPA entry says 314mi. A 32-mile gap
+- [x] *(Closed 2026-12-30: replaced by the 2027 entries)* **Tesla Model 3 Performance AWD** — we say 346mi, its EPA entry says 314mi. A 32-mile gap
       is too large to be a rounding or trim-variant difference; one of the two is wrong.
-- [ ] **Volvo EX60 P6 Plus** — we say 307mi, EPA says 295mi. This is a MY2027 car, so ours may
+- [x] *(Closed 2026-12-30: settled: EPA's 295 is for 22-inch wheels, ours is the standard wheel)* **Volvo EX60 P6 Plus** — we say 307mi, EPA says 295mi. This is a MY2027 car, so ours may
       predate certification; check whether 307 was a manufacturer estimate.
 
 ## Four EPA entries cited by two records each
@@ -1178,7 +1214,7 @@ working as designed.
 
 ## Left flagged deliberately
 
-- [ ] **Volvo EX60 P6 Plus — we say 307mi, EPA says 295mi. Not a wrong value; a specificity
+- [x] *(Closed 2026-12-30: settled: EPA's 295 is for 22-inch wheels, ours is the standard wheel)* **Volvo EX60 P6 Plus — we say 307mi, EPA says 295mi. Not a wrong value; a specificity
       mismatch.** EPA's only P6 entry is *"22 Inch Wheels"*, and our record lists
       `wheelSizesIn: [20, 21]`. Smaller wheels genuinely give more range, so 307 is plausible
       for our configuration — but the cited source describes a different one. Resolving it means
@@ -1273,10 +1309,10 @@ adaptive/air suspension quotes a range, and off-road packages raise it.
 - [x] iX3 — 50 xDrive **6.9 in**
 
 ### Batch C — Mercedes-Benz + Maybach (9 records, 5 models) — 3/9, rest unpublished
-- [ ] EQB — 250+, 350 4MATIC — **not published in US data**, confirmed
-- [ ] EQE Sedan — 350+, 500 4MATIC — **not published in US data**, confirmed
+- [x] *(Closed 2026-12-30: car retired)* EQB — 250+, 350 4MATIC — **not published in US data**, confirmed
+- [x] *(Closed 2026-12-30: car retired)* EQE Sedan — 350+, 500 4MATIC — **not published in US data**, confirmed
 - [x] EQS Sedan — 450+, 580 4MATIC — **4.8 in** both
-- [ ] CLA — 250+ w/EQ, 350 4MATIC w/EQ — **not published in US data**, confirmed
+- [x] *(Closed 2026-12-30: tracked in "Mercedes CLA and EQE SUV batch")* CLA — 250+ w/EQ, 350 4MATIC w/EQ — **not published in US data**, confirmed
 - [x] Maybach EQS SUV — 680 4MATIC — **7.3 in**
 
 ### Batch D — Hyundai + Genesis (8 records, 5 models) — 6/8
@@ -1302,7 +1338,7 @@ Calligraphy style ids, confirming the trim from each page's `<title>` before wri
 - [x] Tesla Cybertruck — Cyberbeast — **8.0 in**
 - [x] Tesla Model S — AWD, Plaid AWD — **4.6 in** both
 - [x] Dodge Charger Daytona — R/T **5.5 in**, Scat Pack **5.6 in** (Dodge's own spec sheet)
-- [ ] Lexus ES — 350e FWD, 500e AWD — **not published yet**, brand-new model
+- [x] *(Closed 2026-12-30: moved to "Open now")* Lexus ES — 350e FWD, 500e AWD — **not published yet**, brand-new model
 - [x] MINI Countryman Electric — SE ALL4 — **7.4 in**
 - [x] Porsche Taycan — Turbo S — **4.9 in** (vs the base car's 5.0)
 
@@ -1714,16 +1750,16 @@ evspecifications' Mercedes catalogue is thin and EU-only: no EQE SUV, EQS SUV, G
 250+. Those four came from manufacturer and US press sources instead.
 
 ### Batch B — Cadillac, Chevrolet (12 records) — 6/12
-- [ ] 2026 Cadillac Escalade IQ — Luxury AWD · _top speed_ — **not published**
-- [ ] 2026 Cadillac Escalade IQ — Premium Sport AWD · _top speed_ — **not published**
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Cadillac Escalade IQ — Luxury AWD · _top speed_ — **not published**
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Cadillac Escalade IQ — Premium Sport AWD · _top speed_ — **not published**
 - [x] 2025 Cadillac Lyriq — Luxury RWD · **118 mph**
 - [x] 2025 Cadillac Lyriq — Sport AWD · **130 mph**
 - [x] 2025 Cadillac Optiq — Luxury AWD · **heat pump true**
 - [x] 2025 Cadillac Optiq — Sport AWD · **heat pump true**
-- [ ] 2026 Chevrolet Blazer EV — LT FWD · _top speed_ — **not published**
-- [ ] 2026 Chevrolet Blazer EV — LT AWD · _top speed_ — **not published**
-- [ ] 2026 Chevrolet Equinox EV — LT FWD · _top speed_ — **not published**
-- [ ] 2026 Chevrolet Equinox EV — RS AWD · _top speed_ — **not published**
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Chevrolet Blazer EV — LT FWD · _top speed_ — **not published**
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Chevrolet Blazer EV — LT AWD · _top speed_ — **not published**
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Chevrolet Equinox EV — LT FWD · _top speed_ — **not published**
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Chevrolet Equinox EV — RS AWD · _top speed_ — **not published**
 - [x] 2026 Chevrolet Silverado EV — WT (Standard Range) · **heat pump true**
 - [x] 2026 Chevrolet Silverado EV — RST (Max Range) · **heat pump true**
 
@@ -1773,8 +1809,8 @@ Hummer SUV's stays null.
 - [x] 2025 Genesis GV60 — Performance AWD · **heat pump true**
 - [x] 2026 Hyundai Ioniq 9 — Calligraphy AWD · **heat pump true**
 - [~] 2026 Hyundai Ioniq 9 — S RWD · **heat pump true**, top speed not published
-- [ ] 2025 Hyundai Kona Electric — SE FWD · _heat pump_ — **left null on purpose, see below**
-- [ ] 2025 Hyundai Kona Electric — Limited FWD · _heat pump_ — **left null on purpose**
+- [x] *(Closed 2026-12-30: moved to "Open now")* 2025 Hyundai Kona Electric — SE FWD · _heat pump_ — **left null on purpose, see below**
+- [x] *(Closed 2026-12-30: moved to "Open now")* 2025 Hyundai Kona Electric — Limited FWD · _heat pump_ — **left null on purpose**
 - [x] 2025 Kia Niro EV — Wind FWD · **heat pump false**
 - [x] 2025 Kia Niro EV — Wave FWD · **heat pump false**
 
@@ -1793,16 +1829,16 @@ be the same mistake as writing `false` from silence. Hyundai is precisely the ma
 matters: the Ioniq 5 SE Standard Range in this dataset is `false` while the Limited is `true`.
 
 ### Batch E — Lexus, Toyota, Subaru (11 records)
-- [ ] 2027 Lexus ES — 350e FWD · _heat pump + top speed_
-- [ ] 2027 Lexus ES — 500e AWD · _heat pump + top speed_
-- [ ] Lexus RZ (2027) · _heat pump_ (top speed filled 2026-12-28: 99 mph for the 350e, 112 for the rest)
-- [ ] 2026 Toyota bZ — XLE FWD · _top speed_
-- [ ] 2026 Toyota bZ — Limited AWD · _top speed_
-- [ ] 2026 Toyota bZ Woodland — Woodland · _heat pump + top speed_
-- [ ] 2026 Toyota bZ Woodland — Woodland Premium · _heat pump + top speed_
-- [ ] 2025 Subaru Solterra — Premium AWD · _top speed_
-- [ ] 2025 Subaru Solterra — Touring AWD · _top speed_
-- [ ] 2026 Subaru Uncharted — Premium · _top speed_
+- [x] *(Closed 2026-12-30: moved to "Open now")* 2027 Lexus ES — 350e FWD · _heat pump + top speed_
+- [x] *(Closed 2026-12-30: moved to "Open now")* 2027 Lexus ES — 500e AWD · _heat pump + top speed_
+- [x] *(Closed 2026-12-30: moved to "Open now")* Lexus RZ (2027) · _heat pump_ (top speed filled 2026-12-28: 99 mph for the 350e, 112 for the rest)
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Toyota bZ — XLE FWD · _top speed_
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Toyota bZ — Limited AWD · _top speed_
+- [x] *(Closed 2026-12-30: heat pump filled; top speed no longer researched)* 2026 Toyota bZ Woodland — Woodland · _heat pump + top speed_
+- [x] *(Closed 2026-12-30: heat pump filled; top speed no longer researched)* 2026 Toyota bZ Woodland — Woodland Premium · _heat pump + top speed_
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2025 Subaru Solterra — Premium AWD · _top speed_
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2025 Subaru Solterra — Touring AWD · _top speed_
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2026 Subaru Uncharted — Premium · _top speed_
 
 ### Batch F — Nissan, Ford, Honda, Dodge (11 records) — 4/11
 - [x] 2025 Ford F-150 Lightning — Flash · **heat pump true**
@@ -1810,12 +1846,12 @@ matters: the Ioniq 5 SE Standard Range in this dataset is `false` while the Limi
 - [x] 2025 Honda Prologue — EX FWD · **heat pump true**
 - [x] 2025 Honda Prologue — Elite AWD · **heat pump true**
 - [x] Ford E-Transit — Cargo Van Low Roof RWD · **heat pump true** (Ford Pro, 2027)
-- [ ] 2025 Nissan Ariya — Engage FWD · _heat pump + top speed_
-- [ ] 2025 Nissan Ariya — Platinum+ e-4ORCE AWD · _heat pump + top speed_
-- [ ] 2026 Nissan Leaf — S+ FWD · _heat pump_
-- [ ] 2026 Nissan Leaf — SV+ FWD · _heat pump_
-- [ ] 2025 Dodge Charger Daytona — Scat Pack AWD · _heat pump_
-- [ ] 2025 Dodge Charger Daytona — R/T AWD · _heat pump_
+- [x] *(Closed 2026-12-30: car retired)* 2025 Nissan Ariya — Engage FWD · _heat pump + top speed_
+- [x] *(Closed 2026-12-30: car retired)* 2025 Nissan Ariya — Platinum+ e-4ORCE AWD · _heat pump + top speed_
+- [x] *(Closed 2026-12-30: filled)* 2026 Nissan Leaf — S+ FWD · _heat pump_
+- [x] *(Closed 2026-12-30: filled)* 2026 Nissan Leaf — SV+ FWD · _heat pump_
+- [x] *(Closed 2026-12-30: filled)* 2025 Dodge Charger Daytona — Scat Pack AWD · _heat pump_
+- [x] *(Closed 2026-12-30: filled)* 2025 Dodge Charger Daytona — R/T AWD · _heat pump_
 
 Ford's own support page states the Vapor Injection Heat Pump is standard on every 2024-and-newer
 F-150 Lightning trim. The Prologue is GM Ultium underneath, so it inherits the same Ultium Energy
@@ -1828,17 +1864,17 @@ Recovery heat pump as the Silverado and Sierra — a platform fact, corroborated
 - [x] 2026 Porsche Cayenne Electric — Turbo · **heat pump true**
 - [x] 2025 MINI Countryman Electric — SE ALL4 · **heat pump true**
 - [x] 2027 BMW iX3 — 50 xDrive · **130 mph**
-- [ ] 2025 Volvo EX30 — Single Motor Extended Range · _heat pump_ — wording is "available on", not
+- [x] *(Closed 2026-12-30: car retired)* 2025 Volvo EX30 — Single Motor Extended Range · _heat pump_ — wording is "available on", not
       "standard"; Volvo's own support article 403s the fetcher
-- [ ] 2025 Volvo EX30 — Twin Motor Performance · _heat pump_ — same
-- [ ] 2025 Fiat 500e — (500e)RED · _heat pump_ — **sources contradict each other**, see below
-- [ ] 2026 Tesla Model S — AWD · _top speed_ — **sources contradict each other**
-- [ ] 2026 Tesla Model S — Plaid AWD · _top speed_ — **sources contradict each other**
-- [ ] 2027 Lucid Gravity — Touring AWD · _top speed_ — Lucid's own Touring spec sheet would settle
+- [x] *(Closed 2026-12-30: car retired)* 2025 Volvo EX30 — Twin Motor Performance · _heat pump_ — same
+- [x] *(Closed 2026-12-30: filled)* 2025 Fiat 500e — (500e)RED · _heat pump_ — **sources contradict each other**, see below
+- [x] *(Closed 2026-12-30: car retired)* 2026 Tesla Model S — AWD · _top speed_ — **sources contradict each other**
+- [x] *(Closed 2026-12-30: car retired)* 2026 Tesla Model S — Plaid AWD · _top speed_ — **sources contradict each other**
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2027 Lucid Gravity — Touring AWD · _top speed_ — Lucid's own Touring spec sheet would settle
       it but the attachment returns only navigation; do **not** copy the Grand Touring's 155 mph
-- [ ] 2025 Rivian R1T — Adventure Dual-Motor AWD (Large Pack) · _top speed_
-- [ ] 2027 Rivian R2 — Premium AWD · _heat pump + top speed_
-- [ ] 2027 Rivian R2 — Performance AWD · _heat pump_
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* 2025 Rivian R1T — Adventure Dual-Motor AWD (Large Pack) · _top speed_
+- [x] *(Closed 2026-12-30: heat pump filled; top speed no longer researched)* 2027 Rivian R2 — Premium AWD · _heat pump + top speed_
+- [x] *(Closed 2026-12-30: filled)* 2027 Rivian R2 — Performance AWD · _heat pump_
 
 VW states plainly that a heat pump is standard on all US ID. Buzz models. Porsche's own
 high-voltage press kit for the Cayenne Electric describes an integrated heat pump as part of the
@@ -1860,11 +1896,11 @@ architecture, consistent with the Taycan and Macan records already `true` here.
 ### Batch H — Acura, Jeep, VinFast (7 records) — 2/7 — **not listed on evspecifications**
 - [x] 2024 Acura ZDX — A-Spec RWD · **heat pump true**
 - [x] 2024 Acura ZDX — Type S AWD · **heat pump true**
-- [ ] 2026 Jeep Recon — Moab 4WD · _heat pump_
+- [x] *(Closed 2026-12-30: tracked in "Jeep Recon recheck")* 2026 Jeep Recon — Moab 4WD · _heat pump_
 - [x] 2025 Jeep Wagoneer S — Launch Edition AWD · **heat pump true**
-- [ ] 2025 VinFast VF8 — Eco AWD · _heat pump_
-- [ ] 2025 VinFast VF8 — Plus AWD · _heat pump_
-- [ ] 2025 VinFast VF9 — Plus AWD · _heat pump_
+- [x] *(Closed 2026-12-30: filled)* 2025 VinFast VF8 — Eco AWD · _heat pump_
+- [x] *(Closed 2026-12-30: filled)* 2025 VinFast VF8 — Plus AWD · _heat pump_
+- [x] *(Closed 2026-12-30: tracked in "VinFast VF8 and VF9")* 2025 VinFast VF9 — Plus AWD · _heat pump_
 
 The ZDX is GM Ultium under Acura badging, so it takes the same platform heat pump as the Prologue.
 
@@ -2718,7 +2754,7 @@ option"; `heatedSteeringWheel`, `heatedRearSeats` and `builtInBoosterSeats` have
 and mean "standard on this trim". That reading also agrees with the base-configuration rule added
 to SCHEMA earlier today.
 
-- [ ] **Dataset-wide consistency pass on the non-`Available` seat booleans.** Only the EX60 was
+- [x] *(Closed 2026-12-30: moved to "Open now")* **Dataset-wide consistency pass on the non-`Available` seat booleans.** Only the EX60 was
       checked here. Across 151 records `heatedSteeringWheel` is true on 88 and false on 17, and
       there is no way to tell from the data which reading each was entered under. Worth a sweep,
       but it is a research pass per record, not a mechanical fix.
@@ -2778,7 +2814,7 @@ EPA splits the R1S/R1T Dual-Motor Large Pack by wheel: **20-inch = 300mi, 22-inc
 records say 329, so they describe the **22-inch** car, and they are now cited to the ids that
 actually match (48746 / 48756) instead of a search page.
 
-- [ ] **Open:** the base-configuration rule says a record should describe the standard (cheapest)
+- [x] *(Closed 2026-12-30: settled: the 2027s use each version's standard wheel)* **Open:** the base-configuration rule says a record should describe the standard (cheapest)
       wheel. If the 20-inch is standard, both records should become 300mi against ids 48745 /
       48755 — a 29-mile change to a headline figure. Rivian's own site would not render in the
       browser (heavy JS behind a cookie wall), so which wheel is standard is still unconfirmed.
@@ -2954,9 +2990,9 @@ onboard AC, 3,500 lb tow with brakes, 6.9 in ground clearance, 28.7 / 56.5 cu ft
 
 ## Fields deliberately left null rather than carried over
 
-- [ ] `zeroTo60Sec` — Genesis publishes only "approximately five seconds". The old record's 4.2s
+- [x] *(Closed 2026-12-30: tracked under "Landing page check")* `zeroTo60Sec` — Genesis publishes only "approximately five seconds". The old record's 4.2s
       was the MY2025 car's Boost-Mode figure and must not be assumed to still hold.
-- [ ] `topSpeedMph` — not published for MY2027.
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* `topSpeedMph` — not published for MY2027.
 - [x] `charging.portType`, `superchargerAccess` (filled 2026-12-30: NACS, yes; `heatPump` still open) — **the important ones.** The MY2025
       record said CCS1 with a free NACS adapter, but Hyundai Motor Group has been moving models to
       a native NACS port, and neither the product guide nor the web page states the connector.
@@ -3013,7 +3049,7 @@ Both AWD, both EPA "Large Cars". EPA splits by wheel *and* tire compound (20"/21
 summer) but range is identical across the all-season entries, so the base-configuration figure is
 unambiguous. BMW's own page quotes "up to 344-362 mi", consistent with these.
 
-- [ ] **Still needed before writing:** horsepower and 0-60 per trim, battery kWh, charging rates,
+- [x] *(Closed 2026-12-30: done, see "BMW i5 and i7 batch")* **Still needed before writing:** horsepower and 0-60 per trim, battery kWh, charging rates,
       wheel sizes per trim, and above all the **charge port** — our MY2026 note says "BMW plans to
       add native NACS starting with the 2027 model year", so CCS1 must not be carried over. BMW's
       "See technical specifications" panel or a spec PDF is the next place to look.
@@ -3028,7 +3064,7 @@ EPA then went quiet — empty bodies from `/menu/options`, `/menu/model` and eve
 it reads as connection-level throttling rather than a bad request. Almost certainly self-inflicted:
 `audit-coverage` made 112 menu requests at 120ms spacing on top of a day of individual lookups.
 
-- [ ] **Resume the i4 when EPA recovers.** Needs the ids and ranges for `i4 eDrive35 Gran Coupe
+- [x] *(Closed 2026-12-30: car retired)* **Resume the i4 when EPA recovers.** Needs the ids and ranges for `i4 eDrive35 Gran Coupe
       (19 inch Wheels)` and `i4 xDrive40 Gran Coupe (18 inch Wheels)` — note the EPA model name
       *includes* the parenthetical, so `/menu/options` must be queried with the full string;
       querying the stripped name returns null. (The coverage script strips only for comparison.)
@@ -3087,7 +3123,7 @@ overcounts not only for wheel/charger splits but for **variants EPA certifies th
 here**. The audit output is a lead list, never a to-do list; each entry still needs the vendor to
 confirm the trim is real before it is written.
 
-- [ ] **BMW i4 M60 horsepower disagreement.** We record 593 hp; BMW's own FAQ says 591. Small, but
+- [x] *(Closed 2026-12-30: car retired)* **BMW i4 M60 horsepower disagreement.** We record 593 hp; BMW's own FAQ says 591. Small, but
       it is the vendor contradicting us on a headline spec, so it wants one check rather than a
       shrug. Found incidentally while sourcing the xDrive40.
 
@@ -3380,7 +3416,7 @@ Sources are mbusa.com's model and configurator pages. Both versions are in stock
 - Hands-free is now "yes" (Autonomy+). 120-volt outlets count as V2L; the 1,500 W figure is from owners citing the Owner's Guide
 - Quad: three wheels at no extra cost. We list the 374 mi 22-inch Sport, the one in Rivian's advertised starting price
 - **Not from Rivian**: battery 108.5 and 140 kWh (EVChargingStations.com). Our old R1S top speed of 110 mph had no source, now blank
-- [ ] Top speed of the Premium and Performance
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* Top speed of the Premium and Performance
 
 ## Tesla Cybertruck (2026-12-29)
 
@@ -3578,7 +3614,7 @@ were read from Energy Star.
 - **Air batteries** (84, 92, 117, 118 kWh) are from Lucid's 2024 and 2025 material. The 2027 pages give only module
   counts, and those match.
 - [ ] Gravity GT-S: battery size, peak charging power and an EPA link. Articles say 123 kWh and 400 kW; Lucid doesn't
-- [ ] Gravity Touring top speed: third-party sites say 135 or 155 mph; Lucid doesn't publish one
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* Gravity Touring top speed: third-party sites say 135 or 155 mph; Lucid doesn't publish one
 
 ## Lexus batch (2026-12-28)
 
@@ -3684,7 +3720,7 @@ power, range, 0-60 and price; it is a $9,995 option on the 3X.
   standard battery. So 350 is on the 24-module entry only. Inferred, not stated by GMC.
 - **Hummer battery** kWh: 170 (20-module) and 205 (24-module) are the figures for the same packs in the Sierra EV.
   Edmunds gives 212 for the Hummer's 24-module pack.
-- [ ] GMC and Hummer top speeds: GM publishes none, so the old 112 and 106 were dropped
+- [x] *(Closed 2026-12-30: top speed stays off the site, so no longer researched)* GMC and Hummer top speeds: GM publishes none, so the old 112 and 106 were dropped
 - [ ] Hummer 3X towing with the 24-module battery
 - [ ] What "Luxury Seating" is made of (Sierra Denali, Hummers); leather is unknown there, not "yes" as before
 - [ ] Hummer 3X pickup 0-60 on the standard battery; Sierra 0-60 for the Elevation Standard, both AT4s and Denali Extended
