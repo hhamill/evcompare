@@ -131,7 +131,6 @@ export const FIELDS = [
 
   // ---- Doors & Seating ----
   { key: "doors", label: "Number of Doors", group: "Doors & Seating", type: "enum", get: c => c.doors },
-  { key: "rearDoorStyle", label: "Rear Door Style", group: "Doors & Seating", type: "enum", get: c => c.rearDoorStyle },
   { key: "slidingDoors", label: "Sliding Doors", group: "Doors & Seating", type: "boolean", get: c => c.slidingDoors },
   { key: "isThreeRow", label: "Three-Row Seating", group: "Doors & Seating", type: "boolean", get: c => c.isThreeRow },
   { key: "maxPassengers", label: "Max Passengers", group: "Doors & Seating", type: "range", step: 1, get: c => c.maxPassengers,

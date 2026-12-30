@@ -3996,3 +3996,8 @@ EQS SUV and GLB. All 55 three-row trims were changed; two-row cars are untouched
 - **VF9**: 32.7 was listed as the maximum. That is far too small for a car this size with both rear rows folded.
 - **R1S and R1T frunk**: 9.9 cu ft on all eight trims, not 11.1. Rivian's six 2027 pages (Premium, Performance and Quad of each) all say 9.9, in
   the storage carousel rather than the spec table. 11.1 is the first-generation figure, which reviews still repeat.
+
+# Rear door style removed (2026-12-30)
+
+`rearDoorStyle` is gone from the data and the site. It repeated `slidingDoors` and was less accurate: its "Sliding" matched only the ID. Buzz
+and missed the E-Transit, whose side door slides but whose back doors are hinged. No car used the third value, "Suicide/Coach".

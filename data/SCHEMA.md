@@ -42,8 +42,7 @@ Each entry in `models` is one **trim** of one model (a single model year, e.g. "
   "onSaleDate": null,                // ISO date/month ("2026-09-25" or "2026-09"), or just the year ("2027") when that is all a maker has said ("early 2027"), if a manufacturer has published one, else null. For not-yet-shipping models this is what tells a shopper "preorder now, delivery later" vs. "buy today."
   "msrp": 47990,                     // USD, base price for this trim, number or null
   "doors": 5,
-  "rearDoorStyle": "Hinged",         // "Hinged" | "Sliding" | "Suicide/Coach"
-  "slidingDoors": false,
+  "slidingDoors": false,             // true if any side door slides, e.g. VW ID. Buzz, Ford E-Transit
   "isThreeRow": false,
   "seatingRows": 2,
   "maxPassengers": 5,
