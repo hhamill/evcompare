@@ -104,8 +104,9 @@ Each entry in `models` is one **trim** of one model (a single model year, e.g. "
     "heatedRearSeats": true
   },
   "cargo": {
-    "rearCubicFeet": 34.4,
-    "maxCubicFeet": 72.1,             // rear seats folded
+    "thirdRowCubicFeet": 13.1,        // three-row cars only, all seats up. Leave the key out on other cars. See "Cargo by row" below
+    "rearCubicFeet": 34.4,            // behind the SECOND row, third row (if any) folded
+    "maxCubicFeet": 72.1,             // all rear seats folded
     "frunkCubicFeet": 4.1
   },
   "towCapacityLbs": 3500,             // 0 = rated to tow nothing (a real rating); null = unknown. Never "N/A" — see the three-state rules below
@@ -216,6 +217,18 @@ Two consequences worth knowing:
 - **`range.wheelSizeIn` records which wheel the figure is for**, and is worth setting on any
   record whose `wheelSizesIn` has more than one entry. It is optional and largely unpopulated:
   set it when you can source which wheel is standard, rather than assuming the smallest is.
+
+**Cargo by row.** Makers often publish one "rear cargo" number, and on a three-row car it is usually
+the small one behind the third row. Put each figure in the field for its seat position:
+`thirdRowCubicFeet` with every seat up, `rearCubicFeet` behind the second row, `maxCubicFeet` with all
+rear seats folded. That keeps a three-row car with its third row folded comparable with a five-seater.
+
+- If the third row is an option, `rearCubicFeet` and `maxCubicFeet` stay with the standard five-seat
+  version, and `thirdRowCubicFeet` is for the car with the option. Say so in `notes`.
+- Leave out a "total" that adds the front trunk. Cadillac's 137.4 cu ft for the Escalade IQL is one.
+- A lone "seats down" figure may mean the third row only (VinFast VF9). Check that it is big enough
+  before calling it the maximum.
+- Don't mix in European liters: they are measured differently and come out much smaller.
 
 - **Numeric ("range"-type) fields have three distinct non-value states — pick the right one, don't default everything to `null`:**
   - `null` — **unknown**: the field applies to this vehicle, we just couldn't confirm a real number from a reliable source. Never guess a number instead — leave it `null`. (e.g. a top speed no manufacturer publishes — see the notes convention just below.)

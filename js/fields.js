@@ -66,6 +66,9 @@ function fmtNum(value, formatter) {
 // tow capacity, passenger count) — those stay neutral rather than implying a value
 // judgment that doesn't hold for every shopper.
 
+// `appliesTo(car)` marks a field that only some cars can have. Its row is left off the detail
+// view of any other car, and off a comparison where no car has it (see fieldApplies).
+
 export const FIELDS = [
   // ---- Overview ----
   { key: "make", label: "Make", group: "Overview", type: "enum", get: c => c.make },
@@ -153,13 +156,24 @@ export const FIELDS = [
   { key: "adaptiveCruiseControl", label: "Adaptive Cruise Control", group: "Tech & Safety", type: "boolean", get: c => c.driverAssist?.adaptiveCruiseControl },
 
   // ---- Cargo ----
-  { key: "rearCubicFeet", label: "Rear Cargo Volume", group: "Cargo", type: "range", step: 0.1, get: c => c.cargo?.rearCubicFeet,
+  // One figure per seat position, so a three-row car with its third row folded lines up with a
+  // five-seater. The third-row figure is stored only on three-row cars; see data/SCHEMA.md.
+  { key: "thirdRowCubicFeet", label: "Cargo (3rd row up)", group: "Cargo", type: "range", step: 0.1,
+    appliesTo: c => c.isThreeRow === true,
+    get: c => (c.isThreeRow === true ? c.cargo?.thirdRowCubicFeet : "N/A"),
     format: v => fmtNum(v, n => `${roundTo(n, 1)}\u00A0cf`) },
-  { key: "maxCubicFeet", label: "Max Cargo (seats folded)", group: "Cargo", type: "range", step: 0.1, get: c => c.cargo?.maxCubicFeet,
+  { key: "rearCubicFeet", label: "Cargo (2nd row up)", group: "Cargo", type: "range", step: 0.1, get: c => c.cargo?.rearCubicFeet,
+    format: v => fmtNum(v, n => `${roundTo(n, 1)}\u00A0cf`) },
+  { key: "maxCubicFeet", label: "Cargo (all seats folded)", group: "Cargo", type: "range", step: 0.1, get: c => c.cargo?.maxCubicFeet,
     format: v => fmtNum(v, n => `${roundTo(n, 1)}\u00A0cf`) },
   { key: "frunkCubicFeet", label: "Frunk Volume", group: "Cargo", type: "range", step: 0.1, get: c => c.cargo?.frunkCubicFeet,
     format: v => fmtNum(v, n => `${roundTo(n, 1)}\u00A0cf`) },
 ];
+
+// Whether a field's row is worth showing for these cars: at least one of them can have it.
+export function fieldApplies(field, cars) {
+  return !field.appliesTo || cars.some(field.appliesTo);
+}
 
 export const GROUP_ORDER = [
   "Overview",

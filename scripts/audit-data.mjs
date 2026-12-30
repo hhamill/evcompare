@@ -164,9 +164,14 @@ for (const m of M) {
     flag("unit-tell", `${name(m)}: top speed ${t}mph is not a whole number`, `unit-tell-frac/${m.id}/${t}`);
 }
 
-// 9. Structural impossibility: seats-folded cargo smaller than seats-up cargo.
+// 9. Structural impossibility: cargo that shrinks as seats fold. Also the third-row figure's key,
+// which belongs on every three-row car (null when unknown) and on no other.
 for (const m of M) {
-  const r = n(m.cargo?.rearCubicFeet), x = n(m.cargo?.maxCubicFeet);
+  const t = n(m.cargo?.thirdRowCubicFeet), r = n(m.cargo?.rearCubicFeet), x = n(m.cargo?.maxCubicFeet);
+  if (t !== null && r !== null && t >= r)
+    flag("impossible", `${name(m)}: cargo behind the third row ${t} isn't less than behind the second ${r}`, `cargo-third/${m.id}/${t}-${r}`);
+  if (m.isThreeRow !== (m.cargo?.thirdRowCubicFeet !== undefined))
+    flag("impossible", `${name(m)}: cargo.thirdRowCubicFeet must be set (or null) on three-row cars and left out of others`, `cargo-third-key/${m.id}`);
   if (r !== null && x !== null && r > x)
     flag("impossible", `${name(m)}: rear cargo ${r} exceeds max ${x}`, `cargo-order/${m.id}/${r}-${x}`);
 }

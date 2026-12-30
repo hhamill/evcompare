@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:c4c83daa841c3de40c853b7021321012529d601fd8a52564a732b6ce6e7d08e7",
+  "hash": "sha256:aa87bbac7573033953da3d8384ab248fbc7920d78f4c2eb7d10c7cfda432e1e9",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -1896,7 +1896,7 @@
       "id": "cadillac-escalade-iq-2027-luxury-sport-awd",
       "url": "https://evcompare.org/2027/escalade-iq/luxury-sport-awd/",
       "catalogId": 18,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Escalade IQ",
       "trim": "Luxury / Sport AWD",
@@ -1963,7 +1963,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 23.6,
+        "thirdRowCubicFeet": 23.6,
+        "rearCubicFeet": 69.1,
         "maxCubicFeet": 119.1,
         "frunkCubicFeet": 12.2
       },
@@ -1979,7 +1980,7 @@
       "id": "cadillac-escalade-iq-2027-premium-luxury-sport-awd",
       "url": "https://evcompare.org/2027/escalade-iq/premium-luxury-sport-awd/",
       "catalogId": 19,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Escalade IQ",
       "trim": "Premium Luxury / Sport AWD",
@@ -2045,7 +2046,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 23.6,
+        "thirdRowCubicFeet": 23.6,
+        "rearCubicFeet": 69.1,
         "maxCubicFeet": 119.1,
         "frunkCubicFeet": 12.2
       },
@@ -2061,7 +2063,7 @@
       "id": "cadillac-escalade-iq-2027-signature-sport-awd",
       "url": "https://evcompare.org/2027/escalade-iq/signature-sport-awd/",
       "catalogId": 213,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Escalade IQ",
       "trim": "Signature Sport AWD",
@@ -2127,7 +2129,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 23.6,
+        "thirdRowCubicFeet": 23.6,
+        "rearCubicFeet": 69.1,
         "maxCubicFeet": 119.1,
         "frunkCubicFeet": 12.2
       },
@@ -2143,7 +2146,7 @@
       "id": "cadillac-escalade-iql-2027-luxury-sport-awd",
       "url": "https://evcompare.org/2027/escalade-iql/luxury-sport-awd/",
       "catalogId": 214,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Escalade IQL",
       "trim": "Luxury / Sport AWD",
@@ -2210,7 +2213,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 24.2,
+        "thirdRowCubicFeet": 24.2,
+        "rearCubicFeet": 75.4,
         "maxCubicFeet": 125.2,
         "frunkCubicFeet": 12.2
       },
@@ -2226,7 +2230,7 @@
       "id": "cadillac-escalade-iql-2027-premium-luxury-sport-awd",
       "url": "https://evcompare.org/2027/escalade-iql/premium-luxury-sport-awd/",
       "catalogId": 215,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Escalade IQL",
       "trim": "Premium Luxury / Sport AWD",
@@ -2292,7 +2296,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 24.2,
+        "thirdRowCubicFeet": 24.2,
+        "rearCubicFeet": 75.4,
         "maxCubicFeet": 125.2,
         "frunkCubicFeet": 12.2
       },
@@ -2308,7 +2313,7 @@
       "id": "cadillac-escalade-iql-2027-signature-sport-awd",
       "url": "https://evcompare.org/2027/escalade-iql/signature-sport-awd/",
       "catalogId": 216,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Escalade IQL",
       "trim": "Signature Sport AWD",
@@ -2374,7 +2379,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 24.2,
+        "thirdRowCubicFeet": 24.2,
+        "rearCubicFeet": 75.4,
         "maxCubicFeet": 125.2,
         "frunkCubicFeet": 12.2
       },
@@ -3464,7 +3470,7 @@
       "id": "cadillac-vistiq-2027-luxury-sport-awd",
       "url": "https://evcompare.org/2027/vistiq/luxury-sport-awd/",
       "catalogId": 24,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Vistiq",
       "trim": "Luxury / Sport AWD",
@@ -3529,7 +3535,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 15.2,
+        "thirdRowCubicFeet": 15.2,
+        "rearCubicFeet": 43,
         "maxCubicFeet": 80.2,
         "frunkCubicFeet": 0
       },
@@ -3546,7 +3553,7 @@
       "id": "cadillac-vistiq-2027-premium-luxury-awd",
       "url": "https://evcompare.org/2027/vistiq/premium-luxury-awd/",
       "catalogId": 217,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Vistiq",
       "trim": "Premium Luxury AWD",
@@ -3612,7 +3619,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 15.2,
+        "thirdRowCubicFeet": 15.2,
+        "rearCubicFeet": 43,
         "maxCubicFeet": 80.2,
         "frunkCubicFeet": 0
       },
@@ -3629,7 +3637,7 @@
       "id": "cadillac-vistiq-2027-platinum-awd",
       "url": "https://evcompare.org/2027/vistiq/platinum-awd/",
       "catalogId": 25,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Cadillac",
       "model": "Vistiq",
       "trim": "Platinum AWD",
@@ -3695,7 +3703,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 15.2,
+        "thirdRowCubicFeet": 15.2,
+        "rearCubicFeet": 43,
         "maxCubicFeet": 80.2,
         "frunkCubicFeet": 0
       },
@@ -7834,7 +7843,7 @@
       "id": "hyundai-ioniq-9-2026-s-rwd",
       "url": "https://evcompare.org/2026/ioniq-9/s-rwd/",
       "catalogId": 55,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "S RWD",
@@ -7899,7 +7908,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 21.9,
+        "thirdRowCubicFeet": 21.9,
+        "rearCubicFeet": 46.7,
         "maxCubicFeet": 86.9,
         "frunkCubicFeet": 3.1
       },
@@ -7916,7 +7926,7 @@
       "id": "hyundai-ioniq-9-2026-se-awd",
       "url": "https://evcompare.org/2026/ioniq-9/se-awd/",
       "catalogId": 176,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "SE AWD",
@@ -7981,7 +7991,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 21.9,
+        "thirdRowCubicFeet": 21.9,
+        "rearCubicFeet": 46.7,
         "maxCubicFeet": 86.9,
         "frunkCubicFeet": 1.84
       },
@@ -7998,7 +8009,7 @@
       "id": "hyundai-ioniq-9-2026-sel-awd",
       "url": "https://evcompare.org/2026/ioniq-9/sel-awd/",
       "catalogId": 177,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "SEL AWD",
@@ -8063,7 +8074,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 21.9,
+        "thirdRowCubicFeet": 21.9,
+        "rearCubicFeet": 46.7,
         "maxCubicFeet": 86.9,
         "frunkCubicFeet": 1.84
       },
@@ -8080,7 +8092,7 @@
       "id": "hyundai-ioniq-9-2026-limited-awd",
       "url": "https://evcompare.org/2026/ioniq-9/limited-awd/",
       "catalogId": 178,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "Limited AWD",
@@ -8145,7 +8157,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 21.9,
+        "thirdRowCubicFeet": 21.9,
+        "rearCubicFeet": 46.7,
         "maxCubicFeet": 86.9,
         "frunkCubicFeet": 1.84
       },
@@ -8162,7 +8175,7 @@
       "id": "hyundai-ioniq-9-2026-calligraphy-awd",
       "url": "https://evcompare.org/2026/ioniq-9/calligraphy-awd/",
       "catalogId": 56,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "Calligraphy AWD",
@@ -8227,7 +8240,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 21.9,
+        "thirdRowCubicFeet": 21.9,
+        "rearCubicFeet": 46.7,
         "maxCubicFeet": 86.9,
         "frunkCubicFeet": 1.84
       },
@@ -8244,7 +8258,7 @@
       "id": "hyundai-ioniq-9-2026-calligraphy-design-awd",
       "url": "https://evcompare.org/2026/ioniq-9/calligraphy-design-awd/",
       "catalogId": 179,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Hyundai",
       "model": "Ioniq 9",
       "trim": "Calligraphy Design AWD",
@@ -8309,7 +8323,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 21.9,
+        "thirdRowCubicFeet": 21.9,
+        "rearCubicFeet": 46.7,
         "maxCubicFeet": 86.9,
         "frunkCubicFeet": 1.84
       },
@@ -10057,7 +10072,7 @@
       "id": "kia-ev9-2027-light-rwd",
       "url": "https://evcompare.org/2027/ev9/light-rwd/",
       "catalogId": 63,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Kia",
       "model": "EV9",
       "trim": "Light RWD",
@@ -10122,7 +10137,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 20.2,
+        "thirdRowCubicFeet": 20.2,
+        "rearCubicFeet": 43.5,
         "maxCubicFeet": 81.7,
         "frunkCubicFeet": 3.2
       },
@@ -10132,13 +10148,13 @@
         "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
         "review": "https://www.edmunds.com/kia/ev9/"
       },
-      "notes": "MSRP excludes the $1,645 destination fee. The entry EV9, and the only one with the smaller 76.1 kWh battery. Seats seven, with a second-row bench. A heat pump and heated steering wheel start with the Wind AWD, and heated second-row seats with the Land AWD. The 2,000 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+      "notes": "MSRP excludes the $1,645 destination fee. The entry EV9, and the only one with the smaller 76.1 kWh battery. Seats seven, with a second-row bench. A heat pump and heated steering wheel start with the Wind AWD, and heated second-row seats with the Land AWD. The 2,000 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered."
     },
     {
       "id": "kia-ev9-2027-light-long-range-rwd",
       "url": "https://evcompare.org/2027/ev9/light-long-range-rwd/",
       "catalogId": 167,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Kia",
       "model": "EV9",
       "trim": "Light Long Range RWD",
@@ -10203,7 +10219,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 20.2,
+        "thirdRowCubicFeet": 20.2,
+        "rearCubicFeet": 43.5,
         "maxCubicFeet": 81.7,
         "frunkCubicFeet": 3.2
       },
@@ -10213,13 +10230,13 @@
         "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
         "review": "https://www.edmunds.com/kia/ev9/"
       },
-      "notes": "MSRP excludes the $1,645 destination fee. The longest-range EV9, with the 99.8 kWh battery and rear-wheel drive. Seats seven, with a second-row bench; captain's chairs, for six, are a no-cost option. A heat pump and heated steering wheel start with the Wind AWD, and heated second-row seats with the Land AWD. The 2,000 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+      "notes": "MSRP excludes the $1,645 destination fee. The longest-range EV9, with the 99.8 kWh battery and rear-wheel drive. Seats seven, with a second-row bench; captain's chairs, for six, are a no-cost option. A heat pump and heated steering wheel start with the Wind AWD, and heated second-row seats with the Land AWD. The 2,000 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered."
     },
     {
       "id": "kia-ev9-2027-wind-awd",
       "url": "https://evcompare.org/2027/ev9/wind-awd/",
       "catalogId": 64,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Kia",
       "model": "EV9",
       "trim": "Wind AWD",
@@ -10284,7 +10301,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 20.2,
+        "thirdRowCubicFeet": 20.2,
+        "rearCubicFeet": 43.5,
         "maxCubicFeet": 81.7,
         "frunkCubicFeet": 1.8
       },
@@ -10294,13 +10312,13 @@
         "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
         "review": "https://www.edmunds.com/kia/ev9/"
       },
-      "notes": "MSRP excludes the $1,645 destination fee. The entry all-wheel-drive EV9. Seats seven, with a second-row bench. A paid Boost upgrade cuts 0-60 to 5.0 seconds. Heated second-row seats start with the Land AWD. The 3,500 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+      "notes": "MSRP excludes the $1,645 destination fee. The entry all-wheel-drive EV9. Seats seven, with a second-row bench. A paid Boost upgrade cuts 0-60 to 5.0 seconds. Heated second-row seats start with the Land AWD. The 3,500 lb tow rating needs trailer brakes and the optional hitch. Seats are SynTex synthetic leather; no genuine leather is offered."
     },
     {
       "id": "kia-ev9-2027-land-awd",
       "url": "https://evcompare.org/2027/ev9/land-awd/",
       "catalogId": 168,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Kia",
       "model": "EV9",
       "trim": "Land AWD",
@@ -10365,7 +10383,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 20.2,
+        "thirdRowCubicFeet": 20.2,
+        "rearCubicFeet": 43.5,
         "maxCubicFeet": 81.7,
         "frunkCubicFeet": 1.8
       },
@@ -10375,13 +10394,13 @@
         "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
         "review": "https://www.edmunds.com/kia/ev9/"
       },
-      "notes": "MSRP excludes the $1,645 destination fee. Seats six as standard, with second-row captain's chairs; a seven-seat bench is a no-cost option. Boost is included. The 5,000 lb tow rating needs trailer brakes and a weight-distributing hitch; without that hitch it is 3,500 lb. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+      "notes": "MSRP excludes the $1,645 destination fee. Seats six as standard, with second-row captain's chairs; a seven-seat bench is a no-cost option. Boost is included. The 5,000 lb tow rating needs trailer brakes and a weight-distributing hitch; without that hitch it is 3,500 lb. Seats are SynTex synthetic leather; no genuine leather is offered."
     },
     {
       "id": "kia-ev9-2027-gt-line-awd",
       "url": "https://evcompare.org/2027/ev9/gt-line-awd/",
       "catalogId": 169,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Kia",
       "model": "EV9",
       "trim": "GT-Line AWD",
@@ -10446,7 +10465,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 20.2,
+        "thirdRowCubicFeet": 20.2,
+        "rearCubicFeet": 43.5,
         "maxCubicFeet": 81.7,
         "frunkCubicFeet": 1.8
       },
@@ -10456,7 +10476,7 @@
         "manufacturerSpec": "https://www.kia.com/us/en/ev9/specs-compare",
         "review": "https://www.edmunds.com/kia/ev9/"
       },
-      "notes": "MSRP excludes the $1,645 destination fee. Seats six, with second-row captain's chairs; reclining lounge seats are a $2,000 option. The 5,000 lb tow rating needs trailer brakes and a weight-distributing hitch; without that hitch it is 3,500 lb. Seats are SynTex synthetic leather; no genuine leather is offered. Rear cargo is measured behind the third row; there are 43.5 cu ft behind the second."
+      "notes": "MSRP excludes the $1,645 destination fee. Seats six, with second-row captain's chairs; reclining lounge seats are a $2,000 option. The 5,000 lb tow rating needs trailer brakes and a weight-distributing hitch; without that hitch it is 3,500 lb. Seats are SynTex synthetic leather; no genuine leather is offered."
     },
     {
       "id": "lexus-es-2027-350e-premium-fwd",
@@ -11288,7 +11308,7 @@
       "id": "lexus-tz-2027-450e-premium-awd",
       "url": "https://evcompare.org/2027/tz/450e-premium-awd/",
       "catalogId": 238,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Lexus",
       "model": "TZ",
       "trim": "450e Premium AWD",
@@ -11354,7 +11374,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 13.8,
+        "thirdRowCubicFeet": 13.8,
+        "rearCubicFeet": 47,
         "maxCubicFeet": 91.5,
         "frunkCubicFeet": null
       },
@@ -11365,13 +11386,13 @@
         "review": "https://www.edmunds.com/lexus/tz/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes the $1,550 delivery fee. Lexus's first three-row electric SUV, in its entry trim. Heated and ventilated front seats, a heated steering wheel and a panoramic glass roof are standard. Seats are synthetic leather. Towing 2,400 lb needs the optional Convenience Package. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
+      "notes": "MSRP excludes the $1,550 delivery fee. Lexus's first three-row electric SUV, in its entry trim. Heated and ventilated front seats, a heated steering wheel and a panoramic glass roof are standard. Seats are synthetic leather. Towing 2,400 lb needs the optional Convenience Package. Every TZ has second-row captain's chairs. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
     },
     {
       "id": "lexus-tz-2027-450e-premium-touring-awd",
       "url": "https://evcompare.org/2027/tz/450e-premium-touring-awd/",
       "catalogId": 239,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Lexus",
       "model": "TZ",
       "trim": "450e Premium Touring AWD",
@@ -11437,7 +11458,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 13.8,
+        "thirdRowCubicFeet": 13.8,
+        "rearCubicFeet": 47,
         "maxCubicFeet": 91.5,
         "frunkCubicFeet": null
       },
@@ -11448,13 +11470,13 @@
         "review": "https://www.edmunds.com/lexus/tz/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds a larger battery, rear-wheel steering and more towing to the Premium, and has the longest range of any TZ. Seats are synthetic leather. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
+      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds a larger battery, rear-wheel steering and more towing to the Premium, and has the longest range of any TZ. Seats are synthetic leather. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
     },
     {
       "id": "lexus-tz-2027-450e-luxury-awd",
       "url": "https://evcompare.org/2027/tz/450e-luxury-awd/",
       "catalogId": 240,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Lexus",
       "model": "TZ",
       "trim": "450e Luxury AWD",
@@ -11520,7 +11542,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 13.8,
+        "thirdRowCubicFeet": 13.8,
+        "rearCubicFeet": 47,
         "maxCubicFeet": 91.5,
         "frunkCubicFeet": null
       },
@@ -11531,7 +11554,7 @@
         "review": "https://www.edmunds.com/lexus/tz/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds synthetic suede trim, second-row seats with heating, ventilation and footrests, a heated third row, Mark Levinson audio and 22-inch wheels to the Premium Touring. The larger wheels cut its range. Lexus plans a dealer-installed upgrade in 2027 that raises it to 402 hp and a 5.2-second 0-60. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. Cargo space is 13.8 cu ft behind the third row and 47 behind the second. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
+      "notes": "MSRP excludes the $1,550 delivery fee. Due in early 2027. Adds synthetic suede trim, second-row seats with heating, ventilation and footrests, a heated third row, Mark Levinson audio and 22-inch wheels to the Premium Touring. The larger wheels cut its range. Lexus plans a dealer-installed upgrade in 2027 that raises it to 402 hp and a 5.2-second 0-60. Towing 3,500 lb may need the optional Convenience Package, as it does on the Premium; Lexus's site isn't clear. Every TZ has second-row captain's chairs. A 120V/1500W outlet is built into the cargo area, and the car can power a home with extra equipment. A faster 19 kW onboard charger is an option from early 2027. Traffic Jam Assist is standard. It steers hands-free in slow traffic on limited-access highways and needs a Drive Connect subscription after the trial; Lexus doesn't publish its price. Lexus doesn't mention a front trunk or heat pump. Range is Lexus's estimate, not an EPA rating."
     },
     {
       "id": "lucid-air-2027-pure-rwd",
@@ -11870,7 +11893,7 @@
       "id": "lucid-gravity-2027-grand-touring-awd",
       "url": "https://evcompare.org/2027/gravity/grand-touring-awd/",
       "catalogId": 73,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Lucid",
       "model": "Gravity",
       "trim": "Grand Touring AWD",
@@ -11936,7 +11959,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 21.3,
+        "thirdRowCubicFeet": 21.3,
+        "rearCubicFeet": 56.2,
         "maxCubicFeet": 111.9,
         "frunkCubicFeet": 8.1
       },
@@ -11947,13 +11971,13 @@
         "review": "https://www.edmunds.com/lucid/gravity/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50654"
       },
-      "notes": "MSRP excludes destination. The longest-range Gravity. Lucid advertises 450 miles, which needs the no-charge 20/21-inch wheels; the 407 shown is for the standard 21-inch front, 22-inch rear wheels. EPA rates the three-row version at 386 miles on the same wheels. Heated front and second-row seats and a heated steering wheel are standard. Leather and ventilated, massaging front seats are options. The AC outlets supply 1.8 kW each and are standard. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 6,000 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
+      "notes": "MSRP excludes destination. The longest-range Gravity. Lucid advertises 450 miles, which needs the no-charge 20/21-inch wheels; the 407 shown is for the standard 21-inch front, 22-inch rear wheels. EPA rates the three-row version at 386 miles on the same wheels. Heated front and second-row seats and a heated steering wheel are standard. Leather and ventilated, massaging front seats are options. The AC outlets supply 1.8 kW each and are standard. The third row is a $2,900 option; price and range are for the standard five-seat version. Towing 6,000 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
     },
     {
       "id": "lucid-gravity-2027-gt-s-awd",
       "url": "https://evcompare.org/2027/gravity/gt-s-awd/",
       "catalogId": 243,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Lucid",
       "model": "Gravity",
       "trim": "GT-S AWD",
@@ -12020,7 +12044,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 21.3,
+        "thirdRowCubicFeet": 21.3,
+        "rearCubicFeet": 56.2,
         "maxCubicFeet": 111.9,
         "frunkCubicFeet": 8.1
       },
@@ -12031,7 +12056,7 @@
         "review": "https://www.edmunds.com/lucid/gravity/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination. The performance Gravity, new for 2027 and sold only in the US. Rear-wheel steering, three-chamber air suspension, heated and ventilated front seats and heated second-row seats are standard. Leather is a $1,300 option. The 373-mile range is Lucid's projection on 21-inch front, 22-inch rear wheels with covers; 22/23-inch wheels cost nothing extra. EPA hasn't listed the GT-S yet. Lucid doesn't publish its battery size or peak charging power. The AC outlets supply 1.8 kW each and are standard. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 6,000 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
+      "notes": "MSRP excludes destination. The performance Gravity, new for 2027 and sold only in the US. Rear-wheel steering, three-chamber air suspension, heated and ventilated front seats and heated second-row seats are standard. Leather is a $1,300 option. The 373-mile range is Lucid's projection on 21-inch front, 22-inch rear wheels with covers; 22/23-inch wheels cost nothing extra. EPA hasn't listed the GT-S yet. Lucid doesn't publish its battery size or peak charging power. The AC outlets supply 1.8 kW each and are standard. The third row is a $2,900 option; price and range are for the standard five-seat version. Towing 6,000 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
     },
     {
       "id": "mini-countryman-electric-2027-se-all4-signature-plus",
@@ -12535,7 +12560,7 @@
       "id": "mercedes-benz-eqs-suv-2027-550-4matic",
       "url": "https://evcompare.org/2027/eqs-suv/550-4matic/",
       "catalogId": 81,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
       "trim": "550 4MATIC",
@@ -12601,6 +12626,7 @@
         "heatedRearSeats": true
       },
       "cargo": {
+        "thirdRowCubicFeet": 6.9,
         "rearCubicFeet": 23,
         "maxCubicFeet": 74,
         "frunkCubicFeet": 0
@@ -12612,13 +12638,13 @@
         "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
       },
-      "notes": "MSRP excludes destination ($1,450). The more powerful EQS SUV. Adds Nappa leather, massaging front seats and AMG styling to the 400. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+      "notes": "MSRP excludes destination ($1,450). The more powerful EQS SUV. Adds Nappa leather, massaging front seats and AMG styling to the 400. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk. The cargo figure behind the optional third row dates from the model's launch for 2023; Mercedes' US site doesn't list one."
     },
     {
       "id": "mercedes-benz-eqs-suv-2027-550-4matic-exclusive",
       "url": "https://evcompare.org/2027/eqs-suv/550-4matic-exclusive/",
       "catalogId": 255,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
       "trim": "550 4MATIC Exclusive",
@@ -12684,6 +12710,7 @@
         "heatedRearSeats": true
       },
       "cargo": {
+        "thirdRowCubicFeet": 6.9,
         "rearCubicFeet": 23,
         "maxCubicFeet": 74,
         "frunkCubicFeet": 0
@@ -12695,13 +12722,13 @@
         "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
       },
-      "notes": "MSRP excludes destination ($1,450). Adds cabin air purification, a fragrance system and animated ambient lighting to the base car. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+      "notes": "MSRP excludes destination ($1,450). Adds cabin air purification, a fragrance system and animated ambient lighting to the base car. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk. The cargo figure behind the optional third row dates from the model's launch for 2023; Mercedes' US site doesn't list one."
     },
     {
       "id": "mercedes-benz-eqs-suv-2027-550-4matic-pinnacle",
       "url": "https://evcompare.org/2027/eqs-suv/550-4matic-pinnacle/",
       "catalogId": 256,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
       "trim": "550 4MATIC Pinnacle",
@@ -12767,6 +12794,7 @@
         "heatedRearSeats": true
       },
       "cargo": {
+        "thirdRowCubicFeet": 6.9,
         "rearCubicFeet": 23,
         "maxCubicFeet": 74,
         "frunkCubicFeet": 0
@@ -12778,13 +12806,13 @@
         "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50663"
       },
-      "notes": "MSRP excludes destination ($1,450). The top trim. Adds massaging, ventilated second-row seats with neck heating, and a second-row tablet, to the Exclusive. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds massaging, ventilated second-row seats with neck heating, and a second-row tablet, to the Exclusive. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk. The cargo figure behind the optional third row dates from the model's launch for 2023; Mercedes' US site doesn't list one."
     },
     {
       "id": "mercedes-benz-eqs-suv-2027-400-4matic",
       "url": "https://evcompare.org/2027/eqs-suv/400-4matic/",
       "catalogId": 252,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
       "trim": "400 4MATIC",
@@ -12850,6 +12878,7 @@
         "heatedRearSeats": true
       },
       "cargo": {
+        "thirdRowCubicFeet": 6.9,
         "rearCubicFeet": 23,
         "maxCubicFeet": 74,
         "frunkCubicFeet": 0
@@ -12861,13 +12890,13 @@
         "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
       },
-      "notes": "MSRP excludes destination ($1,450). The entry EQS SUV, with two motors and all-wheel drive. Leather, heated and ventilated front seats, heated second-row seats and a panoramic roof are standard. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+      "notes": "MSRP excludes destination ($1,450). The entry EQS SUV, with two motors and all-wheel drive. Leather, heated and ventilated front seats, heated second-row seats and a panoramic roof are standard. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk. The cargo figure behind the optional third row dates from the model's launch for 2023; Mercedes' US site doesn't list one."
     },
     {
       "id": "mercedes-benz-eqs-suv-2027-400-4matic-exclusive",
       "url": "https://evcompare.org/2027/eqs-suv/400-4matic-exclusive/",
       "catalogId": 253,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
       "trim": "400 4MATIC Exclusive",
@@ -12933,6 +12962,7 @@
         "heatedRearSeats": true
       },
       "cargo": {
+        "thirdRowCubicFeet": 6.9,
         "rearCubicFeet": 23,
         "maxCubicFeet": 74,
         "frunkCubicFeet": 0
@@ -12944,13 +12974,13 @@
         "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
       },
-      "notes": "MSRP excludes destination ($1,450). Adds massaging front seats, cabin air purification, a fragrance system and animated ambient lighting to the base car. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+      "notes": "MSRP excludes destination ($1,450). Adds massaging front seats, cabin air purification, a fragrance system and animated ambient lighting to the base car. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk. The cargo figure behind the optional third row dates from the model's launch for 2023; Mercedes' US site doesn't list one."
     },
     {
       "id": "mercedes-benz-eqs-suv-2027-400-4matic-pinnacle",
       "url": "https://evcompare.org/2027/eqs-suv/400-4matic-pinnacle/",
       "catalogId": 254,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Mercedes-Benz",
       "model": "EQS SUV",
       "trim": "400 4MATIC Pinnacle",
@@ -13016,6 +13046,7 @@
         "heatedRearSeats": true
       },
       "cargo": {
+        "thirdRowCubicFeet": 6.9,
         "rearCubicFeet": 23,
         "maxCubicFeet": 74,
         "frunkCubicFeet": 0
@@ -13027,7 +13058,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/eqs-suv/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50662"
       },
-      "notes": "MSRP excludes destination ($1,450). The top trim. Adds massaging, ventilated second-row seats with neck heating, and a second-row tablet, to the Exclusive. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk."
+      "notes": "MSRP excludes destination ($1,450). The top trim. Adds massaging, ventilated second-row seats with neck heating, and a second-row tablet, to the Exclusive. It seats five as standard; the third row is a $1,250 option that brings it to seven. A heated steering wheel is also optional. The standard tires are summer tires; all-season tires cost nothing extra but may reduce the range. A NACS adapter for Tesla Superchargers is included. Towing 3,500 lb needs the $600 trailer hitch. No front trunk. The cargo figure behind the optional third row dates from the model's launch for 2023; Mercedes' US site doesn't list one."
     },
     {
       "id": "mercedes-benz-eqs-sedan-2027-450-plus",
@@ -15106,7 +15137,7 @@
       "id": "rivian-r1s-2027-premium",
       "url": "https://evcompare.org/2027/r1s/premium/",
       "catalogId": 99,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1S",
       "trim": "Premium",
@@ -15171,7 +15202,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 17.6,
+        "thirdRowCubicFeet": 17.6,
+        "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
         "frunkCubicFeet": 11.1
       },
@@ -15182,13 +15214,13 @@
         "review": "https://www.edmunds.com/rivian/r1s/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50670"
       },
-      "notes": "MSRP excludes destination ($1,895). The entry R1S, with two motors. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 289. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). The entry R1S, with two motors. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 289. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian doesn't list the cargo space behind the second row, so that figure is Kelley Blue Book's."
     },
     {
       "id": "rivian-r1s-2027-premium-long-range",
       "url": "https://evcompare.org/2027/r1s/premium-long-range/",
       "catalogId": 278,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1S",
       "trim": "Premium Long Range",
@@ -15253,7 +15285,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 17.6,
+        "thirdRowCubicFeet": 17.6,
+        "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
         "frunkCubicFeet": 11.1
       },
@@ -15264,13 +15297,13 @@
         "review": "https://www.edmunds.com/rivian/r1s/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50673"
       },
-      "notes": "MSRP excludes destination ($1,895). The longest-range R1S: the Premium with a larger battery, for $7,000 more. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 370. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). The longest-range R1S: the Premium with a larger battery, for $7,000 more. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 370. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian doesn't list the cargo space behind the second row, so that figure is Kelley Blue Book's."
     },
     {
       "id": "rivian-r1s-2027-performance",
       "url": "https://evcompare.org/2027/r1s/performance/",
       "catalogId": 279,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1S",
       "trim": "Performance",
@@ -15335,7 +15368,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 17.6,
+        "thirdRowCubicFeet": 17.6,
+        "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
         "frunkCubicFeet": 11.1
       },
@@ -15346,13 +15380,13 @@
         "review": "https://www.edmunds.com/rivian/r1s/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50667"
       },
-      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 329. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 329. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian doesn't list the cargo space behind the second row, so that figure is Kelley Blue Book's."
     },
     {
       "id": "rivian-r1s-2027-quad",
       "url": "https://evcompare.org/2027/r1s/quad/",
       "catalogId": 100,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Rivian",
       "model": "R1S",
       "trim": "Quad",
@@ -15417,7 +15451,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 17.6,
+        "thirdRowCubicFeet": 17.6,
+        "rearCubicFeet": 48.6,
         "maxCubicFeet": 90.7,
         "frunkCubicFeet": 11.1
       },
@@ -15428,7 +15463,7 @@
         "review": "https://www.edmunds.com/rivian/r1s/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50676"
       },
-      "notes": "MSRP excludes destination ($1,895). The top R1S, with a motor for each wheel. Buyers choose from three wheels at no extra cost. The 374-mile range is on the 22-inch Sport wheels; it drops to 338 on the 22-inch Super Sport and 325 on the 20-inch all-terrain. The 0-60 time is on the Super Sport wheels. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). The top R1S, with a motor for each wheel. Buyers choose from three wheels at no extra cost. The 374-mile range is on the 22-inch Sport wheels; it drops to 338 on the 22-inch Super Sport and 325 on the 20-inch all-terrain. The 0-60 time is on the Super Sport wheels. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian doesn't list the cargo space behind the second row, so that figure is Kelley Blue Book's."
     },
     {
       "id": "rivian-r1t-2027-premium",
@@ -17324,7 +17359,7 @@
       "id": "tesla-model-y-2027-premium-awd",
       "url": "https://evcompare.org/2027/model-y/premium-awd/",
       "catalogId": 112,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Tesla",
       "model": "Model Y",
       "trim": "Premium AWD",
@@ -17389,6 +17424,7 @@
         "heatedRearSeats": true
       },
       "cargo": {
+        "thirdRowCubicFeet": 13.1,
         "rearCubicFeet": 29.0,
         "maxCubicFeet": 71.4,
         "frunkCubicFeet": 4.1
@@ -17400,7 +17436,7 @@
         "review": "https://www.edmunds.com/tesla/model-y/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes Tesla's destination and order fees. The only Model Y with an optional seven-seat layout, for $2,500. The price and cargo space listed are for the standard five-seat version. The range is Tesla's EPA figure on the standard 19-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower is left blank: it reportedly rose for 2027, but Tesla doesn't publish it and we found no current figure. Battery size is from press reports. Powering devices needs Tesla's $80 Outlet Adapter. Towing needs the $1,000 tow hitch. Full Self-Driving (Supervised) needs constant driver attention."
+      "notes": "MSRP excludes Tesla's destination and order fees. The only Model Y with an optional seven-seat layout, for $2,500. The price is for the standard five-seat version, and so is the cargo space, apart from the figure behind the third row. The seven-seat version has 27.1 cu ft behind the second row and 69.4 with the rear seats folded. The range is Tesla's EPA figure on the standard 19-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower is left blank: it reportedly rose for 2027, but Tesla doesn't publish it and we found no current figure. Battery size is from press reports. Powering devices needs Tesla's $80 Outlet Adapter. Towing needs the $1,000 tow hitch. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
       "id": "tesla-model-y-2027-performance-awd",
@@ -18303,8 +18339,9 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 7.5,
-        "maxCubicFeet": 32.7,
+        "thirdRowCubicFeet": 7.5,
+        "rearCubicFeet": 32.7,
+        "maxCubicFeet": null,
         "frunkCubicFeet": 3.5
       },
       "towCapacityLbs": 3968,
@@ -18314,7 +18351,7 @@
         "review": "https://www.kbb.com/vinfast/vf-9/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50641"
       },
-      "notes": "MSRP excludes the $1,390 destination fee. A three-row SUV with seven seats, or six with second-row captain's chairs for $1,250. The only VF9 on sale; VinFast lists a cheaper Eco as \"to be confirmed\". The first two rows have heated, ventilated and massaging seats, in synthetic leather. It has a CCS port, and VinFast doesn't offer a NACS adapter, so it can't use Tesla Superchargers. The vehicle warranty is 10 years or 125,000 miles. The tow rating is for a trailer with its own brakes; without them it's 1,653 lb. The trailer hitch is a dealer accessory. A power outlet is standard, but VinFast doesn't say how much power it gives, so we don't count it as V2L. Heat pump is blank because public sources disagree."
+      "notes": "MSRP excludes the $1,390 destination fee. A three-row SUV with seven seats, or six with second-row captain's chairs for $1,250. The only VF9 on sale; VinFast lists a cheaper Eco as \"to be confirmed\". The first two rows have heated, ventilated and massaging seats, in synthetic leather. It has a CCS port, and VinFast doesn't offer a NACS adapter, so it can't use Tesla Superchargers. The vehicle warranty is 10 years or 125,000 miles. The tow rating is for a trailer with its own brakes; without them it's 1,653 lb. The trailer hitch is a dealer accessory. A power outlet is standard, but VinFast doesn't say how much power it gives, so we don't count it as V2L. Heat pump is blank because public sources disagree. VinFast lists 32.7 cu ft with the \"seat down\" without saying which row. That's too little for both rear rows, so we show it as the space behind the second row and leave the all-folded figure blank."
     },
     {
       "id": "volkswagen-id-buzz-2025-pro-s-rwd",
@@ -18386,7 +18423,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 18.6,
+        "thirdRowCubicFeet": 18.6,
+        "rearCubicFeet": 75.5,
         "maxCubicFeet": 145.5,
         "frunkCubicFeet": 0
       },
@@ -18397,7 +18435,7 @@
         "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/st-401990543/features-specs/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
       },
-      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The cheapest ID. Buzz, with rear-wheel drive and seven seats. Two-tone paint is $995 extra. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The cheapest ID. Buzz, with rear-wheel drive and seven seats. Two-tone paint is $995 extra. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L. The largest cargo figure is with the third row taken out, not just folded."
     },
     {
       "id": "volkswagen-id-buzz-2025-pro-s-plus-rwd",
@@ -18469,7 +18507,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 18.6,
+        "thirdRowCubicFeet": 18.6,
+        "rearCubicFeet": 75.5,
         "maxCubicFeet": 145.5,
         "frunkCubicFeet": 0
       },
@@ -18480,7 +18519,7 @@
         "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
       },
-      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. Adds a tow hitch, a head-up display, a surround-view camera and a better stereo to the Pro S. It seats seven, or six with the optional captain's chairs. Two-tone paint is $995 extra, and a glass roof is optional. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. Adds a tow hitch, a head-up display, a surround-view camera and a better stereo to the Pro S. It seats seven, or six with the optional captain's chairs. Two-tone paint is $995 extra, and a glass roof is optional. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L. The largest cargo figure is with the third row taken out, not just folded."
     },
     {
       "id": "volkswagen-id-buzz-2025-pro-s-plus-4motion-awd",
@@ -18552,7 +18591,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 18.6,
+        "thirdRowCubicFeet": 18.6,
+        "rearCubicFeet": 75.5,
         "maxCubicFeet": 145.5,
         "frunkCubicFeet": 0
       },
@@ -18563,7 +18603,7 @@
         "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48445"
       },
-      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The cheapest ID. Buzz with all-wheel drive. Second-row captain's chairs are standard, so it seats six. Two-tone paint is $995 extra, and a glass roof is optional. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The cheapest ID. Buzz with all-wheel drive. Second-row captain's chairs are standard, so it seats six. Two-tone paint is $995 extra, and a glass roof is optional. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L. The largest cargo figure is with the third row taken out, not just folded."
     },
     {
       "id": "volkswagen-id-buzz-2025-1st-edition-rwd",
@@ -18635,7 +18675,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 18.6,
+        "thirdRowCubicFeet": 18.6,
+        "rearCubicFeet": 75.5,
         "maxCubicFeet": 145.5,
         "frunkCubicFeet": 0
       },
@@ -18646,7 +18687,7 @@
         "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48444"
       },
-      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The launch version, with two-tone paint, a glass roof and special wheels as standard. It seats seven. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The launch version, with two-tone paint, a glass roof and special wheels as standard. It seats seven. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L. The largest cargo figure is with the third row taken out, not just folded."
     },
     {
       "id": "volkswagen-id-buzz-2025-1st-edition-4motion-awd",
@@ -18718,7 +18759,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 18.6,
+        "thirdRowCubicFeet": 18.6,
+        "rearCubicFeet": 75.5,
         "maxCubicFeet": 145.5,
         "frunkCubicFeet": 0
       },
@@ -18729,7 +18771,7 @@
         "review": "https://www.edmunds.com/volkswagen/id-buzz/2025/trims/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48445"
       },
-      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The launch version with all-wheel drive. Two-tone paint, a glass roof and special wheels are standard. Second-row captain's chairs are standard, so it seats six. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L."
+      "notes": "MSRP excludes the $1,550 destination fee. Still sold as a 2025 from remaining stock; Volkswagen skipped the 2026 model year. The launch version with all-wheel drive. Two-tone paint, a glass roof and special wheels are standard. Second-row captain's chairs are standard, so it seats six. Heated, ventilated and massaging front seats, heated second-row seats and a heated steering wheel are standard. Seats are synthetic leather. There's no frunk. The 150-watt outlet under the passenger seat is too small for us to count as V2L. The largest cargo figure is with the third row taken out, not just folded."
     },
     {
       "id": "volvo-ex60-2027-p6-plus",
@@ -19071,7 +19113,7 @@
       "id": "volvo-ex90-2026-single-motor-plus",
       "url": "https://evcompare.org/2026/ex90/single-motor-plus/",
       "catalogId": 283,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Volvo",
       "model": "EX90",
       "trim": "Single Motor Plus",
@@ -19143,7 +19185,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 13.6,
+        "thirdRowCubicFeet": 13.6,
+        "rearCubicFeet": 37.3,
         "maxCubicFeet": 75.4,
         "frunkCubicFeet": 1.6
       },
@@ -19160,7 +19203,7 @@
       "id": "volvo-ex90-2026-twin-motor-plus",
       "url": "https://evcompare.org/2026/ex90/twin-motor-plus/",
       "catalogId": 128,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Volvo",
       "model": "EX90",
       "trim": "Twin Motor Plus",
@@ -19232,7 +19275,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 13.6,
+        "thirdRowCubicFeet": 13.6,
+        "rearCubicFeet": 37.3,
         "maxCubicFeet": 75.4,
         "frunkCubicFeet": 1.6
       },
@@ -19249,7 +19293,7 @@
       "id": "volvo-ex90-2026-twin-motor-performance-plus",
       "url": "https://evcompare.org/2026/ex90/twin-motor-performance-plus/",
       "catalogId": 284,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Volvo",
       "model": "EX90",
       "trim": "Twin Motor Performance Plus",
@@ -19321,7 +19365,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 13.6,
+        "thirdRowCubicFeet": 13.6,
+        "rearCubicFeet": 37.3,
         "maxCubicFeet": 75.4,
         "frunkCubicFeet": 1.6
       },
@@ -19338,7 +19383,7 @@
       "id": "volvo-ex90-2026-twin-motor-ultra",
       "url": "https://evcompare.org/2026/ex90/twin-motor-ultra/",
       "catalogId": 285,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Volvo",
       "model": "EX90",
       "trim": "Twin Motor Ultra",
@@ -19409,7 +19454,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 13.6,
+        "thirdRowCubicFeet": 13.6,
+        "rearCubicFeet": 37.3,
         "maxCubicFeet": 75.4,
         "frunkCubicFeet": 1.6
       },
@@ -19426,7 +19472,7 @@
       "id": "volvo-ex90-2026-twin-motor-performance-ultra",
       "url": "https://evcompare.org/2026/ex90/twin-motor-performance-ultra/",
       "catalogId": 129,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Volvo",
       "model": "EX90",
       "trim": "Twin Motor Performance Ultra",
@@ -19497,7 +19543,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 13.6,
+        "thirdRowCubicFeet": 13.6,
+        "rearCubicFeet": 37.3,
         "maxCubicFeet": 75.4,
         "frunkCubicFeet": 1.6
       },
@@ -20691,6 +20738,7 @@
         "heatedRearSeats": false
       },
       "cargo": {
+        "thirdRowCubicFeet": null,
         "rearCubicFeet": 28.9,
         "maxCubicFeet": 68.3,
         "frunkCubicFeet": 4.3
@@ -20702,7 +20750,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,450). The entry electric GLB, with rear-wheel drive and the longest range. A panoramic glass roof, heated front seats, a power liftgate and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+      "notes": "MSRP excludes destination ($1,450). The entry electric GLB, with rear-wheel drive and the longest range. A panoramic glass roof, heated front seats, a power liftgate and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving. Cargo space is for the five-seat version. Mercedes hasn't published a US figure with the third row up; in other markets it's 145 liters, about 5 cu ft."
     },
     {
       "id": "mercedes-benz-glb-2027-250-plus-exclusive",
@@ -20773,6 +20821,7 @@
         "heatedRearSeats": false
       },
       "cargo": {
+        "thirdRowCubicFeet": null,
         "rearCubicFeet": 28.9,
         "maxCubicFeet": 68.3,
         "frunkCubicFeet": 4.3
@@ -20784,7 +20833,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,450). Adds dual-zone climate control, wireless phone charging, automated parking, keyless entry and start, flush door handles, a hands-free liftgate and 64-color ambient lighting to the base car. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+      "notes": "MSRP excludes destination ($1,450). Adds dual-zone climate control, wireless phone charging, automated parking, keyless entry and start, flush door handles, a hands-free liftgate and 64-color ambient lighting to the base car. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving. Cargo space is for the five-seat version. Mercedes hasn't published a US figure with the third row up; in other markets it's 145 liters, about 5 cu ft."
     },
     {
       "id": "mercedes-benz-glb-2027-250-plus-pinnacle",
@@ -20855,6 +20904,7 @@
         "heatedRearSeats": false
       },
       "cargo": {
+        "thirdRowCubicFeet": null,
         "rearCubicFeet": 28.9,
         "maxCubicFeet": 68.3,
         "frunkCubicFeet": 4.3
@@ -20866,7 +20916,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,450). The top GLB trim. Adds a three-screen dashboard with a passenger display to the Exclusive. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+      "notes": "MSRP excludes destination ($1,450). The top GLB trim. Adds a three-screen dashboard with a passenger display to the Exclusive. A small third row that raises seating to seven is an $850 option. The 328-mile range is with the standard 18-inch wheels and summer tires; EPA rates it at 286 miles in a second listing, which matches Canada's rating for 19-inch wheels and all-season tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving. Cargo space is for the five-seat version. Mercedes hasn't published a US figure with the third row up; in other markets it's 145 liters, about 5 cu ft."
     },
     {
       "id": "mercedes-benz-glb-2027-350-4matic",
@@ -20937,6 +20987,7 @@
         "heatedRearSeats": false
       },
       "cargo": {
+        "thirdRowCubicFeet": null,
         "rearCubicFeet": 28.9,
         "maxCubicFeet": 68.3,
         "frunkCubicFeet": 4.3
@@ -20948,7 +20999,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,450). The quicker GLB, with two motors and all-wheel drive. A panoramic glass roof, heated front seats, a power liftgate and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+      "notes": "MSRP excludes destination ($1,450). The quicker GLB, with two motors and all-wheel drive. A panoramic glass roof, heated front seats, a power liftgate and adaptive cruise control are standard. Wireless phone charging isn't; it comes with the Exclusive and Pinnacle trims. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving. Cargo space is for the five-seat version. Mercedes hasn't published a US figure with the third row up; in other markets it's 145 liters, about 5 cu ft."
     },
     {
       "id": "mercedes-benz-glb-2027-350-4matic-exclusive",
@@ -21019,6 +21070,7 @@
         "heatedRearSeats": false
       },
       "cargo": {
+        "thirdRowCubicFeet": null,
         "rearCubicFeet": 28.9,
         "maxCubicFeet": 68.3,
         "frunkCubicFeet": 4.3
@@ -21030,7 +21082,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,450). Adds dual-zone climate control, wireless phone charging, automated parking, keyless entry and start, flush door handles, a hands-free liftgate and 64-color ambient lighting to the base car. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+      "notes": "MSRP excludes destination ($1,450). Adds dual-zone climate control, wireless phone charging, automated parking, keyless entry and start, flush door handles, a hands-free liftgate and 64-color ambient lighting to the base car. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving. Cargo space is for the five-seat version. Mercedes hasn't published a US figure with the third row up; in other markets it's 145 liters, about 5 cu ft."
     },
     {
       "id": "mercedes-benz-glb-2027-350-4matic-pinnacle",
@@ -21101,6 +21153,7 @@
         "heatedRearSeats": false
       },
       "cargo": {
+        "thirdRowCubicFeet": null,
         "rearCubicFeet": 28.9,
         "maxCubicFeet": 68.3,
         "frunkCubicFeet": 4.3
@@ -21112,7 +21165,7 @@
         "review": "https://www.edmunds.com/mercedes-benz/glb/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,450). The top GLB trim. Adds a three-screen dashboard with a passenger display to the Exclusive. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving."
+      "notes": "MSRP excludes destination ($1,450). The top GLB trim. Adds a three-screen dashboard with a passenger display to the Exclusive. A small third row that raises seating to seven is an $850 option. The 282-mile range is the EPA estimate Mercedes publishes. The standard tires are summer tires. Leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed; a built-in converter lets it use 400-volt stations, which include most Tesla Superchargers, more slowly. We couldn't find a US tow rating or battery warranty terms for this model yet. No hands-free driving. Cargo space is for the five-seat version. Mercedes hasn't published a US figure with the third row up; in other markets it's 145 liters, about 5 cu ft."
     },
     {
       "id": "mercedes-benz-glc-2027-400-4matic",
@@ -22692,7 +22745,7 @@
       "id": "lucid-gravity-2027-touring-awd",
       "url": "https://evcompare.org/2027/gravity/touring-awd/",
       "catalogId": 143,
-      "lastVerifiedDate": "2026-12-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Lucid",
       "model": "Gravity",
       "trim": "Touring AWD",
@@ -22758,7 +22811,8 @@
         "heatedRearSeats": false
       },
       "cargo": {
-        "rearCubicFeet": 21.3,
+        "thirdRowCubicFeet": 21.3,
+        "rearCubicFeet": 56.2,
         "maxCubicFeet": 111.9,
         "frunkCubicFeet": 8.1
       },
@@ -22769,7 +22823,7 @@
         "review": "https://www.edmunds.com/lucid/gravity/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50658"
       },
-      "notes": "MSRP excludes destination. The entry Gravity, with a smaller battery. Heated front seats are standard. Leather and ventilated, massaging front seats are options, and heated rear seats and a heated steering wheel come in a $2,900 package. The AC outlets supply 1.8 kW each and come with the $600 Power Package. Wheels are 20-inch front, 21-inch rear. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 3,500 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
+      "notes": "MSRP excludes destination. The entry Gravity, with a smaller battery. Heated front seats are standard. Leather and ventilated, massaging front seats are options, and heated rear seats and a heated steering wheel come in a $2,900 package. The AC outlets supply 1.8 kW each and come with the $600 Power Package. Wheels are 20-inch front, 21-inch rear. The third row is a $2,900 option; price and range are for the standard five-seat version. Towing 3,500 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
     },
     {
       "id": "toyota-bz-woodland-2027-woodland",
@@ -22939,7 +22993,7 @@
       "id": "tesla-model-y-2027-l-premium-awd",
       "url": "https://evcompare.org/2027/model-y/l-premium-awd/",
       "catalogId": 148,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Tesla",
       "model": "Model Y",
       "trim": "L Premium AWD",
@@ -23004,7 +23058,8 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 14.8,
+        "thirdRowCubicFeet": 14.8,
+        "rearCubicFeet": 38,
         "maxCubicFeet": 85.6,
         "frunkCubicFeet": 4.1
       },
@@ -23015,7 +23070,7 @@
         "review": "https://www.edmunds.com/car-news/2027-tesla-model-y-l-range-tested.html",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes Tesla's destination and order fees. A longer Model Y with six seats in three rows. It is sold only as the Launch Series, which includes a tow hitch, a power outlet adapter, 12 months of Full Self-Driving (Supervised) and 12 months of free Supercharging. The 332-mile range is Tesla's EPA figure on the standard 19-inch wheels; EPA's own listing covers only the 20-inch wheels, at 328. Cargo space is 14.8 cu ft behind the third row and 38 behind the second. It tows 3,500 lb with up to four people aboard, falling to 2,300 lb with six. Horsepower and battery size are from press reports; Tesla doesn't publish either. Full Self-Driving (Supervised) needs constant driver attention."
+      "notes": "MSRP excludes Tesla's destination and order fees. A longer Model Y with six seats in three rows. It is sold only as the Launch Series, which includes a tow hitch, a power outlet adapter, 12 months of Full Self-Driving (Supervised) and 12 months of free Supercharging. The 332-mile range is Tesla's EPA figure on the standard 19-inch wheels; EPA's own listing covers only the 20-inch wheels, at 328. It tows 3,500 lb with up to four people aboard, falling to 2,300 lb with six. Horsepower and battery size are from press reports; Tesla doesn't publish either. Full Self-Driving (Supervised) needs constant driver attention."
     }
   ]
 }

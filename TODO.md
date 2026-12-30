@@ -28,6 +28,7 @@ data check, follow [MONTHLY-CHECK.md](MONTHLY-CHECK.md). Update this list at the
 **Data gaps moved here from old sections**
 
 - [ ] Bolt: whether it can power a home, and frunk space (probably none). Chevrolet's page mentions neither
+- [ ] Three-row cargo: Mercedes GLB behind the third row (US figure), VinFast VF9 with all rear seats folded
 - [ ] Lexus RZ: cargo with the seats folded, and heat pump
 - [ ] Lexus ES: ground clearance and heat pump
 - [ ] Hyundai Kona Electric: 0-60 and heat pump. Sources conflict or cover other years, so don't search again without a new one
@@ -3966,3 +3967,31 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
   have reused it. The next id is **323** (322 went to the Wagoneer S Limited, 155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.
+
+# Cargo by row (2026-12-30)
+
+Three-row cars now have three cargo figures: `thirdRowCubicFeet` (new), `rearCubicFeet` (now always behind the second row) and
+`maxCubicFeet`. Before, `rearCubicFeet` was behind the third row on most three-row cars but behind the second on the Model Y,
+EQS SUV and GLB. All 55 three-row trims were changed; two-row cars are untouched.
+
+| Car | 3rd row up | Behind 2nd | All folded | Source for the new figure |
+|---|---|---|---|---|
+| Escalade IQ | 23.6 | 69.1 | 119.1 | cadillac.com/electric/escalade-iq/specs |
+| Escalade IQL | 24.2 | 75.4 | 125.2 | same page |
+| Vistiq | 15.2 | 43 | 80.2 | cadillac.com/electric/vistiq |
+| Ioniq 9 | 21.9 | 46.7 | 86.9 | KBB and iSeeCars agree; Hyundai's US pages don't list cargo |
+| EV9 | 20.2 | 43.5 | 81.7 | Kia, already in the notes |
+| TZ | 13.8 | 47 | 91.5 | Lexus, already in the notes |
+| Gravity | 21.3 | 56.2 | 111.9 | Lucid, already in the notes |
+| EQS SUV | 6.9 | 23 | 74 | WardsAuto, April 2022 (195 L); The Drive says 6.8 |
+| GLB | blank | 28.9 | 68.3 | mbusa.com's 28.9 is the five-seat car. 145 L abroad (CarExpert) |
+| R1S | 17.6 | 48.6 | 90.7 | KBB and iSeeCars. Rivian lists only the other two |
+| Model Y Premium AWD | 13.1 | 29 | 71.4 | Tesla's US manual. Seven-seat: 27.1 and 69.4 |
+| Model Y L | 14.8 | 38 | 85.6 | Tesla's US manual |
+| VF9 | 7.5 | 32.7 | blank | VinFast's sheet says only "seat up" and "seat down" |
+| ID. Buzz | 18.6 | 75.5 | 145.5 | VW's spec sheet; 145.5 is with the third row removed |
+| EX90 (seven-seat) | 13.6 | 37.3 | 75.4 | volvocars.com/us. Six-seat: 13.3, 36.9, 73.5 |
+
+- **R1S**: 46.7 also turns up. It belongs to an older set (17.6 / 46.7 / 88.2); 48.6 goes with today's 90.7.
+- **VF9**: 32.7 was listed as the maximum. That is far too small for a car this size with both rear rows folded.
+- **R1S frunk**: Rivian's page now says 9.9 cu ft. We list 11.1.

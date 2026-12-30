@@ -1,4 +1,4 @@
-import { FIELDS, GROUP_ORDER, bodyIcon, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks } from "./fields.js";
+import { FIELDS, GROUP_ORDER, bodyIcon, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks, fieldApplies } from "./fields.js";
 import { findSimilarCars } from "./similar.js";
 import { carPath, hubPath } from "./router.js";
 import { hubsForCar } from "./hubs.js";
@@ -213,6 +213,7 @@ export function renderCompareTable(table, cars, { onRemove, onOpenDetail, locked
   const byGroup = {};
   for (const field of FIELDS) {
     if (field.key === "msrp") continue; // already shown in header
+    if (!fieldApplies(field, cars)) continue;
     if (!byGroup[field.group]) byGroup[field.group] = [];
     byGroup[field.group].push(field);
   }
@@ -374,7 +375,7 @@ function renderSimilarSection(anchor, allCars) {
 export function renderDetailModal(body, car, { inCompare, onToggleCompare, allCars, onSelectCar, onCompareAll, hubs = [] }) {
   const groups = {};
   for (const field of FIELDS) {
-    if (field.key === "msrp") continue;
+    if (field.key === "msrp" || !fieldApplies(field, [car])) continue;
     if (!groups[field.group]) groups[field.group] = [];
     groups[field.group].push(field);
   }

@@ -372,13 +372,15 @@ function syncTopbarHeight() {
 }
 
 // Booleans the hub forces come from the hub itself; enums collapse on their own once the
-// domain is hub-scoped, so a one-option list is just hidden.
+// domain is hub-scoped, so a one-option list is just hidden. So is a field no car on the page
+// can have, whose slider would run from 0 to 0.
 function hiddenFilterKeys() {
   const hidden = new Set(state.hub?.determines ?? []);
   if (state.hub) {
     for (const field of FIELDS) {
-      if (field.type !== "enum" && field.type !== "enumMulti") continue;
       const d = state.domains[field.key];
+      if (field.appliesTo && d && d.min === 0 && d.max === 0) hidden.add(field.key);
+      if (field.type !== "enum" && field.type !== "enumMulti") continue;
       if (d && d.values.length <= 1) hidden.add(field.key);
     }
   }

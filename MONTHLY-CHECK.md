@@ -99,6 +99,8 @@ Rules that are easy to get wrong:
 - `nacsAdapter` means a **DC fast-charging** adapter, and only goes on cars with a CCS port.
 - `superchargerAccess` is separate. It needs the maker's agreement with Tesla, not just a plug that fits.
 - `handsFreeDriving` is only for systems that let you take your hands off the wheel.
+- Three-row cars need three cargo figures: behind the third row, behind the second, and all rear seats folded. A maker's single "rear
+  cargo" number is usually the first. See "Cargo by row" in [data/SCHEMA.md](data/SCHEMA.md).
 - Price and range describe the standard wheels. Wheels, roofs and paint are options, not trims.
 
 **Visitors read `notes`.** Use plain words about the car: what's standard, what's optional, what we couldn't confirm. Research details belong in

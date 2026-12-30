@@ -25,7 +25,7 @@ import { buildHubs, hubCars, hubsForCar, trimCount } from "../js/hubs.js";
 import { hubPath } from "../js/router.js";
 import { pickQuickFilters } from "../js/quickfilters.js";
 import { datasetWrapper, WARRANTY_HTML, DISCLAIMER_TEXT } from "./dataset-meta.mjs";
-import { FIELDS, GROUP_ORDER, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks } from "../js/fields.js";
+import { FIELDS, GROUP_ORDER, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks, fieldApplies } from "../js/fields.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -178,7 +178,7 @@ function breadcrumbLdFor(car, url) {
 function staticSpecSections(car) {
   const groups = {};
   for (const field of FIELDS) {
-    if (field.key === "msrp") continue;
+    if (field.key === "msrp" || !fieldApplies(field, [car])) continue;
     if (!groups[field.group]) groups[field.group] = [];
     groups[field.group].push(field);
   }
