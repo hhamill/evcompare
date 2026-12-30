@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { BASE_PATH, carPath } from "../js/router.js";
 import { findSimilarCars } from "../js/similar.js";
-import { buildHubs, hubCars, hubsForCar } from "../js/hubs.js";
+import { buildHubs, hubCars, hubsForCar, trimCount } from "../js/hubs.js";
 import { hubPath } from "../js/router.js";
 import { datasetWrapper, WARRANTY_HTML, DISCLAIMER_TEXT } from "./dataset-meta.mjs";
 import { FIELDS, GROUP_ORDER, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks } from "../js/fields.js";
@@ -428,6 +428,10 @@ const RENAMED_HUBS = [
   // 2026-08-28: reframed from "has a NACS port" to "can actually charge at a Supercharger",
   // once charging.superchargerAccess made the difference expressible.
   { from: "non-tesla-evs-with-nacs-port", to: "non-tesla-evs-with-supercharger-access" },
+  // 2026-08-28: the Crossover body style was folded into SUV.
+  { from: "electric-crossovers", to: "electric-suvs" },
+  // Polestar can't sell new cars in the US from model year 2027, so we list none. "" is the homepage.
+  { from: "polestar-electric-cars", to: "" },
 ];
 
 const HUB_MIN = 8;   // default floor; make/body hubs carry their own (see js/hubs.js)
@@ -503,13 +507,13 @@ function staticHubBlock(hub, matched, total) {
     <ul class="static-similar-list">
 ${rows}
     </ul>
-    <p><a href="${BASE_PATH}/">&larr; All ${total} models on ${esc(SITE_NAME)}</a></p>
+    <p><a href="${BASE_PATH}/">&larr; All ${total} trims on ${esc(SITE_NAME)}</a></p>
   </div>`;
 }
 
 function pageForHub(hub, matched) {
   const url = `${SITE_BASE_URL}${hubPath(hub)}/`;
-  const description = `${hub.blurb} ${matched.length} models, updated regularly.`;
+  const description = `${hub.blurb} ${trimCount(matched)}, updated regularly.`;
   return pageShell({
     pageTitle: `${hub.title} | ${SITE_NAME}`,
     ogTitle: hub.h1,
@@ -934,7 +938,7 @@ function main() {
   // its authority along) plus a meta refresh and a visible link for anyone who lands there.
   // Deliberately kept OUT of sitemap.xml — it is a signpost, not a page worth indexing.
   for (const { from, to } of RENAMED_HUBS) {
-    const target = `${SITE_BASE_URL}${BASE_PATH}/${to}/`;
+    const target = `${SITE_BASE_URL}${BASE_PATH}/${to && `${to}/`}`;
     const dir = path.join(DIST, from);
     mkdirSync(dir, { recursive: true });
     writeFileSync(path.join(dir, "index.html"),

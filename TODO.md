@@ -2957,7 +2957,7 @@ onboard AC, 3,500 lb tow with brakes, 6.9 in ground clearance, 28.7 / 56.5 cu ft
 - [ ] `zeroTo60Sec` — Genesis publishes only "approximately five seconds". The old record's 4.2s
       was the MY2025 car's Boost-Mode figure and must not be assumed to still hold.
 - [ ] `topSpeedMph` — not published for MY2027.
-- [ ] `charging.portType`, `superchargerAccess`, `heatPump` — **the important ones.** The MY2025
+- [x] `charging.portType`, `superchargerAccess` (filled 2026-12-30: NACS, yes; `heatPump` still open) — **the important ones.** The MY2025
       record said CCS1 with a free NACS adapter, but Hyundai Motor Group has been moving models to
       a native NACS port, and neither the product guide nor the web page states the connector.
       Carrying CCS1 forward would have been a guess on a field buyers filter on.
@@ -3189,21 +3189,22 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
   (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
-## Check the landing pages against this session's additions
+## Landing page check (done 2026-12-30)
 
-Pages like `/electric-suvs-with-three-rows/` are rules in `js/hubs.js`, rebuilt from `data/evs.json` on every deploy, so new cars
-join on their own. The data has gone from 149 to 250+ trims since they were last reviewed. Do this after the remaining rebases:
-
-- [ ] Compare each page's list with what we've added: is anything missing that belongs, or listed that doesn't?
-- [ ] Find cars left off because a field is blank. A `null` tow rating, cargo volume, 0-60 or charging speed drops the car
-  silently, and a `null` or "Pending" range keeps it off the 300-mile page
-- [ ] Three rows: check `isThreeRow` on every model where the third row is optional or only on some trims
-- [ ] Re-read the fixed titles, blurbs and intros. "Every ... sold in the US" is a strong claim, and an intro names one car even when
-  several trims tie
-- [ ] Supercharger page: the count of cars with a free adapter depends on `costUsd: 0`. Audi's was wrong (now fixed)
-- [ ] Repetition: we now list many trims per model. Check that pages aren't filled with near-identical entries
-- [ ] Thresholds: makes get a page at 4 trims and body styles at 5. See which pages appeared or vanished
-- [ ] Spot-check the live pages and `sitemap.xml`, not only the local build
+- [x] Every page's list and intro read against the data. New cars had joined on their own
+- **Three pages had died**: Nissan and Volkswagen fell below four trims, and Polestar has none left. Nissan and Volkswagen are back
+  (`MAKE_KEEP` in `js/hubs.js`); Polestar redirects to the homepage. The short-lived `/electric-crossovers/` redirects to the SUV page.
+  When retiring cars, check whether a make drops below four trims
+- **Supercharger page** said the Electrified GV70 "cannot", when our value was blank. Blank is now worded separately from "no". The GV70
+  does have access: genesis.com's 2027 page says so, and Genesis's owner guide gives 2026-and-newer cars a NACS port
+- **Fastest charging**: the Electrified GV70's 350 kW was the charger's rating, so it's blank and off the page. The intro names models
+  with no published peak figure (Ioniq 5, Ioniq 9, GV60, Electrified GV70, EV3, Recon)
+- **Three rows**: added the Model Y Premium AWD, whose seven-seat layout is a $2,500 option, to match the Gravity
+- **Larger SUVs**: the intro names SUVs left off for having no EPA class, and those EPA calls wagons
+- **Wording**: trims were being called models. Intros give both counts, and name ties (Silverado EV and Sierra EV)
+- [ ] Quickest page: 39 trims have no 0-60 time. Most are ordinary, but a few GM trucks might qualify if GM published one
+- [ ] Repetition: pages list every trim, so nine EQS Sedans sit together on the 300-mile page. Consider grouping by model
+- [ ] Electrified GV70: heat pump, front trunk, destination fee and an exact 0-60 still unknown
 
 ## VinFast VF8 and VF9 (2026-12-30)
 
@@ -3544,7 +3545,7 @@ at MY2026, with its three entries corrected against ford.com.
   returns 503; all four ranges match Genesis. The Magma sheet's "~230" is an estimate that predates EPA's 222.
   Energy Star detail pages load with plain `curl` at `/details/<EPA id>`, one at a time.
 - **GV60 `maxDcKw` is now null**: the old 350 was the charger's rating, not the car's. The three Electrified GV70
-  entries still carry 350 and need the same look.
+  entries got the same fix on 2026-12-30.
 - **GV60 `level2Kw` 10.9** is stated in the Magma sheet and was the 2025 figure for the others; Genesis doesn't state
   it for the 2027 RWD, AWD or Prestige.
 - **Mach-E corrections**: usable battery 73 / 88 / 91 kWh for Select / Premium extended / GT (we had 68 / 91 / 88);

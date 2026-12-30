@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:ac54d4bcfd0ace0ec4453df2395fc95e82778337d9db19a7c74a28dcca462b02",
+  "hash": "sha256:e12bacec12c62cd86ef1015f9e49fa7a7997488845fdc1c42e7a728839bf307e",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -6607,7 +6607,7 @@
       "id": "genesis-electrified-gv70-2027-awd",
       "url": "https://evcompare.org/2027/electrified-gv70/awd/",
       "catalogId": 152,
-      "lastVerifiedDate": "2026-09-02",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Genesis",
       "model": "Electrified GV70",
       "trim": "AWD",
@@ -6616,7 +6616,7 @@
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
       "msrp": 58500,
-      "doors": 4,
+      "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
       "isThreeRow": false,
@@ -6640,9 +6640,9 @@
         "topSpeedMph": null
       },
       "charging": {
-        "portType": null,
-        "superchargerAccess": null,
-        "maxDcKw": 350,
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
         "heatPump": null
@@ -6682,13 +6682,13 @@
         "manufacturerSpec": "https://www.genesis.com/us/en/electrified-gv70",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50634"
       },
-      "notes": "Rebased from MY2025 to MY2027 on 2026-09-02: Genesis no longer sells the 2025 car, and almost every headline figure changed - the battery went 77.4 to 84 kWh, EPA range 236 to 250 mi, and the lineup was restructured. In MY2025 'Prestige' was a $6,800 option package on a single Advanced trim; for MY2027 Genesis sells three distinct trims (AWD / Advanced AWD / Prestige AWD) and the base price dropped to $58,500. All three share one powertrain: 320 kW / 429 hp (a 10-second Boost Mode allows 360 kW / ~483 hp), 516 lb-ft, dual 160 kW motors. Range is EPA's single 2027 certification (id 50634, 250 mi) which does not split by wheel, so all three trims carry it; Genesis's own product guide separately advertises 'up to 263 miles', an unqualified best-case claim rather than the certified figure, and is not used here. Specs sourced from Genesis's 2027 Electrified GV70 product guide PDF: 84 kWh (published as 'Battery System Capacity' - Genesis does not state a usable figure), 350 kW DC / 10.9 kW onboard AC, 3,500 lb tow with brakes, 6.9 in minimum ground clearance, 28.7 / 56.5 cu ft cargo behind 2nd / 1st row. NOT re-verified for MY2027 and therefore left null rather than carried over from the 2025 record: 0-60 (Genesis says only 'approximately five seconds'), top speed, charge port type and heat pump - Hyundai Motor Group has been moving models to native NACS, so the 2025 record's CCS1 must not be assumed to still hold. This is the base AWD trim: 19-inch wheels (235/55R19), leather seating surfaces, 27-inch OLED display. Ventilated front seats, panoramic sunroof and Bang & Olufsen audio are Advanced-trim additions."
+      "notes": "MSRP excludes destination. The entry Electrified GV70, with leather seats and 19-inch wheels. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure, and gives no top speed. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
     },
     {
       "id": "genesis-electrified-gv70-2027-advanced-awd",
       "url": "https://evcompare.org/2027/electrified-gv70/advanced-awd/",
       "catalogId": 46,
-      "lastVerifiedDate": "2026-09-02",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Genesis",
       "model": "Electrified GV70",
       "trim": "Advanced AWD",
@@ -6697,7 +6697,7 @@
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
       "msrp": 66300,
-      "doors": 4,
+      "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
       "isThreeRow": false,
@@ -6721,9 +6721,9 @@
         "topSpeedMph": null
       },
       "charging": {
-        "portType": null,
-        "superchargerAccess": null,
-        "maxDcKw": 350,
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
         "heatPump": null
@@ -6763,13 +6763,13 @@
         "manufacturerSpec": "https://www.genesis.com/us/en/electrified-gv70",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50634"
       },
-      "notes": "Rebased from MY2025 to MY2027 on 2026-09-02: Genesis no longer sells the 2025 car, and almost every headline figure changed - the battery went 77.4 to 84 kWh, EPA range 236 to 250 mi, and the lineup was restructured. In MY2025 'Prestige' was a $6,800 option package on a single Advanced trim; for MY2027 Genesis sells three distinct trims (AWD / Advanced AWD / Prestige AWD) and the base price dropped to $58,500. All three share one powertrain: 320 kW / 429 hp (a 10-second Boost Mode allows 360 kW / ~483 hp), 516 lb-ft, dual 160 kW motors. Range is EPA's single 2027 certification (id 50634, 250 mi) which does not split by wheel, so all three trims carry it; Genesis's own product guide separately advertises 'up to 263 miles', an unqualified best-case claim rather than the certified figure, and is not used here. Specs sourced from Genesis's 2027 Electrified GV70 product guide PDF: 84 kWh (published as 'Battery System Capacity' - Genesis does not state a usable figure), 350 kW DC / 10.9 kW onboard AC, 3,500 lb tow with brakes, 6.9 in minimum ground clearance, 28.7 / 56.5 cu ft cargo behind 2nd / 1st row. NOT re-verified for MY2027 and therefore left null rather than carried over from the 2025 record: 0-60 (Genesis says only 'approximately five seconds'), top speed, charge port type and heat pump - Hyundai Motor Group has been moving models to native NACS, so the 2025 record's CCS1 must not be assumed to still hold. Advanced adds 20-inch wheels (265/45R20), ventilated front seats, panoramic sunroof, Bang & Olufsen premium audio and the surround-view/blind-spot-view monitors over the base AWD."
+      "notes": "MSRP excludes destination. Adds 20-inch wheels, ventilated front seats, a panoramic sunroof, Bang & Olufsen audio and surround-view cameras to the AWD. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure, and gives no top speed. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
     },
     {
       "id": "genesis-electrified-gv70-2027-prestige-awd",
       "url": "https://evcompare.org/2027/electrified-gv70/prestige-awd/",
       "catalogId": 153,
-      "lastVerifiedDate": "2026-09-02",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Genesis",
       "model": "Electrified GV70",
       "trim": "Prestige AWD",
@@ -6778,7 +6778,7 @@
       "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
       "msrp": 70650,
-      "doors": 4,
+      "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
       "isThreeRow": false,
@@ -6802,9 +6802,9 @@
         "topSpeedMph": null
       },
       "charging": {
-        "portType": null,
-        "superchargerAccess": null,
-        "maxDcKw": 350,
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": null,
         "level2Kw": 10.9,
         "vehicleToLoad": true,
         "heatPump": null
@@ -6844,7 +6844,7 @@
         "manufacturerSpec": "https://www.genesis.com/us/en/electrified-gv70",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50634"
       },
-      "notes": "Rebased from MY2025 to MY2027 on 2026-09-02: Genesis no longer sells the 2025 car, and almost every headline figure changed - the battery went 77.4 to 84 kWh, EPA range 236 to 250 mi, and the lineup was restructured. In MY2025 'Prestige' was a $6,800 option package on a single Advanced trim; for MY2027 Genesis sells three distinct trims (AWD / Advanced AWD / Prestige AWD) and the base price dropped to $58,500. All three share one powertrain: 320 kW / 429 hp (a 10-second Boost Mode allows 360 kW / ~483 hp), 516 lb-ft, dual 160 kW motors. Range is EPA's single 2027 certification (id 50634, 250 mi) which does not split by wheel, so all three trims carry it; Genesis's own product guide separately advertises 'up to 263 miles', an unqualified best-case claim rather than the certified figure, and is not used here. Specs sourced from Genesis's 2027 Electrified GV70 product guide PDF: 84 kWh (published as 'Battery System Capacity' - Genesis does not state a usable figure), 350 kW DC / 10.9 kW onboard AC, 3,500 lb tow with brakes, 6.9 in minimum ground clearance, 28.7 / 56.5 cu ft cargo behind 2nd / 1st row. NOT re-verified for MY2027 and therefore left null rather than carried over from the 2025 record: 0-60 (Genesis says only 'approximately five seconds'), top speed, charge port type and heat pump - Hyundai Motor Group has been moving models to native NACS, so the 2025 record's CCS1 must not be assumed to still hold. Prestige adds Nappa leather with quilting, a head-up display, 3-zone climate control and heated 2nd-row seats over Advanced; it shares Advanced's 20-inch wheels."
+      "notes": "MSRP excludes destination. Adds Nappa leather, heated second-row seats, a head-up display and three-zone climate control to the Advanced. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure, and gives no top speed. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
     },
     {
       "id": "genesis-gv60-2027-rwd",
@@ -16914,9 +16914,9 @@
       "doors": 5,
       "rearDoorStyle": "Hinged",
       "slidingDoors": false,
-      "isThreeRow": false,
-      "seatingRows": 2,
-      "maxPassengers": 5,
+      "isThreeRow": true,
+      "seatingRows": 3,
+      "maxPassengers": 7,
       "builtInBoosterSeats": false,
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
@@ -16978,7 +16978,7 @@
         "review": "https://www.edmunds.com/tesla/model-y/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes Tesla's destination and order fees. The only Model Y with an optional seven-seat layout, which cuts the cargo space listed here. The range is Tesla's EPA figure on the standard 19-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower is left blank: it reportedly rose for 2027, but Tesla doesn't publish it and we found no current figure. Battery size is from press reports. Powering devices needs Tesla's $80 Outlet Adapter. Towing needs the $1,000 tow hitch. Full Self-Driving (Supervised) needs constant driver attention."
+      "notes": "MSRP excludes Tesla's destination and order fees. The only Model Y with an optional seven-seat layout, for $2,500. The price and cargo space listed are for the standard five-seat version. The range is Tesla's EPA figure on the standard 19-inch wheels; EPA hasn't listed the 2027 version itself yet. Horsepower is left blank: it reportedly rose for 2027, but Tesla doesn't publish it and we found no current figure. Battery size is from press reports. Powering devices needs Tesla's $80 Outlet Adapter. Towing needs the $1,000 tow hitch. Full Self-Driving (Supervised) needs constant driver attention."
     },
     {
       "id": "tesla-model-y-2027-performance-awd",

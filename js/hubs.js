@@ -19,9 +19,23 @@ function extreme(cars, key, dir) {
   if (!withVal.length) return null;
   const best = withVal.reduce((a, b) =>
     (dir === "desc" ? num(key, b) > num(key, a) : num(key, b) < num(key, a)) ? b : a);
-  return { car: best, text: fmt(key, num(key, best), best) };
+  // Two different models can share the best figure (the Silverado EV and Sierra EV do), and
+  // naming only the first would claim a lead it doesn't have.
+  const [first, ...tied] = new Set(withVal.filter(c => num(key, c) === num(key, best)).map(name));
+  return { who: tied.length ? `${first}, tied with the ${list(tied)},` : first,
+           text: fmt(key, num(key, best), best) };
 }
 const name = car => `${car.modelYear} ${car.make} ${car.model}`;
+const model = car => `${car.make} ${car.model}`;
+const models = cars => [...new Set(cars.map(model))];
+const list = xs => xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`;
+
+// The dataset holds one record per trim, so a bare count reads as far more cars than there are.
+export function trimCount(cars) {
+  const n = models(cars).length;
+  return `${cars.length} trims across ${n} model${n === 1 ? "" : "s"}`;
+}
+const share = (cars, total) => `${cars.length} of the ${total} EV trims we track, covering ${models(cars).length} models,`;
 
 const PRACTICAL_HUBS = [
   {
@@ -30,7 +44,7 @@ const PRACTICAL_HUBS = [
     h1: "Electric SUVs with three rows",
     pill: "Three-row SUVs",
     title: "3-Row Electric SUVs — Every Model Compared",
-    blurb: "Every three-row electric SUV sold in the US, with seating, range and price side by side.",
+    blurb: "Three-row electric SUVs sold in the US, with seating, range and price side by side.",
     match: c => val("isThreeRow", c) === true,
     highlight: "maxPassengers", order: "desc",
     // Booleans this hub forces. Enums self-collapse (a scoped domain with one value is
@@ -39,9 +53,12 @@ const PRACTICAL_HUBS = [
     determines: ["isThreeRow"],
     intro: (cars, total) => {
       const r = extreme(cars, "epaRange", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} electric vehicles we track seat three rows.`
-        + (r ? ` The longest-range is the ${name(r.car)} at ${r.text}.` : "")
-        + (p ? ` The most affordable starts at ${p.text}.` : "");
+      const vans = models(cars.filter(c => c.bodyStyle === "Minivan"));
+      return `${share(cars, total)} can seat three rows.`
+        + (vans.length ? ` That includes the ${list(vans)}, a minivan rather than an SUV.` : "")
+        + (r ? ` The longest-range is the ${r.who} at ${r.text}.` : "")
+        + (p ? ` The most affordable starts at ${p.text}.` : "")
+        + ` On some, the third row is an extra-cost option that isn't in the price shown.`;
     },
   },
   {
@@ -56,9 +73,9 @@ const PRACTICAL_HUBS = [
     determines: [],
     intro: (cars, total) => {
       const p = extreme(cars, "msrp", "asc"), r = extreme(cars, "epaRange", "desc");
-      return `${cars.length} of the ${total} EVs we track start under $40,000.`
-        + (p ? ` The cheapest is the ${name(p.car)} at ${p.text}.` : "")
-        + (r ? ` The longest-range under $40k is the ${name(r.car)} at ${r.text}.` : "");
+      return `${share(cars, total)} start under $40,000.`
+        + (p ? ` The cheapest is the ${p.who} at ${p.text}.` : "")
+        + (r ? ` The longest-range under $40k is the ${r.who} at ${r.text}.` : "");
     },
   },
   {
@@ -73,8 +90,8 @@ const PRACTICAL_HUBS = [
     determines: [],
     intro: (cars, total) => {
       const r = extreme(cars, "epaRange", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track have a range of 300 miles or more, by EPA rating or, where marked (est.), the maker's own estimate.`
-        + (r ? ` The longest is the ${name(r.car)} at ${r.text}.` : "")
+      return `${share(cars, total)} have a range of 300 miles or more, by EPA rating or, where marked (est.), the maker's own estimate.`
+        + (r ? ` The longest is the ${r.who} at ${r.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },
   },
@@ -90,8 +107,8 @@ const PRACTICAL_HUBS = [
     determines: [],
     intro: (cars, total) => {
       const t = extreme(cars, "towCapacityLbs", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track are rated to tow 5,000 lb or more.`
-        + (t ? ` The highest-rated is the ${name(t.car)} at ${t.text}.` : "")
+      return `${share(cars, total)} are rated to tow 5,000 lb or more.`
+        + (t ? ` The highest-rated is the ${t.who} at ${t.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },
   },
@@ -107,8 +124,8 @@ const PRACTICAL_HUBS = [
     determines: [],
     intro: (cars, total) => {
       const z = extreme(cars, "zeroTo60", "asc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track reach 60 mph in under four seconds.`
-        + (z ? ` The quickest is the ${name(z.car)} at ${z.text}.` : "")
+      return `${share(cars, total)} reach 60 mph in under four seconds.`
+        + (z ? ` The quickest is the ${z.who} at ${z.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },
   },
@@ -122,11 +139,15 @@ const PRACTICAL_HUBS = [
     match: c => { const v = num("maxDcKw", c); return v !== null && v >= 250; },
     highlight: "maxDcKw", order: "desc",
     determines: [],
-    intro: (cars, total) => {
+    intro: (cars, total, all) => {
       const k = extreme(cars, "maxDcKw", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track accept 250 kW or more on a DC fast charger.`
-        + (k ? ` The fastest is the ${name(k.car)} at ${k.text}.` : "")
-        + (p ? ` The most affordable starts at ${p.text}.` : "");
+      const known = new Set(models(all.filter(c => num("maxDcKw", c) !== null)));
+      const unknown = models(all).filter(m => !known.has(m));
+      return `${share(cars, total)} accept 250 kW or more on a DC fast charger.`
+        + (k ? ` The fastest is the ${k.who} at ${k.text}.` : "")
+        + (p ? ` The most affordable starts at ${p.text}.` : "")
+        + (unknown.length ? ` We couldn't find an official peak figure for the ${list(unknown)}, so they`
+          + ` aren't listed here, though some of them charge just as quickly.` : "");
     },
   },
   {
@@ -141,8 +162,8 @@ const PRACTICAL_HUBS = [
     determines: [],
     intro: (cars, total) => {
       const g = extreme(cars, "maxCubicFeet", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track offer 70 cu ft or more with the seats folded.`
-        + (g ? ` The largest is the ${name(g.car)} at ${g.text}.` : "")
+      return `${share(cars, total)} offer 70 cu ft or more with the seats folded.`
+        + (g ? ` The largest is the ${g.who} at ${g.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },
   },
@@ -158,16 +179,19 @@ const PRACTICAL_HUBS = [
     determines: [],
     intro: (cars, total) => {
       const r = extreme(cars, "epaRange", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track fall in the EPA's Small Sport Utility Vehicle class.`
+      return `${share(cars, total)} fall in the EPA's Small Sport Utility Vehicle class.`
         + ` That's the agency's own sizing, not ours — the same figure on every window sticker.`
-        + (r ? ` The longest-range is the ${name(r.car)} at ${r.text}.` : "")
+        + (r ? ` The longest-range is the ${r.who} at ${r.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },
   },
   {
     // EPA gives SUVs exactly two classes, Small and Standard, so "Standard" means midsize and
     // up rather than full-size specifically. Titled "Larger" to avoid overclaiming: the class
-    // holds an Audi Q4 e-tron alongside an Escalade IQ.
+    // holds a VinFast VF8 alongside a Rivian R1S.
+    //
+    // Several big SUVs have no EPA class (the Escalade IQ among them) or are classed as wagons, so
+    // the intro names them rather than letting the page look like it forgot them.
     slug: "large-electric-suvs",
     noun: "larger electric SUVs",
     h1: "Larger electric SUVs",
@@ -177,13 +201,18 @@ const PRACTICAL_HUBS = [
     match: c => c.epaSizeClass === "Standard SUV",
     highlight: "epaRange", order: "desc",
     determines: [],
-    intro: (cars, total) => {
+    intro: (cars, total, all) => {
+      const suvs = all.filter(c => c.bodyStyle === "SUV");
+      const unclassed = models(suvs.filter(c => !c.epaSizeClass));
+      const wagons = models(suvs.filter(c => /Wagon/.test(c.epaSizeClass ?? "")));
       const r = extreme(cars, "epaRange", "desc"), s3 = cars.filter(c => c.isThreeRow).length;
-      return `${cars.length} of the ${total} EVs we track sit in the EPA's Standard Sport Utility Vehicle`
+      return `${share(cars, total)} sit in the EPA's Standard Sport Utility Vehicle`
         + ` class — everything it doesn't call Small, so midsize through full-size rather than`
         + ` full-size alone.`
         + (s3 ? ` ${s3} of them seat three rows.` : "")
-        + (r ? ` The longest-range is the ${name(r.car)} at ${r.text}.` : "");
+        + (r ? ` The longest-range is the ${r.who} at ${r.text}.` : "")
+        + (unclassed.length ? ` We have no EPA class for the ${list(unclassed)}, so they aren't listed here.` : "")
+        + (wagons.length ? ` The EPA counts the ${list(wagons)} as wagons.` : "");
     },
   },
   {
@@ -193,7 +222,7 @@ const PRACTICAL_HUBS = [
     // disclaiming it in a closing sentence. The old slug still resolves — prerender emits a
     // redirect stub there, because it was the most-cited page on the site.
     //
-    // The list is deliberately near-total (133 of 138) and that IS the answer: almost every
+    // The list is deliberately near-total and that IS the answer: almost every
     // non-Tesla EV can Supercharge now. The information a reader wants is carried by the intro —
     // the native/adapter split, and the handful that still cannot.
     slug: "non-tesla-evs-with-supercharger-access",
@@ -210,17 +239,17 @@ const PRACTICAL_HUBS = [
       const native = cars.filter(c => val("chargePort", c) === "NACS");
       const adapter = cars.filter(c => val("chargePort", c) === "CCS1");
       const free = adapter.filter(c => num("nacsAdapterCost", c) === 0).length;
-      const without = nonTesla.filter(c => val("superchargerAccess", c) !== true);
-      const names = [...new Set(without.map(c => `${c.make} ${c.model}`))];
-      return `${cars.length} of the ${nonTesla.length} non-Tesla EVs we track can charge at a Tesla `
+      const without = nonTesla.filter(c => val("superchargerAccess", c) === false);
+      // null means we don't know, which is not the same as "cannot".
+      const unsure = nonTesla.filter(c => typeof val("superchargerAccess", c) !== "boolean");
+      return `${cars.length} of the ${nonTesla.length} non-Tesla EV trims we track can charge at a Tesla `
         + `Supercharger — so the question is now which ones can't. `
         + `${native.length} ship with a native NACS port and just plug in. `
         + `${adapter.length} use a CCS1 port with a manufacturer-approved NACS DC fast-charge adapter`
         + (free ? `, ${free} of which include it at no cost` : "")
         + `. `
-        + (names.length
-            ? `The ${without.length} that cannot: ${names.join(", ")}. `
-            : "")
+        + (without.length ? `The ${without.length} that cannot: ${list(models(without))}. ` : "")
+        + (unsure.length ? `We couldn't confirm it either way for the ${list(models(unsure))}. ` : "")
         + `Access is granted by the automaker, not by the plug — it needs an agreement with Tesla `
         + `and app/billing integration, so a car can be physically compatible and still not be `
         + `allowed on the network. Adapters here are DC fast-charge adapters; separate `
@@ -260,6 +289,10 @@ export function hubCars(hub, cars) {
 // JS-rendered: without a hub linking to it, a car page's only crawlable inbound links are the
 // four "similar vehicles" entries on its siblings.
 const MAKE_MIN = 4;   // below this a make page is too thin to be worth indexing
+// Makes that dropped below MAKE_MIN after their page was already public. A thin page beats a
+// 404 at an indexed URL. A make with no cars left can't be kept: give it a redirect in
+// prerender.mjs instead, as Polestar has.
+const MAKE_KEEP = new Set(["Nissan", "Volkswagen"]);
 const BODY_MIN = 5;   // Minivan (2) and Van (1) fall out; their cars are covered by make hubs
 
 const slugify = str => String(str).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
@@ -281,15 +314,15 @@ function makeHub(make, n) {
     noun: `${make} EVs`,
     h1: `${make} electric vehicles`,
     title: `${make} Electric Cars — Every Model, Range & Price`,
-    blurb: `Every ${make} electric vehicle sold in the US, with range, price and charging side by side.`,
+    blurb: `${make} electric vehicles sold in the US, with range, price and charging side by side.`,
     match: c => c.make === make,
     highlight: "epaRange", order: "desc",
-    minCount: MAKE_MIN,
+    minCount: MAKE_KEEP.has(make) ? 1 : MAKE_MIN,
     determines: [],
     intro: (cars, total) => {
       const r = extreme(cars, "epaRange", "desc"), p = extreme(cars, "msrp", "asc");
-      return `We track ${cars.length} ${make} electric vehicle${cars.length === 1 ? "" : "s"} out of ${total} EVs overall.`
-        + (r ? ` The longest-range is the ${name(r.car)} at ${r.text}.` : "")
+      return `We track ${trimCount(cars)} from ${make}, out of ${total} EV trims overall.`
+        + (r ? ` The longest-range is the ${r.who} at ${r.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },
   };
@@ -302,7 +335,7 @@ function bodyHub(body, n) {
     noun: `electric ${word}`,
     h1: `Electric ${word}`,
     title: `Electric ${word} — Every Model Compared`,
-    blurb: `Every electric ${body.toLowerCase()} sold in the US, compared on range, price and charging.`,
+    blurb: `Electric ${word} sold in the US, compared on range, price and charging.`,
     match: c => c.bodyStyle === body,
     highlight: "epaRange", order: "desc",
     minCount: BODY_MIN,
@@ -310,8 +343,8 @@ function bodyHub(body, n) {
     determines: [],
     intro: (cars, total) => {
       const r = extreme(cars, "epaRange", "desc"), p = extreme(cars, "msrp", "asc");
-      return `${cars.length} of the ${total} EVs we track are ${word}.`
-        + (r ? ` The longest-range is the ${name(r.car)} at ${r.text}.` : "")
+      return `${share(cars, total)} are ${word}.`
+        + (r ? ` The longest-range is the ${r.who} at ${r.text}.` : "")
         + (p ? ` The most affordable starts at ${p.text}.` : "");
     },
   };
@@ -320,7 +353,7 @@ function bodyHub(body, n) {
 // Called once with the loaded dataset by both prerender and app.js, so the two always agree
 // on which hubs exist.
 export function buildHubs(cars) {
-  const makes = [...groupBy(cars, c => c.make)].filter(([, l]) => l.length >= MAKE_MIN)
+  const makes = [...groupBy(cars, c => c.make)].filter(([m, l]) => l.length >= MAKE_MIN || MAKE_KEEP.has(m))
     .sort((a, b) => a[0].localeCompare(b[0])).map(([m, l]) => makeHub(m, l.length));
   const bodies = [...groupBy(cars, c => c.bodyStyle)].filter(([, l]) => l.length >= BODY_MIN)
     .sort((a, b) => b[1].length - a[1].length).map(([b, l]) => bodyHub(b, l.length));

@@ -426,7 +426,7 @@ function renderActiveFilters(chips) {
     const all = document.createElement("a");
     all.className = "filter-chip-clear";
     all.href = homePath();
-    all.textContent = `All ${state.cars.length} models`;
+    all.textContent = `All ${state.cars.length} trims`;
     el.activeFilters.appendChild(all);
   }
 
