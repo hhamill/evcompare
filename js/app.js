@@ -1,5 +1,6 @@
 import { FIELDS, BODY_SPRITE } from "./fields.js";
 import { computeDomains, defaultFilterState, matchesFilters, renderFilterSidebar, describeActiveFilters, clearFilter } from "./filters.js";
+import { pickQuickFilters, isQuickFilterOn, withQuickFilter } from "./quickfilters.js";
 import { renderCardGrid, renderCompareTable, renderDetailModal, renderSkeletonGrid, renderLoadError, carTitle } from "./render.js";
 import { carPath, buildCarPathIndex, carForPath, homePath, compareSharePath, compareRouteFromPath, hubSlugFromPath } from "./router.js";
 import { buildHubs, hubBySlug } from "./hubs.js";
@@ -202,6 +203,7 @@ async function init() {
     }
   }
 
+  buildQuickFilters();
   rebuildSidebar();
 
   // Guarded because init() is also the Retry handler on the load-error state: without this,
@@ -401,6 +403,56 @@ function resetFilters() {
   el.searchInput.value = "";
   rebuildSidebar();
   renderAll();
+}
+
+// One-tap filters on landing pages (see js/quickfilters.js). Built once and then updated in
+// place, so the button you just pressed keeps keyboard focus. The row is created here rather
+// than in index.html because a browser can pair a cached page with a newer app.js.
+let quickButtons = [];
+function buildQuickFilters() {
+  const picks = state.hub ? pickQuickFilters(state.hub, state.cars.filter(state.hub.match)) : [];
+  quickButtons = picks.map(q => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "quick-filter";
+    const count = document.createElement("span");
+    count.className = "quick-filter-count";
+    btn.append(q.label, " ", count);
+    btn.addEventListener("click", () => {
+      if (isQuickFilterOn(q, state.filterState, state.domains)) {
+        clearFilter(state.filterState, state.domains, { key: q.key, value: null });
+      } else {
+        state.filterState = withQuickFilter(q, state.filterState, state.domains);
+      }
+      rebuildSidebar();
+      renderAll();
+    });
+    return { q, btn, count };
+  });
+  if (!picks.length) return;
+  const label = document.createElement("span");
+  label.className = "active-filters-label";
+  label.textContent = "Narrow it down:";
+  const row = document.createElement("div");
+  row.className = "quick-filters";
+  row.setAttribute("role", "group");
+  row.setAttribute("aria-label", "Quick filters");
+  row.append(label, ...quickButtons.map(b => b.btn));
+  el.activeFilters.before(row);
+}
+
+// The number is what you'd be left with on top of the filters already on, so a button that
+// would empty the page says so by being disabled.
+function updateQuickFilters() {
+  for (const { q, btn, count } of quickButtons) {
+    const on = isQuickFilterOn(q, state.filterState, state.domains);
+    const next = withQuickFilter(q, state.filterState, state.domains);
+    const n = state.cars.filter(c => state.hub.match(c)
+      && matchesFilters(c, next, state.domains, state.searchText)).length;
+    count.textContent = n;
+    btn.setAttribute("aria-pressed", String(on));
+    btn.disabled = n === 0 && !on;
+  }
 }
 
 // Chip row above the results: what's currently narrowing them, one removable chip per
@@ -693,6 +745,7 @@ function renderResultsView() {
   const chips = describeActiveFilters(state.filterState, state.domains);
   el.filtersToggleBtn.textContent = chips.length > 0 ? `Filters (${chips.length})` : "Filters";
   renderActiveFilters(chips);
+  updateQuickFilters();
   // Nothing to reset is a state worth showing rather than a click that silently does nothing.
   el.resetFiltersBtn.disabled = chips.length === 0 && !state.searchText;
 

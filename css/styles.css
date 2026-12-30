@@ -360,6 +360,22 @@ body.compare-view #resetFiltersBtn { display: none; }
 .filter-chip-clear:hover { text-decoration: underline; }
 a.filter-chip-clear { text-decoration: none; }
 
+/* One-tap filters on landing pages. Outlined like the chips they turn into, filled once on. */
+.quick-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
+.quick-filter {
+  font: inherit; font-size: 13px; font-weight: 600; color: var(--accent-2); cursor: pointer;
+  background: var(--bg-card); border: 1px solid var(--accent-2); border-radius: 999px; padding: 6px 13px;
+}
+.quick-filter:hover:not(:disabled) { background: color-mix(in srgb, var(--accent-2) 10%, var(--bg-card)); }
+.quick-filter[aria-pressed="true"] { background: var(--accent-2); color: var(--bg-card); }
+.quick-filter:disabled { color: var(--text-faint); border-color: var(--border); cursor: not-allowed; }
+.quick-filter-count { font-weight: 500; opacity: .75; }
+/* Wraps on a phone rather than scrolling sideways: with a mouse in a narrow window there is no
+   hint that a row scrolls. Without the label, four buttons fit in two lines. */
+@media (max-width: 640px) {
+  .quick-filters .active-filters-label { display: none; }
+}
+
 /* ---------- Loading skeleton ---------- */
 /* The dataset is a ~400KB fetch with nothing rendered until it lands. Before this, a slow
    connection showed an empty grid next to a count reading "0 vehicles" — which reads as
@@ -422,9 +438,11 @@ a.filter-chip-clear { text-decoration: none; }
    so the list a visitor actually came for started below the fold. One swipeable row instead,
    which is the native chip idiom on both platforms. Every link stays in the DOM and rendered,
    so this costs nothing for crawlers or for the internal linking these pills exist to provide.
+   Touch only: with a mouse in a narrow window the row gives no hint that it scrolls, so there
+   the chips wrap.
    Scoped to #hubLinks: the make/body navs share .hub-links but sit below the grid, where
    wrapping is fine and 34 chips in one scroller would not be. */
-@media (max-width: 640px) {
+@media (max-width: 640px) and (pointer: coarse) {
   #hubLinks {
     flex-wrap: nowrap; overflow-x: auto; margin-bottom: 12px; padding-bottom: 2px;
     scroll-snap-type: x proximity;

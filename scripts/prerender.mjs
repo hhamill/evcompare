@@ -23,6 +23,7 @@ import { BASE_PATH, carPath } from "../js/router.js";
 import { findSimilarCars } from "../js/similar.js";
 import { buildHubs, hubCars, hubsForCar, trimCount } from "../js/hubs.js";
 import { hubPath } from "../js/router.js";
+import { pickQuickFilters } from "../js/quickfilters.js";
 import { datasetWrapper, WARRANTY_HTML, DISCLAIMER_TEXT } from "./dataset-meta.mjs";
 import { FIELDS, GROUP_ORDER, carSummarySentence, fmtVal, fieldByKey, isRealValue, epaAndRangeLinks } from "../js/fields.js";
 
@@ -921,6 +922,11 @@ function main() {
     const floor = hub.minCount ?? HUB_MIN;
     if (matched.length < floor) {
       console.warn(`  ! hub /${hub.slug}/ has only ${matched.length} vehicles (min ${floor}) — emitting anyway; review it`);
+    }
+    // Quick filters pick themselves from the data (js/quickfilters.js), so they can't be empty,
+    // but a main landing page that has run out of useful ones is worth a look.
+    if (HUBSETS.practical.includes(hub) && pickQuickFilters(hub, matched).length < 2) {
+      console.warn(`  ! hub /${hub.slug}/ has fewer than 2 quick filters — see \`quick\` in js/hubs.js`);
     }
     const outDir = path.join(DIST, hub.slug);
     mkdirSync(outDir, { recursive: true });

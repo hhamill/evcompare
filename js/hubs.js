@@ -37,9 +37,12 @@ export function trimCount(cars) {
 }
 const share = (cars, total) => `${cars.length} of the ${total} EV trims we track, covering ${models(cars).length} models,`;
 
+// `quick`: which one-tap filters to try first on that page. Only a preference: js/quickfilters.js
+// drops any that wouldn't usefully narrow the page, and fills the gap from its default order.
 const PRACTICAL_HUBS = [
   {
     slug: "electric-suvs-with-three-rows",
+    quick: ["price", "range", "tow5000", "heatedRear"],
     noun: "three-row electric SUVs",
     h1: "Electric SUVs with three rows",
     pill: "Three-row SUVs",
@@ -63,6 +66,7 @@ const PRACTICAL_HUBS = [
   },
   {
     slug: "evs-under-40000",
+    quick: ["range", "awd", "heatedRear", "cargo60"],
     noun: "EVs under $40,000",
     h1: "Electric cars under $40,000",
     pill: "Under $40,000",
@@ -80,6 +84,7 @@ const PRACTICAL_HUBS = [
   },
   {
     slug: "evs-with-300-mile-range",
+    quick: ["price", "range", "threeRow", "tow5000"],
     noun: "EVs with 300+ miles of range",
     h1: "EVs with 300+ miles of range",
     pill: "300+ mi range",
@@ -97,6 +102,7 @@ const PRACTICAL_HUBS = [
   },
   {
     slug: "evs-that-tow",
+    quick: ["price", "range", "threeRow", "handsFree"],
     noun: "EVs that tow 5,000 lb or more",
     h1: "EVs that tow 5,000 lb or more",
     pill: "Tows 5,000 lb+",
@@ -114,6 +120,7 @@ const PRACTICAL_HUBS = [
   },
   {
     slug: "quickest-evs",
+    quick: ["price", "range", "threeRow", "ventilated"],
     noun: "EVs under four seconds to 60",
     h1: "The quickest EVs — 0–60 in under 4 seconds",
     pill: "0–60 under 4s",
@@ -131,6 +138,7 @@ const PRACTICAL_HUBS = [
   },
   {
     slug: "fastest-charging-evs",
+    quick: ["price", "range", "threeRow", "tow5000"],
     noun: "EVs charging at 250 kW or more",
     h1: "The fastest-charging EVs — 250 kW and up",
     pill: "250 kW+ charging",
@@ -152,6 +160,7 @@ const PRACTICAL_HUBS = [
   },
   {
     slug: "evs-with-most-cargo-space",
+    quick: ["price", "range", "tow5000", "threeRow"],
     noun: "EVs with 70+ cu ft of cargo space",
     h1: "EVs with the most cargo space",
     pill: "Most cargo space",
@@ -169,6 +178,7 @@ const PRACTICAL_HUBS = [
   },
   {
     slug: "small-electric-suvs",
+    quick: ["price", "range", "awd", "heatedRear"],
     noun: "small electric SUVs",
     h1: "Small electric SUVs",
     pill: "Small SUVs",
@@ -193,6 +203,7 @@ const PRACTICAL_HUBS = [
     // Several big SUVs have no EPA class (the Escalade IQ among them) or are classed as wagons, so
     // the intro names them rather than letting the page look like it forgot them.
     slug: "large-electric-suvs",
+    quick: ["price", "range", "threeRow", "tow5000"],
     noun: "larger electric SUVs",
     h1: "Larger electric SUVs",
     pill: "Larger SUVs",
@@ -226,6 +237,7 @@ const PRACTICAL_HUBS = [
     // non-Tesla EV can Supercharge now. The information a reader wants is carried by the intro —
     // the native/adapter split, and the handful that still cannot.
     slug: "non-tesla-evs-with-supercharger-access",
+    quick: ["price", "range", "nacs", "threeRow"],
     noun: "non-Tesla EVs that can charge at a Tesla Supercharger",
     h1: "Non-Tesla EVs that can charge at a Tesla Supercharger",
     pill: "Supercharger access",

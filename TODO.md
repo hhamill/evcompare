@@ -3203,7 +3203,8 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Larger SUVs**: the intro names SUVs left off for having no EPA class, and those EPA calls wagons
 - **Wording**: trims were being called models. Intros give both counts, and name ties (Silverado EV and Sierra EV)
 - [ ] Quickest page: 39 trims have no 0-60 time. Most are ordinary, but a few GM trucks might qualify if GM published one
-- [ ] Repetition: pages list every trim, so nine EQS Sedans sit together on the 300-mile page. Consider grouping by model
+- [x] Repetition: decided against grouping trims by model (2026-12-30). It hides what filters are for. Landing pages now have one-tap
+  filters instead (`js/quickfilters.js`), chosen from each page's own cars so none can be empty. `quick` in `js/hubs.js` sets the order
 - [ ] Electrified GV70: heat pump, front trunk, destination fee and an exact 0-60 still unknown
 
 ## VinFast VF8 and VF9 (2026-12-30)
