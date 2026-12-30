@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:e16d58149d45bd6ffe9bf22a624d325f1c98026d8a144668e77612ca327da389",
+  "hash": "sha256:6466be2a2ee6e49619f52a678d2b6919ad93a96ffd7446278671337cce0a278b",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -19098,21 +19098,21 @@
       "notes": "MSRP excludes destination ($1,395). Ultra is the upper of the two EX90 equipment levels: ventilated Nappa leather, front-seat massage, air suspension and a roof that tints are standard. The range is on the standard 21-inch wheels; optional 22-inch wheels cut it to 298 miles. The Performance motors add 221 hp for $5,000. Seats seven, with a built-in booster in the middle of the second row; the six-seat layout ($500) has none. Ground clearance varies with the air suspension. Includes an adapter for fast charging at Tesla Superchargers."
     },
     {
-      "id": "ford-e-transit-2026-cargo-van-low-roof",
-      "url": "https://evcompare.org/2026/e-transit/cargo-van-low-roof-rwd/",
+      "id": "ford-e-transit-2027-cargo-van-low-roof",
+      "url": "https://evcompare.org/2027/e-transit/cargo-van-low-roof-rwd/",
       "catalogId": 130,
-      "lastVerifiedDate": "2026-08-21",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Ford",
       "model": "E-Transit",
       "trim": "Cargo Van Low Roof RWD",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "Van",
       "epaSizeClass": null,
       "onSaleDate": null,
-      "msrp": 55355,
+      "msrp": 54260,
       "doors": 4,
       "rearDoorStyle": "Hinged",
-      "slidingDoors": false,
+      "slidingDoors": true,
       "isThreeRow": false,
       "seatingRows": 1,
       "maxPassengers": 2,
@@ -19120,28 +19120,31 @@
       "drivetrain": "RWD",
       "allWheelDriveAvailable": false,
       "battery": {
-        "usableKwh": 89.9,
+        "usableKwh": 89,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 159,
+        "epaMiles": 166,
         "estimated": true,
-        "source": "https://insideevs.com/news/779514/2026-ford-e-transit-interior-battery-charging-range/"
+        "source": "https://www.fordpro.com/en-us/fleet-vehicles/e-transit/"
       },
       "performance": {
         "zeroTo60Sec": 8.4,
         "horsepowerHp": 266,
-        "topSpeedMph": 85
+        "topSpeedMph": 75
       },
       "charging": {
         "portType": "CCS1",
         "superchargerAccess": true,
         "maxDcKw": 176,
         "level2Kw": 10.5,
-        "vehicleToLoad": false,
-        "heatPump": null,
-        "nacsAdapter": { "available": true, "costUsd": 200 }
+        "vehicleToLoad": true,
+        "heatPump": true,
+        "nacsAdapter": {
+          "available": true,
+          "costUsd": 200
+        }
       },
       "techFeatures": {
         "appleCarPlay": true,
@@ -19156,7 +19159,7 @@
         },
         "collisionAvoidanceAutoBrake": true,
         "laneKeepAssist": true,
-        "adaptiveCruiseControl": true
+        "adaptiveCruiseControl": false
       },
       "wheelSizesIn": [
         16
@@ -19169,16 +19172,16 @@
       },
       "cargo": {
         "rearCubicFeet": 277.7,
-        "maxCubicFeet": 277.7,
+        "maxCubicFeet": 311.9,
         "frunkCubicFeet": null
       },
       "towCapacityLbs": 0,
       "groundClearanceIn": 6,
       "links": {
-        "manufacturerSpec": "https://www.ford.com/commercial-trucks/e-transit/specs/",
-        "review": "https://www.edmunds.com/ford/e-transit-cargo-van/2026/features-specs/"
+        "manufacturerSpec": "https://www.fordpro.com/en-us/fleet-vehicles/e-transit/cargo-van/",
+        "review": "https://www.edmunds.com/ford/e-transit-cargo-van/2027/"
       },
-      "notes": "First Ford EV commercial van in this dataset. Represents the base Low Roof, standard-wheelbase Cargo Van RWD configuration; Medium/High Roof and Extended-length body options exist with up to 487.3 cu ft cargo, but Low Roof is the highest-volume fleet configuration. Seats only the driver and front passenger (no rear seats in a cargo van). BlueCruise isn't offered on E-Transit. Native CCS1 charge port, with an optional NACS adapter for Supercharger access. Historically RWD-only. Range is a projection, not an EPA rating; EPA doesn't list the E-Transit."
+      "notes": "MSRP excludes the $2,395 destination fee. This is the low-roof cargo van, the cheapest of four. Taller roofs and a longer body bring up to 487 cu ft of cargo space and lower the range to between 148 and 155 miles. Ford also sells cutaway and chassis versions. It seats two, with a sliding door on the passenger side and hinged doors at the back. Range is Ford's projection, not an EPA rating; EPA doesn't list the E-Transit. Heated front seats are standard for 2027. Adaptive cruise control, blind-spot monitoring, a 2.4 kW power outlet system for running tools (V2L), and a second onboard charger for faster home charging are options. Ford quotes 10% to 80% in 28 minutes at a fast charger. It has a CCS port, and the NACS adapter for Tesla Superchargers is now an option rather than included. Ford doesn't publish a tow rating. The 0-60 time is Edmunds' test."
     },
     {
       "id": "gmc-hummer-ev-suv-2027-2x",

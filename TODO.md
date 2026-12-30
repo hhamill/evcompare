@@ -1809,7 +1809,7 @@ matters: the Ioniq 5 SE Standard Range in this dataset is `false` while the Limi
 - [x] 2025 Ford F-150 Lightning — Platinum · **heat pump true**
 - [x] 2025 Honda Prologue — EX FWD · **heat pump true**
 - [x] 2025 Honda Prologue — Elite AWD · **heat pump true**
-- [ ] 2026 Ford E-Transit — Cargo Van Low Roof RWD · _heat pump_
+- [x] Ford E-Transit — Cargo Van Low Roof RWD · **heat pump true** (Ford Pro, 2027)
 - [ ] 2025 Nissan Ariya — Engage FWD · _heat pump + top speed_
 - [ ] 2025 Nissan Ariya — Platinum+ e-4ORCE AWD · _heat pump + top speed_
 - [ ] 2026 Nissan Leaf — S+ FWD · _heat pump_
@@ -3189,6 +3189,18 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
   (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
+## Ford E-Transit (2026-12-30)
+
+MY2026 to MY2027. Sources are Ford Pro's overview and cargo van pages (open the collapsed sections for the spec tables) and ford.com's
+E-Transit page. TrueCar shows 2027s at a dealer.
+
+- **Old mistakes fixed**: price ($55,355 included a destination fee), V2L and heat pump (Ford lists both), the sliding door, and
+  adaptive cruise, which is an option
+- **Range** is 166 mi, from Ford. Our 159 is still on Edmunds' page
+- **One record**: the four versions differ by roof and body length, not equipment, so taller roofs are covered in the notes
+- [ ] Price of the 2027 NACS adapter: $200 is carried over. Ford now sells it bundled with a mobile power cord
+- [ ] Ground clearance (6 in) is carried over; Ford's 2027 tables don't list it. Front trunk not mentioned either
+
 ## Jeep Wagoneer S recheck (2026-12-30)
 
 jeep.com and Edmunds still sell it as a 2025, in two trims. We only had the Launch Edition; the Limited is new (id 322). Sources are
@@ -3312,7 +3324,8 @@ Sources are mbusa.com's model and configurator pages. Both versions are in stock
 - **Home charging is 9.6 kW** (19.2 on the Macan GTS and Turbo), not 11
 - **Tow**: Porsche lists 5,512 lb for every Macan but the base (4,409)
 - The Taycan wagons aren't on the 2027 configure page
-- [ ] Porsche's range table does list a 2027 Taycan 4S Cross Turismo (272 mi). Check whether it's on sale, and add it if so
+- [x] **Taycan wagons**: not adding. Porsche dropped the Cross Turismo and Sport Turismo from the US for 2027 over low sales, and its US site
+  lists only the eight sedans. Canada keeps the 4S Cross Turismo, which explains the range table's 272 mi (checked 2026-12-30)
 - Undid a mistake from the Audi batch: the e-tron GTs' ground clearance is 4.9 in again, not "N/A"
 - [ ] EPA links for both models. Energy Star had no 2027 Porsches; the ranges are the EPA figures on Porsche's site
 - [ ] Trunk size of the two Taycan Turbo GTs (KBB's columns look swapped)
@@ -3424,7 +3437,7 @@ Trail Boss Extended, Hummer pickup 3X and EQS 450+ have no EPA link either, but 
 
 - Model Y L range corrected from 325 to 332 mi: Tesla's page says "332 mi, Range (EPA est.)"; 325 came from a fan site
 - [x] Recheck the rest of the Model Y L against tesla.com: done, see "Rivian R2 and Model Y L" above
-- [ ] Ford Pro now shows a 2027 E-Transit; ours is 2026
+- [x] E-Transit moved to 2027 (see "Ford E-Transit" above)
 
 ## BMW i3, iX4 and iX5 (2026-12-29)
 
@@ -3859,7 +3872,7 @@ No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electr
 - [ ] **Jeep Wagoneer S**: rechecked 2026-12-30. jeep.com still sells the 2025 ("limited quantities"). No 2027 date found. Retire if stock runs out first
 - [ ] **Volkswagen ID. Buzz**: US return slipped from 2027 to 2028, so nothing new is being shipped here. VW says it is coming back, so it stays for now
 - [x] **Jeep Recon**: at dealers, rechecked 2026-12-30 (see "Jeep Recon recheck" above)
-- [ ] **Ford E-Transit**: Ford says no successor, but no end date. 2027 status not found
+- [ ] **Ford E-Transit**: the 2027 is on sale (2026-12-30). Ford says no successor, but gives no end date
 - [x] **Mercedes-Benz G-Class**: done 2026-12-29, rebased to the 2027 G 580 Electric (see "Mercedes G-Class and GLC batch" above)
 
 ## New EVs to add
