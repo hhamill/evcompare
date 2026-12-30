@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:9b7bfb1a7f8995e49fc3cdd406061fdcb8acdeb81569f4bc6c85791d0ac77cf0",
+  "hash": "sha256:e16d58149d45bd6ffe9bf22a624d325f1c98026d8a144668e77612ca327da389",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -1724,7 +1724,7 @@
         "review": "https://www.edmunds.com/bmw/i3/",
         "epaWindowSticker": null
       },
-      "notes": "Due in early 2027. The range is BMW's own estimate, not an EPA rating: 450 miles on the standard 19-inch all-season tires. Summer tires cost nothing extra and raise it to 468; the 20- and 21-inch wheels get 446 to 468. MSRP excludes destination ($1,400). BMW says it charges from 10% to 80% in about 21 minutes at the fastest stations. It has a NACS port, and can power appliances (2.4 kW) or a home (3.6 kW). Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package. That includes a limited subscription; BMW doesn't publish the i3's renewal price. A heated steering wheel ($200), heated rear seats ($500, plus $200 rear climate control) and leather ($1,500) are options. The trunk and front trunk sizes are converted from European figures. BMW hasn't published a US top speed or ground clearance, says nothing about a heat pump, and gives no US towing rating."
+      "notes": "Due in early 2027. The range is BMW's own estimate, not an EPA rating: 450 miles on the standard 19-inch all-season tires. Summer tires cost nothing extra and raise it to 468; the 20- and 21-inch wheels get 446 to 468. MSRP excludes destination ($1,400). BMW says it charges from 10% to 80% in about 21 minutes at the fastest stations. It has a NACS port, and can power appliances (2.4 kW) or a home (3.6 kW). Hands-free highway driving, up to 85 mph, comes with the $1,750 Driving Assistance Professional Package. That includes a limited subscription; BMW doesn't publish the i3's renewal price. A heated steering wheel ($200), heated rear seats ($500, plus $200 rear climate control) and leather ($1,500) are options. The trunk and front trunk sizes are converted from European figures. BMW hasn't published a US ground clearance, says nothing about a heat pump, and gives no US towing rating."
     },
     {
       "id": "bmw-ix4-2027-50-xdrive",
@@ -6682,7 +6682,7 @@
         "manufacturerSpec": "https://www.genesis.com/us/en/electrified-gv70",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50634"
       },
-      "notes": "MSRP excludes destination. The entry Electrified GV70, with leather seats and 19-inch wheels. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure, and gives no top speed. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
+      "notes": "MSRP excludes destination. The entry Electrified GV70, with leather seats and 19-inch wheels. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
     },
     {
       "id": "genesis-electrified-gv70-2027-advanced-awd",
@@ -6763,7 +6763,7 @@
         "manufacturerSpec": "https://www.genesis.com/us/en/electrified-gv70",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50634"
       },
-      "notes": "MSRP excludes destination. Adds 20-inch wheels, ventilated front seats, a panoramic sunroof, Bang & Olufsen audio and surround-view cameras to the AWD. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure, and gives no top speed. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
+      "notes": "MSRP excludes destination. Adds 20-inch wheels, ventilated front seats, a panoramic sunroof, Bang & Olufsen audio and surround-view cameras to the AWD. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
     },
     {
       "id": "genesis-electrified-gv70-2027-prestige-awd",
@@ -6844,7 +6844,7 @@
         "manufacturerSpec": "https://www.genesis.com/us/en/electrified-gv70",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50634"
       },
-      "notes": "MSRP excludes destination. Adds Nappa leather, heated second-row seats, a head-up display and three-zone climate control to the Advanced. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure, and gives no top speed. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
+      "notes": "MSRP excludes destination. Adds Nappa leather, heated second-row seats, a head-up display and three-zone climate control to the Advanced. The NACS port plugs straight into Tesla Superchargers. Genesis quotes 10-80% DC charging in as little as 19 minutes on a 350 kW charger, but doesn't publish the car's own peak speed. It says 0-60 takes \"approximately five seconds\", without an exact figure. A 10-second Boost Mode raises power from 429 to 483 hp. The 84 kWh battery size is Genesis's figure; it doesn't say how much of that is usable. The tow rating needs trailer brakes."
     },
     {
       "id": "genesis-gv60-2027-rwd",
@@ -6926,7 +6926,7 @@
         "review": "https://www.edmunds.com/genesis/gv60/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50638"
       },
-      "notes": "MSRP excludes the $1,545 destination fee. The entry GV60 and the only rear-wheel-drive one. Seats are synthetic leather. Powering external devices (V2L) needs an adapter for the charge port, sold separately. Genesis doesn't publish a 0-60 time, top speed or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
+      "notes": "MSRP excludes the $1,545 destination fee. The entry GV60 and the only rear-wheel-drive one. Seats are synthetic leather. Powering external devices (V2L) needs an adapter for the charge port, sold separately. Genesis doesn't publish a 0-60 time or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
     },
     {
       "id": "genesis-gv60-2027-awd",
@@ -7008,7 +7008,7 @@
         "review": "https://www.edmunds.com/genesis/gv60/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50636"
       },
-      "notes": "MSRP excludes the $1,545 destination fee. Adds a second motor, all-wheel drive and a heated steering wheel to the RWD. Seats are synthetic leather. Powering external devices (V2L) needs an adapter for the charge port, sold separately. Genesis doesn't publish a 0-60 time, top speed or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
+      "notes": "MSRP excludes the $1,545 destination fee. Adds a second motor, all-wheel drive and a heated steering wheel to the RWD. Seats are synthetic leather. Powering external devices (V2L) needs an adapter for the charge port, sold separately. Genesis doesn't publish a 0-60 time or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
     },
     {
       "id": "genesis-gv60-2027-prestige-awd",
@@ -7090,7 +7090,7 @@
         "review": "https://www.edmunds.com/genesis/gv60/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50635"
       },
-      "notes": "MSRP excludes the $1,545 destination fee. Adds leather, ventilated front seats, heated rear seats, a cabin outlet for powering devices, a 360-degree camera and Bang & Olufsen audio to the AWD. Genesis doesn't publish a 0-60 time, top speed or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
+      "notes": "MSRP excludes the $1,545 destination fee. Adds leather, ventilated front seats, heated rear seats, a cabin outlet for powering devices, a 360-degree camera and Bang & Olufsen audio to the AWD. Genesis doesn't publish a 0-60 time or front trunk size. Charges from 10% to 80% in as little as 18 minutes on a 350 kW charger; Genesis doesn't publish the car's own peak rate."
     },
     {
       "id": "genesis-gv60-2027-magma-awd",
@@ -15018,7 +15018,7 @@
         "review": "https://www.edmunds.com/rivian/r1s/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50670"
       },
-      "notes": "MSRP excludes destination ($1,895). The entry R1S, with two motors. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 289. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). The entry R1S, with two motors. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 289. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r1s-2027-premium-long-range",
@@ -15100,7 +15100,7 @@
         "review": "https://www.edmunds.com/rivian/r1s/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50673"
       },
-      "notes": "MSRP excludes destination ($1,895). The longest-range R1S: the Premium with a larger battery, for $7,000 more. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 370. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). The longest-range R1S: the Premium with a larger battery, for $7,000 more. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 370. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r1s-2027-performance",
@@ -15182,7 +15182,7 @@
         "review": "https://www.edmunds.com/rivian/r1s/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50667"
       },
-      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 329. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the standard 22-inch wheels; the optional 20-inch all-terrain wheels cut it to 329. Seats seven; second-row captain's chairs, for six, cost extra. Ground clearance is adjustable, up to 14.7 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r1s-2027-quad",
@@ -15346,7 +15346,7 @@
         "review": "https://www.edmunds.com/rivian/r1t/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50681"
       },
-      "notes": "MSRP excludes destination ($1,895). The entry R1T, with two motors. The range is on the standard 20-inch wheels; optional 22-inch Range wheels raise it to 329. It tows 7,700 lb, against 11,000 lb for the Performance and Quad. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). The entry R1T, with two motors. The range is on the standard 20-inch wheels; optional 22-inch Range wheels raise it to 329. It tows 7,700 lb, against 11,000 lb for the Performance and Quad. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r1t-2027-premium-long-range",
@@ -15428,7 +15428,7 @@
         "review": "https://www.edmunds.com/rivian/r1t/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50684"
       },
-      "notes": "MSRP excludes destination ($1,895). The Premium with a larger battery, for $7,000 more. The range is on the standard 20-inch wheels; optional 22-inch Range wheels raise it to 420, the most of any R1. It tows 7,700 lb, against 11,000 lb for the Performance and Quad. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). The Premium with a larger battery, for $7,000 more. The range is on the standard 20-inch wheels; optional 22-inch Range wheels raise it to 420, the most of any R1. It tows 7,700 lb, against 11,000 lb for the Performance and Quad. A $5,000 Power Upgrade raises it to 665 hp and cuts 0-60 to 3.4 seconds. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r1t-2027-performance",
@@ -15510,7 +15510,7 @@
         "review": "https://www.edmunds.com/rivian/r1t/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50679"
       },
-      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the 22-inch Range wheels; the 20-inch all-season wheels, offered at the same price, cut it to 348. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. Rivian doesn't publish a top speed for this version. No Apple CarPlay or Android Auto on any Rivian."
+      "notes": "MSRP excludes destination ($1,895). Three motors, plus a glass roof that tints, premium audio and a wood-trimmed interior as standard. The range is on the 22-inch Range wheels; the 20-inch all-season wheels, offered at the same price, cut it to 348. The 29.2 cu ft bed and the lockable gear tunnel aren't counted as cargo space here. Ground clearance is adjustable, up to 14.6 inches. Its 120-volt outlets share 1,500 watts. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r1t-2027-quad",
@@ -15675,7 +15675,7 @@
         "review": "https://ev.com/news/rivian-r2-premium-rwd-51990-awd-premium-2027",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,495). The cheapest R2 you can order. Rivian began inviting reservation holders to order on December 15, 2026, but hasn't given a delivery date. The 345-mile range is Rivian's own estimate on the standard 20-inch wheels, not an EPA rating. All-wheel drive is due in 2027 for $3,000 more. A Tow Package is $950. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian hasn't published a top speed for this version."
+      "notes": "MSRP excludes destination ($1,495). The cheapest R2 you can order. Rivian began inviting reservation holders to order on December 15, 2026, but hasn't given a delivery date. The 345-mile range is Rivian's own estimate on the standard 20-inch wheels, not an EPA rating. All-wheel drive is due in 2027 for $3,000 more. A Tow Package is $950. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r2-2027-premium-awd",
@@ -15758,7 +15758,7 @@
         "review": "https://electrek.co/2026/03/12/rivian-reveals-full-r2-lineup-pricing-rwd-model/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($1,495). Rivian first planned this version for late 2026 at $53,990; it now says 2027, with no month, and $54,990. Until then the Premium comes only with rear-wheel drive. The 330-mile range is Rivian's own estimate, not an EPA rating. Towing 4,400 lb needs the $950 Tow Package. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian. Rivian hasn't published a top speed for this version."
+      "notes": "MSRP excludes destination ($1,495). Rivian first planned this version for late 2026 at $53,990; it now says 2027, with no month, and $54,990. Until then the Premium comes only with rear-wheel drive. The 330-mile range is Rivian's own estimate, not an EPA rating. Towing 4,400 lb needs the $950 Tow Package. Autonomy+, Rivian's hands-free driving system, is $2,500 or $49.99 a month after a 60-day trial. No Apple CarPlay or Android Auto on any Rivian."
     },
     {
       "id": "rivian-r2-2027-performance-awd",
@@ -17400,7 +17400,7 @@
         "review": "https://www.edmunds.com/toyota/bz/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50863"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. The only bZ with the smaller 57.7 kWh battery; every other trim has 74.7 kWh. Seats are fabric and SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
+      "notes": "MSRP excludes the $1,595 delivery fee. The only bZ with the smaller 57.7 kWh battery; every other trim has 74.7 kWh. Seats are fabric and SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area."
     },
     {
       "id": "toyota-bz-2027-xle-fwd-plus",
@@ -17482,7 +17482,7 @@
         "review": "https://www.edmunds.com/toyota/bz/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50864"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. The longest-range bZ: the XLE with the bigger 74.7 kWh battery and a stronger motor. Seats are fabric and SofTex synthetic leather. The 0-60 time is Edmunds' test of the 221 hp front-wheel-drive bZ. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
+      "notes": "MSRP excludes the $1,595 delivery fee. The longest-range bZ: the XLE with the bigger 74.7 kWh battery and a stronger motor. Seats are fabric and SofTex synthetic leather. The 0-60 time is Edmunds' test of the 221 hp front-wheel-drive bZ. A 120V/1500W outlet is built into the cargo area."
     },
     {
       "id": "toyota-bz-2027-xle-awd",
@@ -17564,7 +17564,7 @@
         "review": "https://www.edmunds.com/toyota/bz/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50865"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. The XLE with the bigger battery, a second motor and all-wheel drive. Seats are fabric and SofTex synthetic leather. The 0-60 time is Toyota's; Edmunds measured 4.6 seconds. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
+      "notes": "MSRP excludes the $1,595 delivery fee. The XLE with the bigger battery, a second motor and all-wheel drive. Seats are fabric and SofTex synthetic leather. The 0-60 time is Toyota's; Edmunds measured 4.6 seconds. A 120V/1500W outlet is built into the cargo area."
     },
     {
       "id": "toyota-bz-2027-limited-fwd",
@@ -17646,7 +17646,7 @@
         "review": "https://www.edmunds.com/toyota/bz/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50867"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, a panoramic glass roof, ventilated front seats and heated rear seats to the XLE FWD Plus. Seats are SofTex synthetic leather. The 0-60 time is Edmunds' test of the 221 hp front-wheel-drive bZ. A 120V/1500W outlet is built into the cargo area. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on limited-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed."
+      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, a panoramic glass roof, ventilated front seats and heated rear seats to the XLE FWD Plus. Seats are SofTex synthetic leather. The 0-60 time is Edmunds' test of the 221 hp front-wheel-drive bZ. A 120V/1500W outlet is built into the cargo area. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on limited-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month."
     },
     {
       "id": "toyota-bz-2027-limited-awd",
@@ -17728,7 +17728,7 @@
         "review": "https://www.edmunds.com/toyota/bz/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50866"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. The Limited with a second motor and all-wheel drive. Its range is 10 miles shorter than the XLE AWD's, which has 18-inch wheels. Seats are SofTex synthetic leather. The 0-60 time is Toyota's; Edmunds measured 4.6 seconds. A 120V/1500W outlet is built into the cargo area. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on limited-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed."
+      "notes": "MSRP excludes the $1,595 delivery fee. The Limited with a second motor and all-wheel drive. Its range is 10 miles shorter than the XLE AWD's, which has 18-inch wheels. Seats are SofTex synthetic leather. The 0-60 time is Toyota's; Edmunds measured 4.6 seconds. A 120V/1500W outlet is built into the cargo area. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on limited-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month."
     },
     {
       "id": "toyota-c-hr-2027-se-awd",
@@ -17810,7 +17810,7 @@
         "review": "https://www.edmunds.com/toyota/c-hr/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50870"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. Toyota's smallest EV: about 7 inches shorter than the bZ, with the bZ AWD's battery and 338 hp motors, and all-wheel drive on every trim. Seats are fabric and SofTex synthetic leather. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Toyota does not publish a top speed, and we could not confirm whether it has a heat pump."
+      "notes": "MSRP excludes the $1,595 delivery fee. Toyota's smallest EV: about 7 inches shorter than the bZ, with the bZ AWD's battery and 338 hp motors, and all-wheel drive on every trim. Seats are fabric and SofTex synthetic leather. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. We could not confirm whether it has a heat pump."
     },
     {
       "id": "toyota-c-hr-2027-xse-awd",
@@ -17892,7 +17892,7 @@
         "manufacturerSpec": "https://www.toyota.com/c-hr/2027/features/",
         "review": "https://www.edmunds.com/toyota/c-hr/"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, synthetic suede seats, a power passenger seat and a 360-degree camera to the SE. Heated rear seats and a panoramic glass roof are options. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on controlled-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. Toyota does not publish a top speed, and we could not confirm whether it has a heat pump. Range is Toyota's estimate, not an EPA rating."
+      "notes": "MSRP excludes the $1,595 delivery fee. Adds 20-inch wheels, synthetic suede seats, a power passenger seat and a 360-degree camera to the SE. Heated rear seats and a panoramic glass roof are options. A 1500W outlet is built into the cargo area. The 0-60 time is Toyota's, and Edmunds measured the same; Car and Driver got 4.4 seconds. Traffic Jam Assist steers for you, under your supervision, up to 25 mph on controlled-access highways; after a 3-month trial it needs a Drive Connect subscription, $15 a month. We could not confirm whether it has a heat pump. Range is Toyota's estimate, not an EPA rating."
     },
     {
       "id": "vinfast-vf8-2027-eco",
@@ -22106,7 +22106,7 @@
         "review": "https://www.edmunds.com/subaru/uncharted/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50693"
       },
-      "notes": "MSRP excludes the $1,525 destination fee. The entry Uncharted, and the only one with front-wheel drive. Seats are cloth. Subaru hasn't published a 0-60 time or top speed for it. Not rated to tow in the US. No front trunk."
+      "notes": "MSRP excludes the $1,525 destination fee. The entry Uncharted, and the only one with front-wheel drive. Seats are cloth. Subaru hasn't published a 0-60 time for it. Not rated to tow in the US. No front trunk."
     },
     {
       "id": "subaru-uncharted-2027-sport-awd",
@@ -22353,7 +22353,7 @@
         "review": "https://www.edmunds.com/lucid/gravity/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50658"
       },
-      "notes": "MSRP excludes destination. The entry Gravity, with a smaller battery. Heated front seats are standard. Leather and ventilated, massaging front seats are options, and heated rear seats and a heated steering wheel come in a $2,900 package. The AC outlets supply 1.8 kW each and come with the $600 Power Package. Wheels are 20-inch front, 21-inch rear. Lucid doesn't publish a top speed for the Touring. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 3,500 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
+      "notes": "MSRP excludes destination. The entry Gravity, with a smaller battery. Heated front seats are standard. Leather and ventilated, massaging front seats are options, and heated rear seats and a heated steering wheel come in a $2,900 package. The AC outlets supply 1.8 kW each and come with the $600 Power Package. Wheels are 20-inch front, 21-inch rear. The third row is a $2,900 option; price and range are for the standard five-seat version. Cargo space is 21.3 cu ft behind the third row and 56.2 with it folded. Towing 3,500 lb needs the $950 Towing Package. Hands-Free Drive Assist comes with the $6,750 DreamDrive 2 Pro option. It steers hands-free on compatible highways, under your supervision. Ground clearance varies with the air suspension."
     },
     {
       "id": "toyota-bz-woodland-2027-woodland",
@@ -22435,7 +22435,7 @@
         "review": "https://www.edmunds.com/toyota/bz-woodland/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50868"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. A longer, roomier and more powerful bZ with standard all-wheel drive, roof rails and a tow rating. Optional all-terrain tires cut the range to 260 miles. Seats are SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
+      "notes": "MSRP excludes the $1,595 delivery fee. A longer, roomier and more powerful bZ with standard all-wheel drive, roof rails and a tow rating. Optional all-terrain tires cut the range to 260 miles. Seats are SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area."
     },
     {
       "id": "toyota-bz-woodland-2027-woodland-premium",
@@ -22517,7 +22517,7 @@
         "review": "https://www.edmunds.com/toyota/bz-woodland/",
         "epaWindowSticker": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=50868"
       },
-      "notes": "MSRP excludes the $1,595 delivery fee. Adds ventilated front seats, a panoramic glass roof and JBL audio to the Woodland. Optional all-terrain tires cut the range to 260 miles. Seats are SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area. Toyota does not publish a top speed."
+      "notes": "MSRP excludes the $1,595 delivery fee. Adds ventilated front seats, a panoramic glass roof and JBL audio to the Woodland. Optional all-terrain tires cut the range to 260 miles. Seats are SofTex synthetic leather. A 120V/1500W outlet is built into the cargo area."
     },
     {
       "id": "tesla-model-y-2027-l-premium-awd",

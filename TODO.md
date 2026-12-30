@@ -3258,8 +3258,8 @@ Sources are mbusa.com's model and configurator pages. Both versions are in stock
   - 0-60 is 7: "about 7 seconds" in WardsAuto and The Green Car Guy. Swap in a measured time if one appears
   - Top speed is 99 mph: Plug'n Drive (Canada) lists 160 km/h, electronically limited, and the Leaf is the same
   - No front trunk, from one dealer's write-up (Ole Ben Franklin Mitsubishi). The Leaf has none either
-- [ ] **Top speed is never shown on the site.** We have it for 201 of 272 trims, but no page uses it; only `audit-data.mjs` reads it. Add a row
-  (and maybe a filter), or stop collecting it. 26 cars' notes mention top speed, so check those either way
+- [x] **Top speed stays off the site** (decided 2026-12-30). 71 of 272 trims have none, 39 of them GM's, because the makers don't publish it.
+  Keep the values we have, since `audit-data.mjs` uses them, but don't research more or mention top speed in notes
 
 ## Landing page check (done 2026-12-30)
 
