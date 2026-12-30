@@ -450,7 +450,7 @@ function renderActiveFilters(chips) {
     remove.textContent = "\u00d7";
     remove.setAttribute("aria-label", `Remove filter: ${chip.text}`);
     remove.addEventListener("click", () => {
-      clearFilter(state.filterState, state.domains, chip.key, chip.value);
+      clearFilter(state.filterState, state.domains, chip);
       rebuildSidebar();
       renderAll();
     });

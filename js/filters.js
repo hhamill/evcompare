@@ -13,6 +13,23 @@ function esc(str) {
 // instead of an inner scrollbar, so the sidebar only ever scrolls at the outer level.
 const ENUM_VISIBLE_COUNT = 6;
 
+// Long single-value lists (makes, size classes) also get "Select all" / "Clear", so that
+// "everything except Kia" is two clicks. Not offered on enumMulti: a car with 19" and 20"
+// wheels still matches when only 19" is unchecked, so "not 19"" would be untrue there.
+function supportsSelectAll(field, values) {
+  return field.type === "enum" && values.length > ENUM_VISIBLE_COUNT;
+}
+
+// The unchecked values, when the selection is better read as "all except these": null when
+// it isn't. An empty array means everything is checked, which constrains nothing. The 2:1
+// margin keeps an ordinary hand-picked selection from flipping into exclusions.
+function excludedValues(field, selected, domain) {
+  if (!domain || !selected || selected.size === 0) return null;
+  if (!supportsSelectAll(field, domain.values)) return null;
+  const excluded = domain.values.filter(v => !selected.has(v));
+  return excluded.length * 2 < selected.size ? excluded : null;
+}
+
 // A field's declared `step` implies its display precision (0.1 -> 1 decimal, 1 -> whole
 // numbers). Snapping the domain's min/max to that same grid (floor/ceil, so real data at
 // the edges is never excluded) keeps every subsequent step landing on a clean number too —
@@ -97,7 +114,10 @@ export function matchesFilters(car, filterState, domains, searchText) {
     if (field.type === "enum") {
       if (filterValue && filterValue.size > 0) {
         const v = field.get(car);
-        if (!filterValue.has(v)) return false;
+        // Test exclusions as exclusions, so cars with no value for this field stay in
+        // rather than vanishing the moment "Select all" is clicked.
+        const excluded = excludedValues(field, filterValue, domains[field.key]);
+        if (excluded ? excluded.includes(v) : !filterValue.has(v)) return false;
       }
     } else if (field.type === "enumMulti") {
       if (filterValue && filterValue.size > 0) {
@@ -135,7 +155,11 @@ export function describeActiveFilters(filterState, domains) {
   for (const field of FIELDS) {
     const v = filterState[field.key];
     if (field.type === "enum") {
-      if (v && v.size > 0) {
+      const excluded = excludedValues(field, v, domains[field.key]);
+      if (excluded) {
+        // "Make: not Kia" instead of a chip for each of the other 24. Removing it re-checks Kia.
+        for (const value of excluded) chips.push({ key: field.key, value, exclude: true, text: `${field.label}: not ${value}` });
+      } else if (v && v.size > 0) {
         for (const value of v) chips.push({ key: field.key, value, text: `${field.label}: ${value}` });
       }
     } else if (field.type === "enumMulti") {
@@ -169,14 +193,18 @@ export function describeActiveFilters(filterState, domains) {
   return chips;
 }
 
-// Undoes exactly one chip. `value` is the specific enum entry to drop (the rest of that
+// Undoes exactly one chip from describeActiveFilters. `value` is the specific enum entry to drop (the rest of that
 // field's selection survives); null means clear the whole field, which is the only
-// meaningful operation for booleans and ranges.
-export function clearFilter(filterState, domains, key, value) {
+// meaningful operation for booleans and ranges. An `exclude` chip puts its value back; once
+// nothing is excluded the field returns to its empty, unfiltered state.
+export function clearFilter(filterState, domains, { key, value, exclude }) {
   const field = FIELDS.find(f => f.key === key);
   if (!field) return;
   if (field.type === "enum" || field.type === "enumMulti") {
-    if (value === null) filterState[key] = new Set();
+    if (exclude) {
+      filterState[key].add(value);
+      if (filterState[key].size === domains[key].values.length) filterState[key] = new Set();
+    } else if (value === null) filterState[key] = new Set();
     else filterState[key].delete(value);
   } else if (field.type === "boolean") {
     filterState[key] = false;
@@ -240,11 +268,31 @@ export function renderFilterSidebar(container, domains, filterState, onChange, h
         const label = document.createElement("span");
         label.className = "filter-field-label";
         label.textContent = field.label;
-        wrap.appendChild(label);
 
         const values = domain.values;
         const needsExpand = values.length > ENUM_VISIBLE_COUNT;
         const selectedSet = filterState[field.key];
+
+        let bulk = null;
+        if (supportsSelectAll(field, values)) {
+          const makeBtn = text => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "enum-bulk-btn";
+            btn.textContent = text;
+            btn.setAttribute("aria-label", `${text}: ${field.label}`);
+            return btn;
+          };
+          bulk = { el: document.createElement("span"), all: makeBtn("Select all"), none: makeBtn("Clear") };
+          bulk.el.className = "enum-bulk";
+          bulk.el.append(bulk.all, bulk.none);
+          const head = document.createElement("div");
+          head.className = "enum-head";
+          head.append(label, bulk.el);
+          wrap.appendChild(head);
+        } else {
+          wrap.appendChild(label);
+        }
 
         let searchInput = null;
         if (needsExpand) {
@@ -278,11 +326,35 @@ export function renderFilterSidebar(container, domains, filterState, onChange, h
           row.querySelector("input").addEventListener("change", e => {
             if (e.target.checked) selectedSet.add(val);
             else selectedSet.delete(val);
+            syncBulk();
             onChange();
           });
           list.appendChild(row);
-          return { el: row, text: String(val).toLowerCase() };
+          return { el: row, val, text: String(val).toLowerCase() };
         });
+
+        function syncBulk() {
+          if (!bulk) return;
+          bulk.all.disabled = selectedSet.size === values.length;
+          bulk.none.disabled = selectedSet.size === 0;
+        }
+        function setAll(checked) {
+          selectedSet.clear();
+          for (const r of rows) {
+            if (checked) selectedSet.add(r.val);
+            r.el.querySelector("input").checked = checked;
+          }
+          // The next step after "Select all" is unchecking something, so show the whole list.
+          if (checked) expanded = true;
+          applyVisibility();
+          syncBulk();
+          onChange();
+        }
+        if (bulk) {
+          bulk.all.addEventListener("click", () => setAll(true));
+          bulk.none.addEventListener("click", () => setAll(false));
+          syncBulk();
+        }
 
         function applyVisibility() {
           const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
@@ -293,6 +365,8 @@ export function renderFilterSidebar(container, domains, filterState, onChange, h
           });
           if (expandBtn) {
             expandBtn.hidden = !!query;
+            // Hidden while searching: "all" would reach rows the search is hiding.
+            if (bulk) bulk.el.hidden = !!query;
             expandBtn.textContent = expanded ? "Show less" : `Show all (${rows.length})`;
           }
         }

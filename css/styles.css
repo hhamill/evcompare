@@ -13,6 +13,9 @@
   --accent-dim: #2c8f5c;
   --accent-contrast: #06110a;
   --accent-2: #5aa2ff;
+  --cta-border: #ffc93c;
+  --cta-bg: #3a3014;
+  --cta-shadow: 0 2px 8px rgba(0,0,0,0.6), 0 0 0 3px rgba(255,201,60,0.18);
   --danger: #ff6b6b;
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -45,6 +48,9 @@
     --accent-dim: #0b5c34;
     --accent-contrast: #ffffff;
     --accent-2: #2a6fdb;
+    --cta-border: #c08a00;
+    --cta-bg: #fff3c4;
+    --cta-shadow: 0 2px 7px rgba(70,50,0,0.38);
     --shadow: 0 8px 30px rgba(20,30,50,0.08);
   }
 }
@@ -62,6 +68,9 @@
   --accent-dim: #0b5c34;
   --accent-contrast: #ffffff;
   --accent-2: #2a6fdb;
+  --cta-border: #c08a00;
+  --cta-bg: #fff3c4;
+  --cta-shadow: 0 2px 7px rgba(70,50,0,0.38);
   --shadow: 0 8px 30px rgba(20,30,50,0.08);
 }
 :root[data-theme="dark"] {
@@ -78,6 +87,9 @@
   --accent-dim: #2c8f5c;
   --accent-contrast: #06110a;
   --accent-2: #5aa2ff;
+  --cta-border: #ffc93c;
+  --cta-bg: #3a3014;
+  --cta-shadow: 0 2px 8px rgba(0,0,0,0.6), 0 0 0 3px rgba(255,201,60,0.18);
   --shadow: 0 8px 30px rgba(0,0,0,0.35);
 }
 
@@ -293,6 +305,16 @@ body.compare-view #resetFiltersBtn { display: none; }
 }
 .enum-filter-input:focus { border-color: var(--accent); }
 .enum-filter-input::placeholder { color: var(--text-faint); }
+
+.enum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.enum-bulk { display: inline-flex; gap: 12px; }
+.enum-bulk[hidden] { display: none; }
+.enum-bulk-btn {
+  border: none; background: transparent; color: var(--accent-2); font-size: 12px; font-weight: 600;
+  cursor: pointer; padding: 4px 0;
+}
+.enum-bulk-btn:hover:not(:disabled) { text-decoration: underline; }
+.enum-bulk-btn:disabled { color: var(--text-faint); cursor: default; }
 
 .enum-expand-btn {
   border: none; background: transparent; color: var(--accent-2); font-size: 12px; font-weight: 600;
@@ -807,6 +829,11 @@ a.filter-chip-clear { text-decoration: none; }
   /* Filter sidebar becomes an off-canvas drawer instead of stacking above results,
      so the results are visible immediately instead of below a long filter list. */
   .filters-toggle-btn { display: inline-flex; }
+  /* The only way into the filters at this width, and easy to miss as a ghost button. */
+  .filters-toggle-btn, .filters-toggle-btn:hover:not(:disabled) {
+    background: var(--cta-bg); border: 2px solid var(--cta-border); padding: 7px 13px;
+    box-shadow: var(--cta-shadow);
+  }
 
   .sidebar {
     position: fixed; top: 0; left: 0; z-index: 60;

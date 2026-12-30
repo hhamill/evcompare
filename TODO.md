@@ -3181,16 +3181,13 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 
 ## Two filter UI requests (2026-12-30)
 
-- [ ] **"Select all" on the Make list**, so "everything except Kia" is one click plus one uncheck. Today that takes 24 clicks.
-  - Suggested: a small "Select all" / "Clear" pair above the list. It's a familiar pattern and needs no separate "exclude" mode
-  - Nothing checked already means "show every make", so everything checked must give the same results. Decide what the chips and
-    the Reset button do then: 24 "Make" chips would swamp the page, so consider one chip reading "All makes except Kia"
-  - It should also check the makes hidden behind "Show all (25)". Decide what it does while the type-to-filter box is in use
-  - Consider the same control on the other long lists (they share the code in `js/filters.js`)
-- [ ] **Make the Filters button stand out on mobile**, where the sidebar collapses and the button is easy to miss
-  - Idea: a yellow outline with a darker shadow, so it reads as a call to action (`#filtersToggleBtn`, `.filters-toggle-btn` in
-    `css/styles.css`). Check contrast in light and dark themes
-  - Also consider a filter icon, and a count when filters are on ("Filters (3)")
+- [x] **"Select all" / "Clear" on the long lists** (Make and EPA Size Class), so "everything except Kia" is two clicks
+  - Everything checked gives the same results as nothing checked
+  - With only a few unchecked, the chips read "Make: not Kia", and removing one checks it again (`excludedValues` in `js/filters.js`)
+  - Not on wheel sizes: a car offering 19" and 20" still matches with 19" unchecked, so "not 19"" would be untrue
+  - The links hide while you type in the list's search box
+- [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
+  (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
 ## Check the landing pages against this session's additions
 
