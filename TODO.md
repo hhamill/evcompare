@@ -3179,6 +3179,19 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - **Top speed**: 118 mph RWD, 124 mph every AWD trim, from evspecifications (see commit 710056b).
 - [x] SE and SEL EPA link: done 2026-12-28 from Energy Star (see "EPA links" above)
 
+## Two filter UI requests (2026-12-30)
+
+- [ ] **"Select all" on the Make list**, so "everything except Kia" is one click plus one uncheck. Today that takes 24 clicks.
+  - Suggested: a small "Select all" / "Clear" pair above the list. It's a familiar pattern and needs no separate "exclude" mode
+  - Nothing checked already means "show every make", so everything checked must give the same results. Decide what the chips and
+    the Reset button do then: 24 "Make" chips would swamp the page, so consider one chip reading "All makes except Kia"
+  - It should also check the makes hidden behind "Show all (25)". Decide what it does while the type-to-filter box is in use
+  - Consider the same control on the other long lists (they share the code in `js/filters.js`)
+- [ ] **Make the Filters button stand out on mobile**, where the sidebar collapses and the button is easy to miss
+  - Idea: a yellow outline with a darker shadow, so it reads as a call to action (`#filtersToggleBtn`, `.filters-toggle-btn` in
+    `css/styles.css`). Check contrast in light and dark themes
+  - Also consider a filter icon, and a count when filters are on ("Filters (3)")
+
 ## Check the landing pages against this session's additions
 
 Pages like `/electric-suvs-with-three-rows/` are rules in `js/hubs.js`, rebuilt from `data/evs.json` on every deploy, so new cars
@@ -3195,6 +3208,19 @@ join on their own. The data has gone from 149 to 250+ trims since they were last
 - [ ] Thresholds: makes get a page at 4 trims and body styles at 5. See which pages appeared or vanished
 - [ ] Spot-check the live pages and `sitemap.xml`, not only the local build
 
+## Porsche Cayenne Electric (2026-12-30)
+
+- **Range**: porsche.com/usa/models/cayenne/cayenne-range/ is Porsche's own table of EPA figures by version. The configure page's "up to"
+  figures need the no-cost Range Setup on the base and S, so we list the standard ones (base 317, not 322). The Turbos' standard tires are
+  the all-season ones, so they get the higher figure (303, not 298)
+- **Taycan Turbo corrected**: 292 mi, not 317, which takes the 21-inch Aero wheels. Porsche's Taycan table gives 317 on both rows; Porsche
+  Clearwater's 2027 guide and EPA's 2026 list say 292. The other Taycans and the Macans match their standard wheels
+- **Battery**: 113 kWh is the gross size. Motor1, Top Gear and EV Database give 108 usable
+- **Size class**: EPA's 2026 class via mpgbuddy.com
+- [ ] EPA links: not on Energy Star. EPA has rated the 2026s, so the ids exist
+- [ ] A 2027 EPA listing for the Taycan Turbo, to settle 292 or 317
+- [ ] Heat pump on US cars rests on Porsche's global press kit
+
 ## Porsche Macan and Taycan (2026-12-29)
 
 - **Source**: porsche.com/usa's configure pages. `#technical-data-<code>` opens the full US spec sheet for each trim (read through the
@@ -3203,7 +3229,8 @@ join on their own. The data has gone from 149 to 250+ trims since they were last
   plus an owner's report. A Milwaukee dealer page still says a NACS adapter is included, which was true of the 2026
 - **Home charging is 9.6 kW** (19.2 on the Macan GTS and Turbo), not 11
 - **Tow**: Porsche lists 5,512 lb for every Macan but the base (4,409)
-- The Taycan wagons aren't on Porsche's US site for 2027
+- The Taycan wagons aren't on the 2027 configure page
+- [ ] Porsche's range table does list a 2027 Taycan 4S Cross Turismo (272 mi). Check whether it's on sale, and add it if so
 - Undid a mistake from the Audi batch: the e-tron GTs' ground clearance is 4.9 in again, not "N/A"
 - [ ] EPA links for both models. Energy Star had no 2027 Porsches; the ranges are the EPA figures on Porsche's site
 - [ ] Trunk size of the two Taycan Turbo GTs (KBB's columns look swapped)
@@ -3727,7 +3754,7 @@ Prices are leads from news coverage, not vendor-verified. Confirm each with the 
 - [x] **Mercedes-Benz EQS SUV** MY2025 → MY2027: done 2026-12-28, all 6 trims; 450+ retired (see "Mercedes EQS batch" above)
 - [x] **Mercedes-Benz EQS Sedan** MY2025 → MY2027: done 2026-12-28, all 9 trims (see "Mercedes EQS batch" above)
 - [x] **Nissan Leaf** MY2026 → MY2027: done 2026-12-28, SV+ and Platinum+; S+ retired (see "Leaf batch" above)
-- [ ] **Porsche Cayenne Electric** MY2026 → MY2027: S $126,300, Turbo $163,000; deliveries Q1 2027
+- [x] **Porsche Cayenne Electric**: done 2026-12-30, three SUVs and three Coupes (see "Porsche Cayenne Electric" above)
 - [x] **Porsche Macan Electric**: done 2026-12-29, all five trims (see "Porsche Macan and Taycan" above)
 - [x] **Porsche Taycan**: done 2026-12-29, all eight trims (see "Porsche Macan and Taycan" above)
 - [x] **Rivian R1S**: done 2026-12-29, see "Rivian R1S and R1T" above
@@ -3790,6 +3817,6 @@ Cancelled, stop watching: Acura RSX, Honda 0 Series, Sony Afeela. Polestar 5/6 w
 - [ ] Re-pull EPA's 2027 and 2028 menus when the site is back. Today's attempt failed and the
   September cache was restored.
 - **`catalogId`**: 154, the highest issued, belonged to a retired i4, so "max in the file + 1" would
-  have reused it. The next id is **310** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 309 to the Porsches). The audit now flags reuse.
+  have reused it. The next id is **314** (155 to 169 went to the Kia batch, 170 to 175 to the Ioniq 5, 176 to 179 to the Ioniq 9, 180 to 185 to Subaru, 186 to 190 to Toyota, 191 to the Leaf, 192 to 198 to the Blazer and Equinox EVs, 199 to 202 to the Silverado EV, 203 to 212 to the Lyriq and Optiq, 213 to 217 to the Escalade IQ, IQL and Vistiq, 218 to 224 to the GMCs, 225 to 228 to the Charger Daytona and Fiat 500e, 229 to 231 to the GV60, 232 to 240 to the Lexus ES, RZ and TZ, 241 to 243 to the Lucids, 244 to the MINI Iconic, 245 to 251 to the Mercedes CLA and EQE SUV, 252 to 263 to the EQS SUV and Sedan, 264 to 267 to the GLC, 268 and 269 to the i5 xDrive40 and i7 50 xDrive, 270 to 272 to the BMW i3, iX4 and iX5, 273 to the R2 Premium RWD, 274 and 275 to the Model Y Premium RWD and Performance, 276 and 277 to the Model 3 Premiums, 278 to 282 to the Rivian R1S and R1T, 283 to 285 to the Volvo EX90, 286 to 300 to the Audis, 301 to 313 to the Porsches). The audit now flags reuse.
 - [ ] Homebrew's icu4c update broke Node 17 on this Mac, so `npm run` fails locally. The GitHub
   deploy uses its own Node 20 and is unaffected.

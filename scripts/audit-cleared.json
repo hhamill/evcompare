@@ -15,14 +15,6 @@
     "why": "Lexus's 2026-08-10 release says the electric ES carries over unchanged for MY2027, and EPA has only the MY2026 entry so far. The range matches (276 mi), so it is the right car.",
     "clearedOn": "2026-12-28"
   },
-  "unit-tell/porsche-cayenne-electric-2026-base/tow7716": {
-    "why": "Not a converted European figure \u2014 Porsche's own US site publishes exactly this number. porsche.com/usa quotes 7,716 lbs for the Cayenne Electric with the optional tow hitch. The heuristic is right that it is round in metric (3,500 kg); it is wrong that this makes it non-US. Some makers publish the metric-derived figure as their US spec.",
-    "clearedOn": "2026-08-28"
-  },
-  "unit-tell/porsche-cayenne-electric-2026-turbo/tow7716": {
-    "why": "Not a converted European figure \u2014 Porsche's own US site publishes exactly this number. porsche.com/usa quotes 7,716 lbs for the Cayenne Electric with the optional tow hitch. The heuristic is right that it is round in metric (3,500 kg); it is wrong that this makes it non-US. Some makers publish the metric-derived figure as their US spec.",
-    "clearedOn": "2026-08-28"
-  },
   "unit-tell/mini-countryman-electric-2027-se-all4-signature-plus/tow2645": {
     "why": "Not a converted European figure \u2014 MINI USA publishes exactly this. Its own specs page states 'a towing capacity of up to 2,645 pounds with the available factory-installed trailer hitch', and the same number appears in the page's FAQ structured data and a spec row. The factory hitch is offered in the US. Same pattern as the Porsche entries: round in kg (1,200) and still the manufacturer's own US spec.",
     "clearedOn": "2026-12-28"
@@ -86,5 +78,29 @@
   "unit-tell/porsche-macan-electric-2027-turbo-awd/tow5512": {
     "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Macan Electric list 4,409 lb for the base model and 5,512 lb for the 4, 4S, GTS and Turbo.",
     "clearedOn": "2026-12-29"
+  },
+  "unit-tell/porsche-cayenne-electric-2027-base/tow7716": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Cayenne Electric and Cayenne Coupe Electric list 7,716 lb for every trim.",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/porsche-cayenne-electric-2027-s/tow7716": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Cayenne Electric and Cayenne Coupe Electric list 7,716 lb for every trim.",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/porsche-cayenne-electric-2027-turbo/tow7716": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Cayenne Electric and Cayenne Coupe Electric list 7,716 lb for every trim.",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/porsche-cayenne-coupe-electric-2027-base/tow7716": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Cayenne Electric and Cayenne Coupe Electric list 7,716 lb for every trim.",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/porsche-cayenne-coupe-electric-2027-s/tow7716": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Cayenne Electric and Cayenne Coupe Electric list 7,716 lb for every trim.",
+    "clearedOn": "2026-12-30"
+  },
+  "unit-tell/porsche-cayenne-coupe-electric-2027-turbo/tow7716": {
+    "why": "Not a converted European figure we took by mistake: Porsche's own US spec sheets for the 2027 Cayenne Electric and Cayenne Coupe Electric list 7,716 lb for every trim.",
+    "clearedOn": "2026-12-30"
   }
 }

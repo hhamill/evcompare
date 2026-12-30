@@ -1,5 +1,5 @@
 {
-  "hash": "sha256:5fc9066ecdc863db561bca75c4114a88657205864c1d51cd37f70803c6053339",
+  "hash": "sha256:8b620dc306eb6e2cdc4393407a86caec5f315a779fa2a13026bda3930d90d93e",
   "license": "CC0-1.0",
   "attribution": "EV Compare (evcompare.org) — appreciated, not required",
   "disclaimer": "Provided as is, without warranty of any kind. Compiled by hand from manufacturer specifications, EPA listings and published reviews; it may contain errors or omissions, and figures correct when verified may since have changed. Verify against the manufacturer before relying on any value. No liability is accepted for any use of this data.",
@@ -7,7 +7,7 @@
   "url": "https://evcompare.org",
   "datasetPage": "https://evcompare.org/data/",
   "documentation": "https://evcompare.org/data/SCHEMA.md",
-  "count": 259,
+  "count": 263,
   "models": [
     {
       "id": "audi-q6-e-tron-2027-premium-quattro",
@@ -14433,7 +14433,7 @@
       "id": "porsche-taycan-2027-turbo-awd",
       "url": "https://evcompare.org/2027/taycan/turbo/",
       "catalogId": 307,
-      "lastVerifiedDate": "2026-12-29",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Porsche",
       "model": "Taycan",
       "trim": "Turbo",
@@ -14457,8 +14457,9 @@
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": 317,
-        "source": "https://www.porsche.com/usa/models/taycan/configure/#technical-data-Y1AFL1"
+        "epaMiles": 292,
+        "wheelSizeIn": 20,
+        "source": "https://clearwater.porsche.com/en/taycan-ownership-guide-clearwater"
       },
       "performance": {
         "zeroTo60Sec": 2.5,
@@ -14510,7 +14511,7 @@
         "review": "https://www.kbb.com/porsche/taycan/2027/",
         "epaWindowSticker": null
       },
-      "notes": "MSRP excludes destination ($2,350). A leather interior and heated rear seats are standard. Ventilated front seats are a $900 option. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. Porsche publishes this as the 2027's EPA range, but we haven't found it on an EPA list yet. Horsepower and 0-60 are with launch control."
+      "notes": "MSRP excludes destination ($2,350). A leather interior and heated rear seats are standard. Ventilated front seats are a $900 option. Adaptive cruise control is a $1,500 option. A fifth seat is a $510 option. New for 2027: a built-in NACS port for Tesla Superchargers and other fast chargers, on the passenger side, with a J1772 port on the driver's side for home charging. A CCS adapter is included. The range is on the standard 20-inch wheels, from a Porsche dealer and matching EPA's 2026 rating. Porsche advertises 317 miles, which takes the optional 21-inch Aero wheels. Horsepower and 0-60 are with launch control."
     },
     {
       "id": "porsche-taycan-2027-turbo-s-awd",
@@ -20757,16 +20758,16 @@
       "notes": "MSRP excludes destination ($1,450). The top CLA trim. Adds a passenger display, a head-up display, brighter adaptive headlights, a 360-degree parking camera and a power-closing trunk to the Exclusive. The 312-mile range is with the standard 18-inch wheels. The standard tires are summer tires. Heated front seats are standard and leather is a $1,450 option; the standard seats are synthetic leather. A heated steering wheel is optional. The car has a NACS port for fast charging, a J1772 port for home charging, and an included CCS adapter. It needs an 800-volt station for full charging speed, and not every Tesla Supercharger is compatible with its voltage, so check the car's display or the Mercedes app first. No hands-free driving yet: Mercedes plans to bring it to some models in spring 2027."
     },
     {
-      "id": "porsche-cayenne-electric-2026-base",
-      "url": "https://evcompare.org/2026/cayenne-electric/base/",
+      "id": "porsche-cayenne-electric-2027-base",
+      "url": "https://evcompare.org/2027/cayenne-electric/base/",
       "catalogId": 138,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Porsche",
       "model": "Cayenne Electric",
       "trim": "Base",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
-      "epaSizeClass": null,
+      "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
       "msrp": 109000,
       "doors": 5,
@@ -20779,13 +20780,14 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 113,
+        "usableKwh": 108,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": "Pending",
-        "source": "https://www.edmunds.com/porsche/cayenne/2026/mpg/"
+        "epaMiles": 317,
+        "wheelSizeIn": 21,
+        "source": "https://www.porsche.com/usa/models/cayenne/cayenne-range/"
       },
       "performance": {
         "zeroTo60Sec": 4.5,
@@ -20795,9 +20797,9 @@
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 400,
-        "level2Kw": 11,
-        "vehicleToLoad": null,
+        "maxDcKw": 390,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
         "heatPump": true
       },
       "techFeatures": {
@@ -20816,12 +20818,14 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        21
+        20,
+        21,
+        22
       ],
       "seats": {
         "leatherAvailable": true,
-        "ventilatedAvailable": false,
-        "heatedSteeringWheel": false,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
         "heatedRearSeats": false
       },
       "cargo": {
@@ -20833,21 +20837,107 @@
       "groundClearanceIn": 7.5,
       "links": {
         "manufacturerSpec": "https://www.porsche.com/usa/models/cayenne/cayenne-electric-models/cayenne-electric/",
-        "review": "https://www.edmunds.com/porsche/cayenne/2026/electric/"
+        "review": "https://www.kbb.com/porsche/cayenne-electric/",
+        "epaWindowSticker": null
       },
-      "notes": "New full-size electric SUV body style for Porsche (larger than the Macan Electric), on sale since March 2026. EPA range isn't yet certified — Porsche and reviewers cite WLTP-based estimates in the 300-340 mile range, but no official EPA figure has been published yet. All trims are dual-motor AWD, no RWD option. Ground clearance varies 6.9-9.6 in across the adaptive air suspension's four ride-height modes; 7.5 in ('Normal' mode) is shown here. First Porsche with a native NACS DC fast-charging port (paired with a separate J1772 port for AC) — comes standard with an included NACS-to-CCS1 adapter for accessing non-Tesla CCS networks too."
+      "notes": "MSRP excludes destination ($2,350). The entry Cayenne Electric. The no-cost Range Setup option raises the range to 322 miles. Ventilated front seats ($960) and heated rear seats ($610) are options. Home charging is 9.6 kW, or 19.2 kW with a $1,780 charger. Porsche's US spec sheet gives 390 kW for a normal fast-charging stop; it quotes a brief 400 kW peak in ideal conditions. Built-in NACS port for Tesla Superchargers and other fast chargers, with a J1772 port on the other side for home charging. A CCS adapter is included. Towing needs the $750 trailer hitch. Ground clearance is the normal height; the air suspension moves between 6.9 and 9.6 inches. The trunk has a 150-watt outlet, too small for us to count as V2L. Horsepower and 0-60 are with launch control. The range is the 2027 EPA figure on Porsche's site."
     },
     {
-      "id": "porsche-cayenne-electric-2026-turbo",
-      "url": "https://evcompare.org/2026/cayenne-electric/turbo/",
+      "id": "porsche-cayenne-electric-2027-s",
+      "url": "https://evcompare.org/2027/cayenne-electric/s/",
+      "catalogId": 310,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Porsche",
+      "model": "Cayenne Electric",
+      "trim": "S",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 126300,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 5,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 108,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 299,
+        "wheelSizeIn": 21,
+        "source": "https://www.porsche.com/usa/models/cayenne/cayenne-range/"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.6,
+        "horsepowerHp": 657,
+        "topSpeedMph": 155
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 390,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 27.6,
+        "maxCubicFeet": 56.1,
+        "frunkCubicFeet": 3.2
+      },
+      "towCapacityLbs": 7716,
+      "groundClearanceIn": 7.5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+        "review": "https://www.kbb.com/porsche/cayenne-electric/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The middle Cayenne Electric, much quicker than the base. The no-cost Range Setup option raises the range to 325 miles. Ventilated front seats ($960) and heated rear seats ($610) are options. Home charging is 9.6 kW, or 19.2 kW with a $1,780 charger. Porsche's US spec sheet gives 390 kW for a normal fast-charging stop; it quotes a brief 400 kW peak in ideal conditions. Built-in NACS port for Tesla Superchargers and other fast chargers, with a J1772 port on the other side for home charging. A CCS adapter is included. Towing needs the $750 trailer hitch. Ground clearance is the normal height; the air suspension moves between 6.9 and 9.6 inches. The trunk has a 150-watt outlet, too small for us to count as V2L. Horsepower and 0-60 are with launch control. The range is the 2027 EPA figure on Porsche's site."
+    },
+    {
+      "id": "porsche-cayenne-electric-2027-turbo",
+      "url": "https://evcompare.org/2027/cayenne-electric/turbo/",
       "catalogId": 139,
-      "lastVerifiedDate": "2026-08-28",
+      "lastVerifiedDate": "2026-12-30",
       "make": "Porsche",
       "model": "Cayenne Electric",
       "trim": "Turbo",
-      "modelYear": 2026,
+      "modelYear": 2027,
       "bodyStyle": "SUV",
-      "epaSizeClass": null,
+      "epaSizeClass": "Standard SUV",
       "onSaleDate": null,
       "msrp": 163000,
       "doors": 5,
@@ -20860,13 +20950,14 @@
       "drivetrain": "AWD",
       "allWheelDriveAvailable": true,
       "battery": {
-        "usableKwh": 113,
+        "usableKwh": 108,
         "warrantyYears": 8,
         "warrantyMiles": 100000
       },
       "range": {
-        "epaMiles": "Pending",
-        "source": "https://www.edmunds.com/porsche/cayenne/2026/mpg/"
+        "epaMiles": 303,
+        "wheelSizeIn": 21,
+        "source": "https://www.porsche.com/usa/models/cayenne/cayenne-range/"
       },
       "performance": {
         "zeroTo60Sec": 2.4,
@@ -20876,9 +20967,9 @@
       "charging": {
         "portType": "NACS",
         "superchargerAccess": true,
-        "maxDcKw": 400,
-        "level2Kw": 11,
-        "vehicleToLoad": null,
+        "maxDcKw": 390,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
         "heatPump": true
       },
       "techFeatures": {
@@ -20897,7 +20988,8 @@
         "adaptiveCruiseControl": true
       },
       "wheelSizesIn": [
-        21
+        21,
+        22
       ],
       "seats": {
         "leatherAvailable": true,
@@ -20906,17 +20998,272 @@
         "heatedRearSeats": true
       },
       "cargo": {
-        "rearCubicFeet": 27.6,
-        "maxCubicFeet": 56.1,
+        "rearCubicFeet": 26.4,
+        "maxCubicFeet": 54.9,
         "frunkCubicFeet": 3.2
       },
       "towCapacityLbs": 7716,
       "groundClearanceIn": 7.5,
       "links": {
         "manufacturerSpec": "https://www.porsche.com/usa/models/cayenne/cayenne-electric-models/cayenne-turbo-electric/",
-        "review": "https://www.edmunds.com/porsche/cayenne/2026/electric/"
+        "review": "https://www.kbb.com/porsche/cayenne-electric/",
+        "epaWindowSticker": null
       },
-      "notes": "New full-size electric SUV body style for Porsche (larger than the Macan Electric), on sale since March 2026. EPA range isn't yet certified — Porsche and reviewers cite WLTP-based estimates in the 300-340 mile range, but no official EPA figure has been published yet. All trims are dual-motor AWD, no RWD option. Ground clearance varies 6.9-9.6 in across the adaptive air suspension's four ride-height modes; 7.5 in ('Normal' mode) is shown here. First Porsche with a native NACS DC fast-charging port (paired with a separate J1772 port for AC) — comes standard with an included NACS-to-CCS1 adapter for accessing non-Tesla CCS networks too."
+      "notes": "MSRP excludes destination ($2,350). The quickest and most powerful Cayenne Electric. The range is on the standard all-season tires. Leather and heated rear seats are standard. Ventilated front seats are a $960 option. Home charging is 9.6 kW, or 19.2 kW with a $1,780 charger. Porsche's US spec sheet gives 390 kW for a normal fast-charging stop; it quotes a brief 400 kW peak in ideal conditions. Built-in NACS port for Tesla Superchargers and other fast chargers, with a J1772 port on the other side for home charging. A CCS adapter is included. Towing needs the $750 trailer hitch. Ground clearance is the normal height; the air suspension moves between 6.9 and 9.6 inches. The trunk has a 150-watt outlet, too small for us to count as V2L. Horsepower and 0-60 are with launch control. The range is the 2027 EPA figure on Porsche's site."
+    },
+    {
+      "id": "porsche-cayenne-coupe-electric-2027-base",
+      "url": "https://evcompare.org/2027/cayenne-coupe-electric/base/",
+      "catalogId": 311,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Porsche",
+      "model": "Cayenne Coupe Electric",
+      "trim": "Base",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 113800,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 108,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 326,
+        "wheelSizeIn": 21,
+        "source": "https://www.porsche.com/usa/models/cayenne/cayenne-range/"
+      },
+      "performance": {
+        "zeroTo60Sec": 4.5,
+        "horsepowerHp": 435,
+        "topSpeedMph": 143
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 390,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 18.9,
+        "maxCubicFeet": 47.6,
+        "frunkCubicFeet": 3.2
+      },
+      "towCapacityLbs": 7716,
+      "groundClearanceIn": 7.5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+        "review": "https://www.kbb.com/porsche/cayenne-electric/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The Cayenne Electric with a sloping rear roof: more range, less cargo room. The no-cost Range Setup option raises the range to 339 miles. It seats four; a fifth seat is a no-cost option. Ventilated front seats ($960) and heated rear seats ($610) are options. Home charging is 9.6 kW, or 19.2 kW with a $1,780 charger. Porsche's US spec sheet gives 390 kW for a normal fast-charging stop; it quotes a brief 400 kW peak in ideal conditions. Built-in NACS port for Tesla Superchargers and other fast chargers, with a J1772 port on the other side for home charging. A CCS adapter is included. Towing needs the $750 trailer hitch. Ground clearance is the normal height; the air suspension moves between 6.9 and 9.6 inches. The trunk has a 150-watt outlet, too small for us to count as V2L. Horsepower and 0-60 are with launch control. The range is the 2027 EPA figure on Porsche's site."
+    },
+    {
+      "id": "porsche-cayenne-coupe-electric-2027-s",
+      "url": "https://evcompare.org/2027/cayenne-coupe-electric/s/",
+      "catalogId": 312,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Porsche",
+      "model": "Cayenne Coupe Electric",
+      "trim": "S",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 131200,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 108,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 316,
+        "wheelSizeIn": 21,
+        "source": "https://www.porsche.com/usa/models/cayenne/cayenne-range/"
+      },
+      "performance": {
+        "zeroTo60Sec": 3.6,
+        "horsepowerHp": 657,
+        "topSpeedMph": 155
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 390,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        20,
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": false
+      },
+      "cargo": {
+        "rearCubicFeet": 18.9,
+        "maxCubicFeet": 47.6,
+        "frunkCubicFeet": 3.2
+      },
+      "towCapacityLbs": 7716,
+      "groundClearanceIn": 7.5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+        "review": "https://www.kbb.com/porsche/cayenne-electric/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The middle Cayenne Coupe Electric, much quicker than the base. The no-cost Range Setup option raises the range to 330 miles. It seats four; a fifth seat is a no-cost option. Ventilated front seats ($960) and heated rear seats ($610) are options. Home charging is 9.6 kW, or 19.2 kW with a $1,780 charger. Porsche's US spec sheet gives 390 kW for a normal fast-charging stop; it quotes a brief 400 kW peak in ideal conditions. Built-in NACS port for Tesla Superchargers and other fast chargers, with a J1772 port on the other side for home charging. A CCS adapter is included. Towing needs the $750 trailer hitch. Ground clearance is the normal height; the air suspension moves between 6.9 and 9.6 inches. The trunk has a 150-watt outlet, too small for us to count as V2L. Horsepower and 0-60 are with launch control. The range is the 2027 EPA figure on Porsche's site."
+    },
+    {
+      "id": "porsche-cayenne-coupe-electric-2027-turbo",
+      "url": "https://evcompare.org/2027/cayenne-coupe-electric/turbo/",
+      "catalogId": 313,
+      "lastVerifiedDate": "2026-12-30",
+      "make": "Porsche",
+      "model": "Cayenne Coupe Electric",
+      "trim": "Turbo",
+      "modelYear": 2027,
+      "bodyStyle": "SUV",
+      "epaSizeClass": "Standard SUV",
+      "onSaleDate": null,
+      "msrp": 168000,
+      "doors": 5,
+      "rearDoorStyle": "Hinged",
+      "slidingDoors": false,
+      "isThreeRow": false,
+      "seatingRows": 2,
+      "maxPassengers": 4,
+      "builtInBoosterSeats": false,
+      "drivetrain": "AWD",
+      "allWheelDriveAvailable": true,
+      "battery": {
+        "usableKwh": 108,
+        "warrantyYears": 8,
+        "warrantyMiles": 100000
+      },
+      "range": {
+        "epaMiles": 307,
+        "wheelSizeIn": 21,
+        "source": "https://www.porsche.com/usa/models/cayenne/cayenne-range/"
+      },
+      "performance": {
+        "zeroTo60Sec": 2.4,
+        "horsepowerHp": 1139,
+        "topSpeedMph": 162
+      },
+      "charging": {
+        "portType": "NACS",
+        "superchargerAccess": true,
+        "maxDcKw": 390,
+        "level2Kw": 9.6,
+        "vehicleToLoad": false,
+        "heatPump": true
+      },
+      "techFeatures": {
+        "appleCarPlay": true,
+        "androidAuto": true,
+        "wirelessPhoneCharging": true
+      },
+      "driverAssist": {
+        "handsFreeDriving": {
+          "available": false,
+          "name": null,
+          "subscriptionUsdPerMonth": null
+        },
+        "collisionAvoidanceAutoBrake": true,
+        "laneKeepAssist": true,
+        "adaptiveCruiseControl": true
+      },
+      "wheelSizesIn": [
+        21,
+        22
+      ],
+      "seats": {
+        "leatherAvailable": true,
+        "ventilatedAvailable": true,
+        "heatedSteeringWheel": true,
+        "heatedRearSeats": true
+      },
+      "cargo": {
+        "rearCubicFeet": 17.7,
+        "maxCubicFeet": 46.4,
+        "frunkCubicFeet": 3.2
+      },
+      "towCapacityLbs": 7716,
+      "groundClearanceIn": 7.5,
+      "links": {
+        "manufacturerSpec": "https://www.porsche.com/usa/models/cayenne/cayenne-coupe-electric-models/cayenne-turbo-coupe-electric/",
+        "review": "https://www.kbb.com/porsche/cayenne-electric/",
+        "epaWindowSticker": null
+      },
+      "notes": "MSRP excludes destination ($2,350). The quickest and most powerful Cayenne Coupe Electric. The range is on the standard all-season tires. It seats four; a fifth seat is a no-cost option. Leather and heated rear seats are standard. Ventilated front seats are a $960 option. Home charging is 9.6 kW, or 19.2 kW with a $1,780 charger. Porsche's US spec sheet gives 390 kW for a normal fast-charging stop; it quotes a brief 400 kW peak in ideal conditions. Built-in NACS port for Tesla Superchargers and other fast chargers, with a J1772 port on the other side for home charging. A CCS adapter is included. Towing needs the $750 trailer hitch. Ground clearance is the normal height; the air suspension moves between 6.9 and 9.6 inches. The trunk has a 150-watt outlet, too small for us to count as V2L. Horsepower and 0-60 are with launch control. The range is the 2027 EPA figure on Porsche's site."
     },
     {
       "id": "subaru-uncharted-2027-premium-fwd",
