@@ -3189,6 +3189,20 @@ hyundaiusa.com's trim pages and Hyundai's 29 July 2026 price list.
 - [x] **Filters button stands out on mobile**: yellow outline, pale yellow fill and a darker shadow, with its own colors for light and dark
   (`--cta-*` in `css/styles.css`). It already showed a count when filters are on
 
+## Jeep Recon recheck (2026-12-30)
+
+At dealers: Edmunds counted 673 new ones nationwide. Still a 2026, and still only the Moab. Sources are jeep.com's FAQ, Edmunds'
+trim page and GreenCars' review.
+
+- **Price** stays $65,000. Jeep's site and some reviews show $66,995, which includes the $1,995 destination fee
+- **Power** is 670 hp, not the 650 from the 2025 reveal. **Battery** is 94 kWh usable (CleanTechnica); 100.5 is the gross size
+- **Leather** is no: the seats are synthetic. **Peak charging** (200 kW) is Jeep's claim, quoted by GreenCars
+- **Ground clearance** stays 9.1 in, though the reveal said 9.4
+- [ ] **Wagoneer S battery**: we show 100.5 kWh, probably the same gross-for-usable mistake. The Charger Daytona shares the pack
+  and we list 93.9
+- [ ] **2027 Recon**: Overland trim (about 240 mi expected, no price) and a NACS port, both reported but not announced on jeep.com
+- [ ] Heat pump and V2L
+
 ## Slate Truck (2026-12-30)
 
 One record (id 321), the two-seat pickup, added before deliveries like the BMW iX5: it has a price, open orders and the maker's
@@ -3555,8 +3569,7 @@ newsroom page, and the newsroom refuses `curl`; both work in the browser pane.
 - [ ] RZ AWD tow rating: the sheet prints 1,500 and 3,500 lb without explanation. We show 1,500
 - [ ] Lexus Drive Connect price: not found on lexus.com or support.lexus.com. Toyota's equivalent plan is $15 a month
 - [ ] TZ: front trunk and heat pump not confirmed. lexus.com shows "Parser Error" where the 3,500 lb tow package should be
-- [ ] Past on-sale dates still showing on cars now at dealers: Jeep Recon.
-  Confirm it has arrived, then clear the date
+- [x] Past on-sale dates still showing on cars now at dealers: Jeep Recon cleared 2026-12-30
 
 ## EPA links (2026-12-28)
 
@@ -3827,7 +3840,7 @@ No newer year found, so current as held: Audi A6 e-tron, BMW iX3, Genesis Electr
 - [ ] **Hyundai Kona Electric**: skipped MY2026 on 2025 stock. A 2027 return is reported, but EPA lists none yet
 - [ ] **Jeep Wagoneer S**: skipped MY2026; Jeep promised a 2027 with NACS, no date found
 - [ ] **Volkswagen ID. Buzz**: US return slipped from 2027 to 2028, so nothing new is being shipped here. VW says it is coming back, so it stays for now
-- [ ] **Jeep Recon**: only the Moab so far; a cheaper Overland is reported for early 2027. Confirm it has reached dealers
+- [x] **Jeep Recon**: at dealers, rechecked 2026-12-30 (see "Jeep Recon recheck" above)
 - [ ] **Ford E-Transit**: Ford says no successor, but no end date. 2027 status not found
 - [x] **Mercedes-Benz G-Class**: done 2026-12-29, rebased to the 2027 G 580 Electric (see "Mercedes G-Class and GLC batch" above)
 
